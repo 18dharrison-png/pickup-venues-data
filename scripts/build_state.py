@@ -162,6 +162,11 @@ def access_of(tags):
 # courts, and they are usually drawn with no access tag at all.
 PRIVATE_LANDUSE = {"residential", "cemetery"}
 PRIVATE_BUILDINGS = {"apartments", "residential", "hotel", "dormitory", "terrace"}
+
+# Buildings whose footprint says a court beside them is somebody's own court. A
+# detached house is not an area a court may stand *in*, so these are kept as a
+# centre point for the near rule's house test rather than as private ground.
+HOUSE_BUILDINGS = {"house", "detached", "residential", "apartments"}
 PRIVATE_TOURISM = {"hotel", "motel", "resort", "guest_house", "apartment"}
 PRIVATE_HISTORIC = {"estate", "manor"}
 
@@ -272,6 +277,11 @@ class Collector:
         # estates: private ground a court may be drawn on but may not inherit a
         # park's name from.
         self.private_land = []
+        # Centres of houses, flats and apartment blocks: a court nobody has
+        # tagged that stands beside one of these is a garden court, and the condo
+        # courts are exactly that. Points only — a state has millions of houses
+        # and they are never needed as polygons.
+        self.houses = []
         # landuse=recreation_ground: a city's own sports complex. A field on it is
         # a public place even when it stands far inside a park polygon whose
         # courts the near rule never reaches.
@@ -282,6 +292,13 @@ class Collector:
     def add(self, kind, osm_id, tags, rings=None, point=None):
         leisure = tags.get("leisure")
         access = access_of(tags)
+        if rings and tags.get("building") in HOUSE_BUILDINGS:
+            self.houses.append(ring_centroid(max(rings, key=len)))
+            # Apartments and flats are still private ground a court may not
+            # stand on or borrow a park's name from.
+            if is_private_land(tags):
+                self.private_land.append(polygon(kind, osm_id, tags, rings))
+            return
         if rings and is_private_land(tags):
             self.private_land.append(polygon(kind, osm_id, tags, rings))
             return
@@ -347,6 +364,7 @@ def read(path, keep_private=False):
         tags = {t.k: t.v for t in obj.tags}
         if ("leisure" not in tags and tags.get("amenity") not in RESTRICTED_AMENITY
                 and tags.get("landuse") != "recreation_ground"
+                and tags.get("building") not in HOUSE_BUILDINGS
                 and not is_private_land(tags)):
             continue
         if isinstance(obj, osmium.osm.Node):

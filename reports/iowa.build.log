@@ -1,0 +1,31 @@
+padus: 159 invalid polygons repaired, 0 dropped
+  private ground: 32297 areas, 11 recreation grounds, 2174 public areas (73 verified by operator/owner, 0 unmeasured)
+  house pass: 75 untagged near-park courts, 9 buildings within reach, 7 house outlines
+filtered.osm.pbf: 9633 courts/fields read -> 1235 venues ({'known': 256, 'park': 714, 'school': 265}), 4505 courts dropped
+  courts just outside a public park or school: 304 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 2323 venues
+  parks: 714, losing courts vs the old builder: 3 (0.42%)
+# 10 random KEPT (1235 candidates)
+Maytag Park	41.688377,-93.055545	park	way/479917617
+Soccer field	41.639021,-93.759311	park	way/205824365
+Cedar Rapids Ice Arena	41.965905,-91.688611	park	way/66065474
+Moravia High School	40.896543,-92.818552	school	way/1036886298
+George Lundberg Park	41.603952,-93.725638	park	way/114495268
+River Valley High School	42.480262,-95.779096	school	way/858246706
+Monroe Park	43.162025,-93.207697	park	way/137154113
+Cedar Terrace Park	42.453292,-92.28885	park	way/548009410
+Walnut Ridge Park	41.601998,-93.76642	park	way/921104453
+Beach Volleyball courts	42.539829,-92.476174	known	way/1046270813
+
+# 10 random DROPPED (4505 candidates)
+(unnamed)	42.0494,-95.700822	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	41.981404,-91.738108	soccer	inside a school site that is not a verified public high school
+(unnamed)	42.837881,-91.799878	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	42.302084,-93.29091	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	41.935311,-92.866009	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	41.585029,-90.530966	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	41.701986,-93.470492	soccer	no public source places it in a park, public school or rec centre
+(unnamed)	41.662564,-91.581013	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	40.991402,-91.969064	baseball	inside a school site that is not a verified public high school
+(unnamed)	41.58612,-93.743773	pickleball	no public source places it in a park, public school or rec centre
+

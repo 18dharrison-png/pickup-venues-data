@@ -1,0 +1,31 @@
+padus: 488 invalid polygons repaired, 1 dropped
+  private ground: 75703 areas, 84 recreation grounds, 3830 public areas (319 verified by operator/owner, 0 unmeasured)
+  house pass: 340 untagged near-park courts, 59 buildings within reach, 43 house outlines
+filtered.osm.pbf: 17175 courts/fields read -> 2626 venues ({'known': 393, 'park': 1961, 'school': 272}), 7311 courts dropped
+  courts just outside a public park or school: 956 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 5094 venues
+  parks: 1961, losing courts vs the old builder: 19 (0.97%)
+# 10 random KEPT (2626 candidates)
+Central Park	44.922254,-93.418292	park	way/44198834
+Sand Volleyball	44.021935,-92.441036	park	way/142344627
+Basketball courts	45.102501,-93.296679	park	way/488339666
+Heritage Park	45.09656,-93.552709	park	way/1087521511
+Greenfield Central Park	45.084924,-93.684995	park	way/1198171160
+Spanjers Park	45.032458,-93.336259	park	way/655215988
+Tennis courts	44.97674,-93.372132	park	way/1272131062
+Corner Park	45.039878,-93.381054	park	way/469741521
+Woodgate Park	44.911449,-93.476222	park	way/802322119
+Lisle Park	44.895328,-93.753831	park	way/1154640447
+
+# 10 random DROPPED (7311 candidates)
+Schumacher Park	48.566459,-97.181298	baseball	no public source places it in a park, public school or rec centre
+Chahinkapa Park	46.268742,-96.598606	american_football	no public source places it in a park, public school or rec centre
+(unnamed)	46.603411,-93.302459	baseball	no public source places it in a park, public school or rec centre
+I.B.M. Park (Private)	44.057406,-92.498233	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	45.861901,-95.160135	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	48.706142,-94.63394	baseball	no public source places it in a park, public school or rec centre
+Mueller Farm Park	44.821174,-93.13464	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	45.113841,-93.516296	tennis	inside a school site that is not a verified public high school
+(unnamed)	44.03438,-92.657657	tennis	inside a school site that is not a verified public high school
+(unnamed)	44.915352,-92.765873	tennis	tagged access=private and not in a public park or school
+

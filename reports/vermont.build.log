@@ -1,0 +1,31 @@
+padus: 124 invalid polygons repaired, 0 dropped
+  private ground: 15282 areas, 6 recreation grounds, 155 public areas (15 verified by operator/owner, 0 unmeasured)
+  house pass: 19 untagged near-park courts, 1 buildings within reach, 1 house outlines
+filtered.osm.pbf: 2041 courts/fields read -> 170 venues ({'known': 24, 'park': 101, 'school': 45}), 1419 courts dropped
+  courts just outside a public park or school: 59 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 623 venues
+  parks: 101, losing courts vs the old builder: 3 (2.97%)
+# 10 random KEPT (170 candidates)
+Proctor Junior / Senior High School	43.655465,-73.028458	school	way/319269452
+Basketball courts	44.158398,-72.47026	park	way/1283683983
+Jaycee Park	44.469796,-73.173179	park	way/469683246
+Arlington Memorial High School	43.066706,-73.151279	school	way/902363318
+Twin Valley Middle High School	42.786418,-72.840291	school	way/1020063656
+Beach Volleyball courts	44.979499,-73.10398	known	way/1064067967
+Baseball field	44.3788,-73.229982	park	way/620966645
+Bellows Free Academy	44.663966,-73.014211	school	way/1105000091
+Andy A_Dog Williams Skatepark	44.48278,-73.223744	known	way/435145296
+Mount Anthony Union High School	42.885798,-73.190705	school	way/759622065
+
+# 10 random DROPPED (1419 candidates)
+(unnamed)	43.170062,-73.058072	soccer	inside a school site that is not a verified public high school
+(unnamed)	44.568546,-72.300059	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	44.244143,-72.523611	soccer	inside a school site that is not a verified public high school
+Cary Field	44.411775,-72.020145	field_hockey,soccer	inside a school site that is not a verified public high school
+(unnamed)	44.186775,-72.817142	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	43.635138,-72.938928	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	44.604667,-73.227151	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	43.649105,-72.431685	volleyball	no public source places it in a park, public school or rec centre
+(unnamed)	45.016263,-73.046947	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	44.247706,-72.761181	baseball	no public source places it in a park, public school or rec centre
+

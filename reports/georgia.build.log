@@ -1,0 +1,31 @@
+padus: 132 invalid polygons repaired, 1 dropped
+  private ground: 44029 areas, 41 recreation grounds, 1751 public areas (149 verified by operator/owner, 0 unmeasured)
+  house pass: 80 untagged near-park courts, 23 buildings within reach, 13 house outlines
+filtered.osm.pbf: 20577 courts/fields read -> 1799 venues ({'known': 212, 'park': 1308, 'school': 279}), 12211 courts dropped
+  courts just outside a public park or school: 379 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 5313 venues
+  parks: 1308, losing courts vs the old builder: 38 (2.91%)
+# 10 random KEPT (1799 candidates)
+Field #5	34.113961,-84.162959	park	way/208324522
+Beach Volleyball courts	32.929064,-83.246097	known	way/1189092610
+Peachtree City Tennis Center	33.394947,-84.598708	known	way/34774137
+Lamar Murphy Park	34.149476,-83.556715	known	way/495971888
+Baseball field	31.717211,-83.272949	park	way/1018357207
+Baseball field	33.061967,-83.96046	park	way/1053145985
+Baseball field	34.362856,-85.153692	park	way/858617771
+Walton High School	33.989986,-84.439881	school	way/34846007
+Baseball field	32.794559,-81.946315	park	way/1082739346
+Glenn Hills High School	33.427084,-82.068355	school	way/319371979
+
+# 10 random DROPPED (12211 candidates)
+(unnamed)	33.768398,-84.272073	basketball	inside a school site that is not a verified public high school
+French Johnson Field	33.954801,-84.559538	american_football	inside a school site that is not a verified public high school
+(unnamed)	32.917843,-84.149191	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	34.202914,-84.164787	tennis	tagged access=private and not in a public park or school
+(unnamed)	34.041207,-84.182718	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	34.024085,-84.282527	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	34.682565,-84.99011	soccer	inside a school site that is not a verified public high school
+(unnamed)	33.035664,-84.145349	soccer	no public source places it in a park, public school or rec centre
+(unnamed)	33.829983,-83.882342	running	inside a school site that is not a verified public high school
+(unnamed)	34.160861,-83.608153	tennis	no public source places it in a park, public school or rec centre
+

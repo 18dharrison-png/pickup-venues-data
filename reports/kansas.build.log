@@ -1,0 +1,31 @@
+padus: 41 invalid polygons repaired, 0 dropped
+  private ground: 40330 areas, 35 recreation grounds, 1151 public areas (61 verified by operator/owner, 0 unmeasured)
+  house pass: 73 untagged near-park courts, 9 buildings within reach, 6 house outlines
+filtered.osm.pbf: 7607 courts/fields read -> 842 venues ({'known': 162, 'park': 514, 'school': 166}), 4050 courts dropped
+  courts just outside a public park or school: 248 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 2063 venues
+  parks: 514, losing courts vs the old builder: 10 (1.95%)
+# 10 random KEPT (842 candidates)
+Forest Park	37.338106,-95.253049	park	way/152394546
+Tomahawk South Park	38.909703,-94.635406	known	way/1172867642
+Baseball field	37.25516,-97.39967	park	way/204970833
+Ekey Park	38.873966,-99.313734	park	way/577684130
+Bluejacket Park	38.94622,-94.716576	park	relation/6909493
+Oakley Sr High	39.13199,-100.855248	school	way/1032069771
+Waverly High School	38.395739,-95.600936	school	way/990137287
+Osage Park	37.635079,-97.366219	park	way/470274105
+Solomon High	38.92327,-97.368719	school	way/1052309066
+Saint Francis Junior-Senior High School	39.773511,-101.79443	school	way/172707585
+
+# 10 random DROPPED (4050 candidates)
+Sports Pavilion Lawrence	38.982858,-95.327114	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	37.261565,-95.552158	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	39.43462,-99.280836	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	37.577897,-101.742321	golf	golf or a driving range, not a pickup court
+Lacey Field	39.184588,-95.560992	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	39.143917,-94.812171	baseball	no public source places it in a park, public school or rec centre
+Sonnie Baird Park	37.983017,-100.987359	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	38.142064,-97.765909	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	38.9326,-94.682561	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	37.172438,-95.100501	tennis	no public source places it in a park, public school or rec centre
+

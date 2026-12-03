@@ -1,0 +1,31 @@
+padus: 341 invalid polygons repaired, 1 dropped
+  private ground: 230420 areas, 105 recreation grounds, 2064 public areas (131 verified by operator/owner, 0 unmeasured)
+  house pass: 153 untagged near-park courts, 42 buildings within reach, 24 house outlines
+filtered.osm.pbf: 17562 courts/fields read -> 1669 venues ({'known': 316, 'park': 1072, 'school': 281}), 10266 courts dropped
+  courts just outside a public park or school: 566 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 3926 venues
+  parks: 1072, losing courts vs the old builder: 18 (1.68%)
+# 10 random KEPT (1669 candidates)
+Basketball courts	38.454218,-78.856445	known	way/264441198
+Beach Volleyball courts	38.036177,-78.423908	known	way/1258435232
+Charles E Brown Park	37.229847,-76.550177	park	way/360105911
+Highland & Lansing Playground	36.817956,-76.317595	park	way/664699691
+Northwood High School	36.877606,-81.763271	school	relation/19938298
+Indian River Park	36.804866,-76.228052	park	relation/9321350
+Field #6	39.016163,-77.402774	park	way/503281337
+Tennis courts	38.427273,-78.837401	known	way/1084389747
+George Washington Park	36.803874,-76.321028	park	way/312363286
+Barton Lake Park	38.795507,-77.309606	known	way/551344822
+
+# 10 random DROPPED (10266 candidates)
+(unnamed)	38.945128,-77.267913	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	37.21354,-80.449382	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	37.521038,-77.618889	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	38.759924,-77.12416	tennis	no public source places it in a park, public school or rec centre
+The Rotonda (Private)	38.930272,-77.23393	soccer	no public source places it in a park, public school or rec centre
+(unnamed)	37.348643,-77.489829	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	37.444109,-79.227964	lacrosse	inside a school site that is not a verified public high school
+(unnamed)	36.767702,-76.188801	basketball	inside a school site that is not a verified public high school
+(unnamed)	37.51097,-77.600606	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	37.045585,-76.312834	basketball	inside a school site that is not a verified public high school
+

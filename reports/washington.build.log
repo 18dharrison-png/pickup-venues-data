@@ -1,0 +1,31 @@
+padus: 481 invalid polygons repaired, 1 dropped
+  private ground: 173286 areas, 65 recreation grounds, 3699 public areas (245 verified by operator/owner, 0 unmeasured)
+  house pass: 306 untagged near-park courts, 138 buildings within reach, 107 house outlines
+filtered.osm.pbf: 15178 courts/fields read -> 1861 venues ({'known': 244, 'park': 1287, 'school': 330}), 8089 courts dropped
+  courts just outside a public park or school: 840 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 4631 venues
+  parks: 1287, losing courts vs the old builder: 11 (0.85%)
+# 10 random KEPT (1861 candidates)
+Island Park	46.274976,-119.195158	park	way/224300940
+Theodore "Buzz" Butts Park	47.675694,-120.21471	park	way/1284536788
+Aylen Junior High School	47.192399,-122.313261	school	way/249317746
+East Gym	47.38556,-122.238252	park	way/436179675
+Haddon Park	47.575543,-122.657638	park	relation/5322754
+Mica Peak High School	47.658332,-117.201186	school	relation/9238898
+Field #4	47.176998,-122.560419	park	way/689755111
+Lions Park	46.074056,-118.298299	park	way/34335650
+Ball Field 4	47.73547,-122.144004	park	way/105613111
+Irene Rinehart Riverfront Park	46.989735,-120.573257	park	way/240204677
+
+# 10 random DROPPED (8089 candidates)
+(unnamed)	47.622314,-117.234856	tennis	inside a school site that is not a verified public high school
+(unnamed)	48.003464,-122.410063	softball	no public source places it in a park, public school or rec centre
+(unnamed)	47.087328,-122.600647	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	48.925567,-117.782972	running	no public source places it in a park, public school or rec centre
+(unnamed)	47.908127,-122.079023	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	47.622482,-122.133659	tennis	tagged access=private and not in a public park or school
+Mountain View Park	47.589967,-121.971992	basketball	no public source places it in a park, public school or rec centre
+Evergreen Tennis	45.607549,-122.462839	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	47.912264,-122.257483	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	47.505892,-122.35205	multi	inside a school site that is not a verified public high school
+

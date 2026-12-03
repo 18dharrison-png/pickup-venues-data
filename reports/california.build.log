@@ -1,0 +1,32 @@
+padus: 1407 invalid polygons repaired, 3 dropped
+  private ground: 949771 areas, 141 recreation grounds, 10758 public areas (431 verified by operator/owner, 0 unmeasured)
+  house pass: 1082 untagged near-park courts, 593 buildings within reach, 438 house outlines
+  pickleball overlay (LA Recreation & Parks pickleball list (laparks.org/pickleball), read 16 November 2026): 7 merged into a venue, 0 new site(s), 2 left to OSM
+filtered.osm.pbf: 66770 courts/fields read -> 6815 venues ({'known': 770, 'park': 4952, 'school': 1093}), 37356 courts dropped
+  courts just outside a public park or school: 2385 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 15933 venues
+  parks: 4952, losing courts vs the old builder: 82 (1.66%)
+# 10 random KEPT (546 candidates)
+Pan Pacific Park	34.073141,-118.354812	park	way/40236272
+Green Meadows Playground	33.956044,-118.267416	park	way/199437590
+Beach Volleyball courts	33.989197,-118.476356	park	way/482873798
+Saint Andrews Recreation Center	33.958074,-118.311796	park	way/1115852905
+Beach Volleyball courts	33.971549,-118.414595	known	way/1305997876
+Stoner Recreation Center	34.038169,-118.454099	park	way/144681412
+Beach Park 1	34.000755,-118.486429	park	way/447881022
+One Hundred Ninth Street Recreation Center	33.936317,-118.248569	park	way/113623106
+Ramón C. Cortines School of Visual and Performing Arts	34.059034,-118.24322	school	way/79973157
+Cheviot Hills Recreation Center	34.045673,-118.409217	park	way/24655760
+
+# 10 random DROPPED (3457 candidates)
+(unnamed)	34.128779,-118.213955	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	34.084101,-118.456863	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	34.021824,-118.41499	volleyball	inside a school site that is not a verified public high school
+(unnamed)	33.882145,-118.370459	basketball	inside a school site that is not a verified public high school
+(unnamed)	34.158622,-118.4276	american_football	inside a school site that is not a verified public high school
+(unnamed)	34.087455,-118.425488	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	34.08637,-118.442285	tennis	tagged access=private and not in a public park or school
+(unnamed)	34.082717,-118.429824	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	33.985723,-118.420448	basketball	inside a school site that is not a verified public high school
+North Tennis Courts	34.142336,-118.340132	tennis	no public source places it in a park, public school or rec centre
+

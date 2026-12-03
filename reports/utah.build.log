@@ -1,0 +1,31 @@
+padus: 168 invalid polygons repaired, 0 dropped
+  private ground: 41364 areas, 13 recreation grounds, 1397 public areas (40 verified by operator/owner, 0 unmeasured)
+  house pass: 129 untagged near-park courts, 51 buildings within reach, 38 house outlines
+filtered.osm.pbf: 8042 courts/fields read -> 1084 venues ({'known': 222, 'park': 680, 'school': 182}), 4197 courts dropped
+  courts just outside a public park or school: 438 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 2779 venues
+  parks: 680, losing courts vs the old builder: 11 (1.62%)
+# 10 random KEPT (1084 candidates)
+Navajo Mountain School	37.060326,-110.77798	school	way/43337544
+Pickleball courts	37.182529,-113.335839	park	way/1584033227
+Crescent Park	40.550819,-111.883053	park	way/489599765
+Summit County Fairgrounds	40.917747,-111.390778	park	way/1090334766
+Beach Volleyball courts	39.164875,-111.809715	known	way/1239521614
+Beach Volleyball courts	40.603161,-111.855692	known	way/1354782494
+Paradigm High Charter School	40.540912,-111.975528	school	way/467835429
+Volleyball courts	40.745927,-111.689553	park	way/1126382078
+Nisson Park	37.129277,-113.514447	park	way/95008286
+Sharon Park	40.307372,-111.68925	park	way/32837353
+
+# 10 random DROPPED (4197 candidates)
+Logan River Golf Course Clubhouse	41.712555,-111.849212	golf	golf or a driving range, not a pickup court
+(unnamed)	37.74246,-113.05715	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	41.084095,-111.998425	basketball	inside a school site that is not a verified public high school
+(unnamed)	37.908611,-111.423575	pickleball	no public source places it in a park, public school or rec centre
+(unnamed)	41.567422,-111.836001	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	40.718186,-111.284557	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	41.976461,-112.241575	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	40.522022,-111.851268	pickleball	tagged access=private and not in a public park or school
+(unnamed)	40.509837,-111.875224	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	40.491548,-111.955755	basketball	inside a school site that is not a verified public high school
+

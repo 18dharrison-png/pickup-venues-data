@@ -1,0 +1,31 @@
+padus: 83 invalid polygons repaired, 0 dropped
+  private ground: 9559 areas, 50 recreation grounds, 624 public areas (27 verified by operator/owner, 0 unmeasured)
+  house pass: 44 untagged near-park courts, 11 buildings within reach, 9 house outlines
+filtered.osm.pbf: 5422 courts/fields read -> 680 venues ({'known': 101, 'park': 410, 'school': 169}), 2635 courts dropped
+  courts just outside a public park or school: 273 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 1286 venues
+  parks: 410, losing courts vs the old builder: 6 (1.46%)
+# 10 random KEPT (680 candidates)
+Highland Road Community Park	30.351586,-91.073665	park	way/320460375
+Baseball field	31.573968,-91.426544	park	way/134696591
+Cedar Ridge Avenue Park	30.399707,-91.033161	park	way/468529460
+Kenilworth Park	30.034459,-90.013574	park	way/909011483
+Delhi Charter School	32.425772,-91.498061	school	way/1087333191
+Northwood High School	32.600707,-93.849545	school	way/1204323388
+Church Point Community Park	30.40386,-92.208248	park	way/615405349
+Haughton High School	32.535813,-93.500834	school	way/1302101201
+Baton Rouge Magnet High School	30.446086,-91.159451	school	way/402080682
+Soccer field	30.487176,-90.40428	known	way/688490216
+
+# 10 random DROPPED (2635 candidates)
+(unnamed)	32.530921,-92.065965	american_football	no public source places it in a park, public school or rec centre
+(unnamed)	30.378686,-90.087163	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	30.101125,-90.49775	golf	golf or a driving range, not a pickup court
+(unnamed)	31.572608,-91.427205	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	30.024173,-90.261499	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	30.335655,-91.027666	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	29.794774,-91.508908	tennis	inside a school site that is not a verified public high school
+(unnamed)	30.420415,-91.095121	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	32.633864,-92.045326	golf	golf or a driving range, not a pickup court
+(unnamed)	30.028887,-90.04693	tennis	no public source places it in a park, public school or rec centre
+

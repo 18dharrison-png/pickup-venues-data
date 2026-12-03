@@ -1,0 +1,31 @@
+padus: 56 invalid polygons repaired, 0 dropped
+  private ground: 19297 areas, 21 recreation grounds, 583 public areas (68 verified by operator/owner, 0 unmeasured)
+  house pass: 33 untagged near-park courts, 8 buildings within reach, 6 house outlines
+filtered.osm.pbf: 5550 courts/fields read -> 516 venues ({'known': 81, 'park': 328, 'school': 107}), 3220 courts dropped
+  courts just outside a public park or school: 174 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 1466 venues
+  parks: 328, losing courts vs the old builder: 3 (0.91%)
+# 10 random KEPT (516 candidates)
+Rogers Heritage High School	36.322185,-94.123285	school	way/548197224
+Basketball courts	36.339362,-94.151597	known	way/1569644776
+Johnson Sports Complex	33.788614,-93.377711	park	way/624235333
+Softball field	35.913387,-90.584594	park	way/1253860341
+Baseball field	34.044631,-94.36121	park	way/134637776
+Saint Paul High School	35.823353,-93.765564	school	way/1421263234
+Pankey Park	34.799107,-92.420881	park	way/613462319
+Trumann High School	35.672827,-90.532746	school	way/1297140101
+Paris High School	35.297631,-93.706576	school	way/450148815
+Stuttgart High School	34.476474,-91.557404	school	way/1201431057
+
+# 10 random DROPPED (3220 candidates)
+Yellvile Park	36.219167,-92.677543	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	35.03314,-92.06794	basketball	no public source places it in a park, public school or rec centre
+Curtis Shrum Field	36.07605,-93.746566	baseball	no public source places it in a park, public school or rec centre
+Sully Anderson Field	34.131625,-93.055378	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	34.479607,-91.529743	golf	golf or a driving range, not a pickup court
+(unnamed)	34.779836,-92.36453	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	34.77228,-92.32325	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	35.197657,-92.198863	baseball	inside a school site that is not a verified public high school
+Vilonia City park & ball field	35.07732,-92.214851	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	34.530524,-92.657095	pickleball	no public source places it in a park, public school or rec centre
+

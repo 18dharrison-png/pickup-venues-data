@@ -1,0 +1,31 @@
+padus: 28 invalid polygons repaired, 2 dropped
+  private ground: 28184 areas, 27 recreation grounds, 207 public areas (4 verified by operator/owner, 0 unmeasured)
+  house pass: 12 untagged near-park courts, 5 buildings within reach, 3 house outlines
+filtered.osm.pbf: 2212 courts/fields read -> 214 venues ({'known': 34, 'park': 143, 'school': 37}), 1488 courts dropped
+  courts just outside a public park or school: 84 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 554 venues
+  parks: 143, losing courts vs the old builder: 1 (0.70%)
+# 10 random KEPT (214 candidates)
+Soccer field	41.487059,-71.440877	park	way/184978314
+Davis Park	41.832655,-71.430849	park	way/141130277
+Obediah Brown Fields	41.837742,-71.463272	park	way/295579054
+Basketball courts	41.784348,-71.392167	park	way/544200704
+Pacheco Park	41.999349,-71.584903	park	way/1011360271
+Beach Volleyball courts	41.740276,-71.47367	known	way/1219761154
+Woonsocket Area Career and Technical School	42.002962,-71.48582	school	way/988046707
+Baseball field	41.809381,-71.381317	park	way/42943448
+Baseball field	41.452348,-71.483381	park	way/1306912348
+Bucklin Park	41.80513,-71.428951	park	way/294731835
+
+# 10 random DROPPED (1488 candidates)
+(unnamed)	41.50183,-71.662823	tennis	inside a school site that is not a verified public high school
+(unnamed)	41.658021,-71.419385	soccer	inside a school site that is not a verified public high school
+(unnamed)	41.483309,-71.53888	pickleball	no public source places it in a park, public school or rec centre
+Slater Park	41.873123,-71.344936	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	41.649605,-71.467864	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	41.747469,-71.464961	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	41.349068,-71.754725	tennis	tagged access=private and not in a public park or school
+(unnamed)	41.690167,-71.459155	basketball	no public source places it in a park, public school or rec centre
+Governor Notte Park	41.871192,-71.464058	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	41.660979,-71.500528	basketball	no public source places it in a park, public school or rec centre
+

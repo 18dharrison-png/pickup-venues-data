@@ -1,0 +1,31 @@
+padus: 428 invalid polygons repaired, 2 dropped
+  private ground: 84165 areas, 17 recreation grounds, 2075 public areas (196 verified by operator/owner, 0 unmeasured)
+  house pass: 171 untagged near-park courts, 58 buildings within reach, 41 house outlines
+filtered.osm.pbf: 8981 courts/fields read -> 1087 venues ({'known': 116, 'park': 767, 'school': 204}), 4847 courts dropped
+  courts just outside a public park or school: 502 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 2696 venues
+  parks: 767, losing courts vs the old builder: 10 (1.30%)
+# 10 random KEPT (1087 candidates)
+Tualatin High School	45.358331,-122.770601	school	way/32052874
+Main City Park	45.496241,-122.430746	park	way/142413002
+Kiwanis Field	44.275373,-121.183386	park	way/438478119
+Saint Helens High School	45.849081,-122.836628	school	way/1030672439
+Clinton Park	45.503012,-122.604928	park	way/115707668
+Harper School	43.86531,-117.608067	school	way/1297135196
+Tennis courts	44.93893,-123.007545	park	way/37095535
+Sunnyside School Park	45.515312,-122.62886	park	way/107490806
+Grant Park	45.539645,-122.628913	park	way/84804466
+Somerset West Swim Center/Park	45.544432,-122.866356	park	way/157145597
+
+# 10 random DROPPED (4847 candidates)
+(unnamed)	45.366147,-122.862723	tennis	inside a school site that is not a verified public high school
+Woodburn High School Football Field	45.153676,-122.851183	american_football	no public source places it in a park, public school or rec centre
+(unnamed)	44.068858,-121.365388	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	45.204831,-123.13579	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	43.867415,-121.437072	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	44.059145,-123.023937	american_football,soccer	inside a school site that is not a verified public high school
+(unnamed)	45.503608,-122.800565	tennis	tagged access=private and not in a public park or school
+(unnamed)	44.627284,-123.242534	beach_volleyball	tagged access=private and not in a public park or school
+(unnamed)	45.452254,-122.609434	tennis	inside a school site that is not a verified public high school
+(unnamed)	45.193863,-123.197746	basketball	inside a school site that is not a verified public high school
+

@@ -1,0 +1,31 @@
+padus: 93 invalid polygons repaired, 0 dropped
+  private ground: 55238 areas, 36 recreation grounds, 1598 public areas (131 verified by operator/owner, 0 unmeasured)
+  house pass: 130 untagged near-park courts, 27 buildings within reach, 21 house outlines
+filtered.osm.pbf: 14804 courts/fields read -> 1392 venues ({'known': 193, 'park': 943, 'school': 256}), 7971 courts dropped
+  courts just outside a public park or school: 469 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 3612 venues
+  parks: 943, losing courts vs the old builder: 13 (1.38%)
+# 10 random KEPT (1392 candidates)
+Cobus Creek County Park	41.706966,-86.056395	park	way/318591233
+Baseball field	41.3389,-85.137797	park	way/133116716
+Seberger Park	41.575397,-87.422238	park	way/447324319
+Kelly Park	39.750224,-86.160001	park	way/900961603
+Faculty Park	39.814962,-86.265856	park	way/1025750101
+Rushville Consolidated High School	39.620969,-85.449096	school	way/1085195562
+Martinsville City Park	39.430426,-86.416319	park	way/598383556
+Baseball field	38.074853,-86.020587	park	way/1133770464
+Riverview Park	41.688741,-85.93738	park	way/42693014
+American Football field	38.560162,-86.494862	park	way/686676901
+
+# 10 random DROPPED (7971 candidates)
+(unnamed)	39.824698,-86.374952	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	39.979194,-85.874232	pickleball	no public source places it in a park, public school or rec centre
+(unnamed)	39.574664,-86.477055	soccer	no public source places it in a park, public school or rec centre
+(unnamed)	39.612524,-85.875137	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	39.404909,-86.1655	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	39.883664,-86.042744	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	41.541986,-86.02667	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	41.39945,-85.420397	baseball	no public source places it in a park, public school or rec centre
+Sunnyside Park	41.442196,-86.133812	soccer	no public source places it in a park, public school or rec centre
+Lewisville Community Park	39.808598,-85.355797	baseball	no public source places it in a park, public school or rec centre
+

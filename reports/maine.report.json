@@ -1,0 +1,2835 @@
+{
+  "baseline_venues": 1006,
+  "by_verdict": {
+    "known": 60,
+    "park": 145,
+    "school": 96
+  },
+  "courts_before": 3761,
+  "dropped": 2435,
+  "dropped_by_reason": {
+    "golf or a driving range, not a pickup court": 5,
+    "inside a school site that is not a verified public high school": 697,
+    "named private or commercial": 1,
+    "no public source places it in a park, public school or rec centre": 1614,
+    "tagged access=customers and not in a public park or school": 3,
+    "tagged access=permit and not in a public park or school": 2,
+    "tagged access=private and not in a public park or school": 104,
+    "tagged access=students and not in a public park or school": 6,
+    "untagged court beside a house (within 10 m), not the park's": 3
+  },
+  "house_rule": {
+    "buildings_near": 7,
+    "dropped": 3,
+    "house_max_m2": 400.0,
+    "house_outlines": 6,
+    "limit_m": 10.0,
+    "near_courts": 13
+  },
+  "nearby_public": {
+    "count": 111,
+    "courts": [
+      {
+        "attached_to": null,
+        "id": "way/135300203",
+        "lat": 43.867793,
+        "lon": -70.130532,
+        "name": "Freeport Recreational Area",
+        "reason": "inside recreation ground",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/163779790",
+        "lat": 44.095605,
+        "lon": -70.205173,
+        "name": null,
+        "reason": "just outside Lewiston High School (within 150 m)",
+        "sports": [
+          "hockey"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/205278372",
+        "lat": 45.153268,
+        "lon": -67.402591,
+        "name": "High School Field",
+        "reason": "just outside Woodland Jr-Sr High School (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/220910827",
+        "lat": 44.712335,
+        "lon": -67.468666,
+        "name": "Bob Beal Field",
+        "reason": "just outside Machias Bay Area Schools (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/233625445",
+        "lat": 45.662334,
+        "lon": -68.706908,
+        "name": null,
+        "reason": "just outside Stearns High School (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/271056050",
+        "lat": 45.663093,
+        "lon": -68.704885,
+        "name": null,
+        "reason": "just outside Stearns High School (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/362658100",
+        "lat": 44.32985,
+        "lon": -69.777922,
+        "name": "Calumet Park Basketball Court",
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/362658101",
+        "lat": 44.329904,
+        "lon": -69.777572,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/443238586",
+        "lat": 44.591666,
+        "lon": -69.608085,
+        "name": null,
+        "reason": "just outside Lawrence High School (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/454118001",
+        "id": "way/460309110",
+        "lat": 43.652864,
+        "lon": -70.297545,
+        "name": null,
+        "reason": "just outside Waynflete Athletic Complex (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/468966234",
+        "lat": 43.501206,
+        "lon": -70.386279,
+        "name": null,
+        "reason": "tagged access=permissive",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/485773755",
+        "lat": 43.501277,
+        "lon": -70.386429,
+        "name": null,
+        "reason": "tagged access=permissive",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/485773756",
+        "lat": 43.501201,
+        "lon": -70.386336,
+        "name": null,
+        "reason": "tagged access=permissive",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/531823645",
+        "lat": 43.868313,
+        "lon": -70.129934,
+        "name": null,
+        "reason": "inside recreation ground",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/531823646",
+        "lat": 43.868053,
+        "lon": -70.130194,
+        "name": null,
+        "reason": "inside recreation ground",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/568376748",
+        "lat": 44.214859,
+        "lon": -70.52533,
+        "name": null,
+        "reason": "just outside Oxford Hills Comprehensive High School (within 150 m)",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/604744061",
+        "lat": 44.539304,
+        "lon": -70.453122,
+        "name": "Harlow Field Hockey Pitch",
+        "reason": "just outside Dirigo High School (within 150 m)",
+        "sports": [
+          "field_hockey"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/613869583",
+        "lat": 44.663443,
+        "lon": -70.147603,
+        "name": "Hippach Field",
+        "reason": "run by town of farmington",
+        "sports": [
+          "baseball",
+          "basketball",
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": "way/751769216",
+        "id": "way/678062551",
+        "lat": 43.132854,
+        "lon": -70.63984,
+        "name": null,
+        "reason": "just outside Hartley Mason Reservation (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/722075082",
+        "id": "way/723126715",
+        "lat": 43.444022,
+        "lon": -70.765002,
+        "name": "Basketball",
+        "reason": "just outside Carpentier Park (within 50 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/793225667",
+        "lat": 46.791253,
+        "lon": -68.152136,
+        "name": null,
+        "reason": "just outside Washburn District High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/30763674",
+        "id": "way/816879396",
+        "lat": 43.648312,
+        "lon": -70.260889,
+        "name": null,
+        "reason": "just outside Harbor View Memorial Park (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/850983233",
+        "lat": 44.321337,
+        "lon": -69.764588,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/850983234",
+        "lat": 44.320983,
+        "lon": -69.764036,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/850983242",
+        "lat": 44.321335,
+        "lon": -69.763784,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/854086922",
+        "lat": 44.326654,
+        "lon": -69.779896,
+        "name": "Newman Brann Memorial Baseball Field",
+        "reason": "tagged access=yes",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/880815013",
+        "lat": 43.385812,
+        "lon": -70.462717,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": "way/917900403",
+        "id": "way/917900402",
+        "lat": 44.380165,
+        "lon": -68.967842,
+        "name": null,
+        "reason": "just outside Ruggle's Park (within 50 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/933042486",
+        "lat": 43.749653,
+        "lon": -70.443408,
+        "name": "Field A",
+        "reason": "inside recreation ground",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/933042487",
+        "lat": 43.749765,
+        "lon": -70.439953,
+        "name": "Field G",
+        "reason": "inside recreation ground",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/933042488",
+        "lat": 43.749724,
+        "lon": -70.439065,
+        "name": "Field F",
+        "reason": "inside recreation ground",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/933042489",
+        "lat": 43.749734,
+        "lon": -70.440764,
+        "name": "Field E",
+        "reason": "inside recreation ground",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/933042490",
+        "lat": 43.749824,
+        "lon": -70.441431,
+        "name": "Field D",
+        "reason": "inside recreation ground",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/965708116",
+        "lat": 44.329557,
+        "lon": -69.777349,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/984950629",
+        "lat": 43.914551,
+        "lon": -69.953164,
+        "name": "Edward's Field Basketball Court",
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": "way/318310865",
+        "id": "way/1004789567",
+        "lat": 43.361147,
+        "lon": -70.486621,
+        "name": null,
+        "reason": "just outside Lower Village Park (within 50 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1018567661",
+        "lat": 43.385752,
+        "lon": -70.462271,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1018567662",
+        "lat": 43.385877,
+        "lon": -70.462603,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": "way/443110580",
+        "id": "way/1025373608",
+        "lat": 43.48556,
+        "lon": -70.47531,
+        "name": null,
+        "reason": "just outside Memorial Park (Mayfield) (within 50 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1033939369",
+        "lat": 43.491309,
+        "lon": -70.415164,
+        "name": "Richards Way Field",
+        "reason": "run by city of saco",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": "way/564416229",
+        "id": "way/1035125007",
+        "lat": 43.500026,
+        "lon": -70.437934,
+        "name": null,
+        "reason": "just outside Pepperell Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1072352554",
+        "lat": 43.591103,
+        "lon": -70.341411,
+        "name": null,
+        "reason": "just outside Scarborough High School (within 150 m)",
+        "sports": [
+          "multi"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1072352574",
+        "lat": 43.591369,
+        "lon": -70.341917,
+        "name": "Memorial Park Pickleball Courts",
+        "reason": "just outside Scarborough High School (within 150 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1072352575",
+        "lat": 43.591079,
+        "lon": -70.341749,
+        "name": "Memorial Park Pickleball Courts",
+        "reason": "just outside Scarborough High School (within 150 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1072352582",
+        "lat": 43.590625,
+        "lon": -70.340447,
+        "name": "Municipal Pickleball Courts",
+        "reason": "just outside Scarborough High School (within 150 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1082400723",
+        "lat": 43.749499,
+        "lon": -70.442308,
+        "name": "Field A1",
+        "reason": "inside recreation ground",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1082400724",
+        "lat": 43.749989,
+        "lon": -70.442831,
+        "name": "Field A2",
+        "reason": "inside recreation ground",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1082400725",
+        "lat": 43.749882,
+        "lon": -70.441946,
+        "name": "Field C",
+        "reason": "inside recreation ground",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1082400726",
+        "lat": 43.750011,
+        "lon": -70.442418,
+        "name": "Field B",
+        "reason": "inside recreation ground",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1105079003",
+        "lat": 43.863045,
+        "lon": -69.628057,
+        "name": "Sherman Basketball Court",
+        "reason": "just outside Boothbay Region Schools (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1105079837",
+        "lat": 43.863341,
+        "lon": -69.628971,
+        "name": "Sherman Field",
+        "reason": "run by town of boothbay harbor",
+        "sports": [
+          "american_football",
+          "baseball",
+          "basketball",
+          "pickleball",
+          "soccer"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1143633157",
+        "lat": 44.538754,
+        "lon": -70.451778,
+        "name": "Harlow Football Field",
+        "reason": "just outside Dirigo High School (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1143633164",
+        "lat": 44.538999,
+        "lon": -70.452513,
+        "name": "Bob McPhee Baseball Diamond",
+        "reason": "just outside Dirigo High School (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1143633168",
+        "lat": 44.538146,
+        "lon": -70.449958,
+        "name": null,
+        "reason": "just outside Dirigo High School (within 150 m)",
+        "sports": [
+          "softball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1143676675",
+        "lat": 44.902864,
+        "lon": -70.275629,
+        "name": null,
+        "reason": "just outside Mount Abram Regional High School (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1155250309",
+        "lat": 43.862268,
+        "lon": -69.628366,
+        "name": null,
+        "reason": "just outside Boothbay Region Schools (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1169198622",
+        "lat": 44.130675,
+        "lon": -68.874877,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1190016887",
+        "lat": 44.12399,
+        "lon": -70.889571,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1190020027",
+        "lat": 43.941083,
+        "lon": -70.895587,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1196658221",
+        "lat": 44.836622,
+        "lon": -68.705706,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1219077210",
+        "lat": 44.422051,
+        "lon": -70.767702,
+        "name": null,
+        "reason": "just outside Telstar High School (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1221556898",
+        "lat": 43.8817,
+        "lon": -69.985592,
+        "name": null,
+        "reason": "just outside Brunswick High School (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1225523260",
+        "lat": 46.791136,
+        "lon": -68.151776,
+        "name": null,
+        "reason": "just outside Washburn District High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1226562426",
+        "lat": 43.810507,
+        "lon": -69.631642,
+        "name": null,
+        "reason": "inside recreation ground",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1226562427",
+        "lat": 43.810368,
+        "lon": -69.631246,
+        "name": null,
+        "reason": "inside recreation ground",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1237941834",
+        "lat": 44.052366,
+        "lon": -70.705781,
+        "name": "Bridgton Skatepark",
+        "reason": "tagged access=yes",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1237978116",
+        "lat": 43.863073,
+        "lon": -69.627802,
+        "name": "Sherman Pickleball Court",
+        "reason": "just outside Boothbay Region Schools (within 150 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1237978132",
+        "lat": 43.810418,
+        "lon": -69.631662,
+        "name": null,
+        "reason": "inside recreation ground",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1237978133",
+        "lat": 43.811013,
+        "lon": -69.631265,
+        "name": null,
+        "reason": "inside recreation ground",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1237978134",
+        "lat": 43.810943,
+        "lon": -69.631302,
+        "name": null,
+        "reason": "inside recreation ground",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": "relation/16811229",
+        "id": "way/1237980046",
+        "lat": 43.660647,
+        "lon": -70.272676,
+        "name": null,
+        "reason": "just outside Deering Oaks Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1273555137",
+        "lat": 43.79814,
+        "lon": -70.188201,
+        "name": null,
+        "reason": "just outside Yarmouth High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/1280738428",
+        "id": "way/1280738428",
+        "lat": 43.914736,
+        "lon": -69.827284,
+        "name": "Donnie Small Athletic Complex",
+        "reason": "run by town of bath",
+        "sports": [
+          "baseball",
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1283630971",
+        "lat": 44.269132,
+        "lon": -69.801351,
+        "name": null,
+        "reason": "just outside Hall-Dale Middle & High School (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "relation/17826315",
+        "id": "relation/17826315",
+        "lat": 44.557864,
+        "lon": -70.550347,
+        "name": "Hosmer Field Athletic Complex",
+        "reason": "run by town of rumford",
+        "sports": [
+          "american_football",
+          "baseball",
+          "basketball",
+          "field_hockey",
+          "ice_hockey",
+          "soccer",
+          "softball",
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": "way/1342749398",
+        "id": "way/1342752657",
+        "lat": 43.834225,
+        "lon": -70.248357,
+        "name": null,
+        "reason": "just outside Veterans Memorial Park (within 50 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1351430880",
+        "lat": 44.096553,
+        "lon": -70.205697,
+        "name": "Fleurette Roux Bannon Softball Field",
+        "reason": "just outside Lewiston High School (within 150 m)",
+        "sports": [
+          "softball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1361009033",
+        "lat": 44.80418,
+        "lon": -68.789116,
+        "name": "Bangor Skate Park",
+        "reason": "tagged access=yes",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1373557398",
+        "lat": 44.538514,
+        "lon": -70.451042,
+        "name": "Harlow Skatepark",
+        "reason": "just outside Dirigo High School (within 150 m)",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1376780853",
+        "lat": 45.926958,
+        "lon": -68.438572,
+        "name": null,
+        "reason": "just outside Katahdin Middle/High School (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1376780854",
+        "lat": 45.926865,
+        "lon": -68.438463,
+        "name": null,
+        "reason": "just outside Katahdin Middle/High School (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1411056690",
+        "lat": 45.163564,
+        "lon": -67.240372,
+        "name": null,
+        "reason": "just outside Calais Middle/High School (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1450382201",
+        "lat": 44.834205,
+        "lon": -70.35051,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1456304151",
+        "lat": 44.229791,
+        "lon": -69.785297,
+        "name": null,
+        "reason": "just outside Gardiner Area High School (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1471741991",
+        "lat": 45.152698,
+        "lon": -67.402498,
+        "name": null,
+        "reason": "just outside Woodland Jr-Sr High School (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1471741992",
+        "lat": 45.152478,
+        "lon": -67.402431,
+        "name": null,
+        "reason": "just outside Woodland Jr-Sr High School (within 150 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1471741993",
+        "lat": 45.152525,
+        "lon": -67.402317,
+        "name": null,
+        "reason": "just outside Woodland Jr-Sr High School (within 150 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1471741994",
+        "lat": 45.1528,
+        "lon": -67.402544,
+        "name": null,
+        "reason": "just outside Woodland Jr-Sr High School (within 150 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1481427792",
+        "lat": 45.663653,
+        "lon": -68.705945,
+        "name": null,
+        "reason": "just outside Stearns High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1481427793",
+        "lat": 45.663643,
+        "lon": -68.705729,
+        "name": null,
+        "reason": "just outside Stearns High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1481427794",
+        "lat": 45.663314,
+        "lon": -68.70571,
+        "name": null,
+        "reason": "just outside Stearns High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1481427795",
+        "lat": 45.663323,
+        "lon": -68.70593,
+        "name": null,
+        "reason": "just outside Stearns High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1481427796",
+        "lat": 45.663492,
+        "lon": -68.705823,
+        "name": null,
+        "reason": "just outside Stearns High School (within 150 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1481427797",
+        "lat": 45.663852,
+        "lon": -68.706162,
+        "name": null,
+        "reason": "just outside Stearns High School (within 150 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1481427798",
+        "lat": 45.664013,
+        "lon": -68.706366,
+        "name": null,
+        "reason": "just outside Stearns High School (within 150 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1481427799",
+        "lat": 45.663974,
+        "lon": -68.706108,
+        "name": null,
+        "reason": "just outside Stearns High School (within 150 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1481432462",
+        "lat": 44.837332,
+        "lon": -69.270329,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1481432463",
+        "lat": 44.8375,
+        "lon": -69.270355,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1481636406",
+        "lat": 45.459119,
+        "lon": -69.597702,
+        "name": null,
+        "reason": "just outside Greenville Consolidated School (within 150 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1486816344",
+        "lat": 44.026575,
+        "lon": -70.968961,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1486816345",
+        "lat": 44.026573,
+        "lon": -70.968782,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": "way/1350178856",
+        "id": "way/1499175966",
+        "lat": 44.109042,
+        "lon": -70.379285,
+        "name": null,
+        "reason": "just outside Mechanic Falls Recreation Area (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1531794311",
+        "lat": 44.413669,
+        "lon": -70.788026,
+        "name": "Davis Park Skate Park",
+        "reason": "tagged access=yes",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1531794320",
+        "lat": 44.414685,
+        "lon": -70.795308,
+        "name": "Davis Park Basketball Court",
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball",
+          "pickleball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1544087713",
+        "lat": 44.210734,
+        "lon": -70.529799,
+        "name": null,
+        "reason": "just outside Oxford Hills Comprehensive High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1544090059",
+        "lat": 43.792608,
+        "lon": -70.193549,
+        "name": null,
+        "reason": "just outside Yarmouth High School (within 150 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1554377048",
+        "lat": 43.863114,
+        "lon": -69.629258,
+        "name": null,
+        "reason": "just outside Boothbay Region Schools (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1554377049",
+        "lat": 43.863447,
+        "lon": -69.629004,
+        "name": null,
+        "reason": "just outside Boothbay Region Schools (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1554377050",
+        "lat": 43.863173,
+        "lon": -69.62929,
+        "name": null,
+        "reason": "just outside Boothbay Region Schools (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1562946299",
+        "lat": 44.429609,
+        "lon": -69.014768,
+        "name": null,
+        "reason": "just outside Belfast Area High School (within 150 m)",
+        "sports": [
+          "softball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1567404443",
+        "lat": 44.427438,
+        "lon": -69.007491,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "known"
+      }
+    ],
+    "limit_m": 150,
+    "untagged_limit_m": 50
+  },
+  "padus_polygons": 1274,
+  "padus_repaired": 87,
+  "padus_unrepaired": 0,
+  "park_courts": {
+    "examples": [
+      {
+        "id": "relation/20302585",
+        "lost": 8,
+        "name": "Presumpscot Park",
+        "new": 5,
+        "old": 13
+      },
+      {
+        "id": "way/1082496614",
+        "lost": 1,
+        "name": "Pickleball courts",
+        "new": 3,
+        "old": 4
+      }
+    ],
+    "parks": 145,
+    "rate": 0.0138,
+    "regressed": 2
+  },
+  "parks_unmeasured": 0,
+  "parks_verified_by_agency": 58,
+  "pickleball": {
+    "added": 0,
+    "added_names": [],
+    "left_to_osm": 0,
+    "merged": 0,
+    "source": null
+  },
+  "private_ground_areas": 17569,
+  "public_areas": 447,
+  "recreation_ground_areas": 8,
+  "school_campuses": 96,
+  "schools_9_12": 28644,
+  "state": "maine",
+  "unproven_school_areas": [
+    {
+      "dropped": 7,
+      "id": "relation/16079807",
+      "kept": 0,
+      "name": "Washington Academy"
+    },
+    {
+      "dropped": 9,
+      "id": "relation/16191038",
+      "kept": 0,
+      "name": "Gould Academy"
+    },
+    {
+      "dropped": 5,
+      "id": "relation/17483836",
+      "kept": 0,
+      "name": "North Yarmouth Academy"
+    },
+    {
+      "dropped": 5,
+      "id": "relation/17581547",
+      "kept": 0,
+      "name": "Hyde School"
+    },
+    {
+      "dropped": 7,
+      "id": "relation/17996997",
+      "kept": 0,
+      "name": "Hebron Academy"
+    },
+    {
+      "dropped": 4,
+      "id": "relation/18868981",
+      "kept": 0,
+      "name": "Lubec Elementary School"
+    },
+    {
+      "dropped": 10,
+      "id": "relation/18977740",
+      "kept": 0,
+      "name": "Foxcroft Academy"
+    },
+    {
+      "dropped": 4,
+      "id": "relation/20586418",
+      "kept": 0,
+      "name": "Lincoln Academy"
+    },
+    {
+      "dropped": 1,
+      "id": "relation/8540851",
+      "kept": 0,
+      "name": "Samuel L. Wagner Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "relation/8542564",
+      "kept": 0,
+      "name": "Samuel L. Wagner Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1001571837",
+      "kept": 0,
+      "name": "Buxton Center Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1002825343",
+      "kept": 0,
+      "name": "Jack Memorial"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1006659300",
+      "kept": 0,
+      "name": "Line Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1024981845",
+      "kept": 0,
+      "name": "John F. Kennedy Memorial School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1031863193",
+      "kept": 0,
+      "name": "Eslie J. Parquette School"
+    },
+    {
+      "dropped": 10,
+      "id": "way/1032689854",
+      "kept": 0,
+      "name": "Saco Middle School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1034593351",
+      "kept": 0,
+      "name": "Young School"
+    },
+    {
+      "dropped": 6,
+      "id": "way/1037355041",
+      "kept": 0,
+      "name": ""
+    },
+    {
+      "dropped": 1,
+      "id": "way/1049187996",
+      "kept": 0,
+      "name": "George E. Jack Elementary School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1049397700",
+      "kept": 0,
+      "name": "Edna Libby Elementary School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1054806063",
+      "kept": 0,
+      "name": "Sacopee Valley Elementary School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1054806087",
+      "kept": 0,
+      "name": "Sacopee Valley Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/105678166",
+      "kept": 0,
+      "name": "Dr. Lewis S. Libby School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/105679195",
+      "kept": 0,
+      "name": "Veazie Community School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/105680730",
+      "kept": 0,
+      "name": "Fruit Street School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1069719445",
+      "kept": 0,
+      "name": "Blue Point Primary School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1072619919",
+      "kept": 0,
+      "name": "Scarborough Middle School"
+    },
+    {
+      "dropped": 5,
+      "id": "way/1079425770",
+      "kept": 0,
+      "name": "Sebago Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1080454745",
+      "kept": 0,
+      "name": "Waterford Memorial School"
+    },
+    {
+      "dropped": 5,
+      "id": "way/1082424819",
+      "kept": 0,
+      "name": "Great Falls Elementary School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1084934126",
+      "kept": 0,
+      "name": "Village Elementary School"
+    },
+    {
+      "dropped": 7,
+      "id": "way/1086259794",
+      "kept": 0,
+      "name": "Gorham Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1100838502",
+      "kept": 0,
+      "name": "Andover Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1103742062",
+      "kept": 0,
+      "name": "Lincoln School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1105084970",
+      "kept": 0,
+      "name": "Southport Central School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1105554211",
+      "kept": 0,
+      "name": "Center for Teaching and Learning"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1118722813",
+      "kept": 0,
+      "name": "Wiscasset Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1123380486",
+      "kept": 0,
+      "name": "Ogunquit Village School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1145459275",
+      "kept": 0,
+      "name": "Indian Township School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1178718266",
+      "kept": 0,
+      "name": "Ash Point Community School"
+    },
+    {
+      "dropped": 5,
+      "id": "way/118259859",
+      "kept": 0,
+      "name": "Mattanawcook Junior High School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1214098117",
+      "kept": 0,
+      "name": "Horace Mitchell Primary School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1218565514",
+      "kept": 0,
+      "name": "Dresden Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1219102978",
+      "kept": 0,
+      "name": "Lisbon Community School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1222838799",
+      "kept": 0,
+      "name": "Chebeague Island School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1241489324",
+      "kept": 0,
+      "name": "Princeton Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1242302679",
+      "kept": 0,
+      "name": "Ella P. Burr Elementary School"
+    },
+    {
+      "dropped": 10,
+      "id": "way/1268234780",
+      "kept": 0,
+      "name": "Saint Dominic Academy"
+    },
+    {
+      "dropped": 5,
+      "id": "way/1268739093",
+      "kept": 0,
+      "name": "Sanford Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1270941440",
+      "kept": 0,
+      "name": "Sea Road School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1270941442",
+      "kept": 0,
+      "name": "Kennebunk Elementary School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1270941443",
+      "kept": 0,
+      "name": "Middle School of the Kennebunks"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1270942059",
+      "kept": 0,
+      "name": "Mildred L. Day School"
+    },
+    {
+      "dropped": 5,
+      "id": "way/1273832310",
+      "kept": 0,
+      "name": "Frank H. Harrison Middle School"
+    },
+    {
+      "dropped": 6,
+      "id": "way/1273894689",
+      "kept": 0,
+      "name": "Biddeford Schools"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1273894690",
+      "kept": 0,
+      "name": "Biddeford Primary School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1274464203",
+      "kept": 0,
+      "name": "Woolwich Central School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1281984538",
+      "kept": 0,
+      "name": "Patricia A. Duran School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1282645468",
+      "kept": 0,
+      "name": "Troy A. Howard Middle School"
+    },
+    {
+      "dropped": 5,
+      "id": "way/1283736868",
+      "kept": 0,
+      "name": "Mountain Valley Community School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1284763844",
+      "kept": 0,
+      "name": "Katahdin Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1285008375",
+      "kept": 0,
+      "name": "Eastport Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1285801210",
+      "kept": 0,
+      "name": "Edna Drinkwater School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1301615026",
+      "kept": 0,
+      "name": "Great Salt Bay Community School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1301901536",
+      "kept": 0,
+      "name": "Reiche School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1301903848",
+      "kept": 0,
+      "name": "Amanda C. Rowe Elementary School"
+    },
+    {
+      "dropped": 8,
+      "id": "way/1301905559",
+      "kept": 0,
+      "name": "Lyman Moore Middle School"
+    },
+    {
+      "dropped": 6,
+      "id": "way/1302368437",
+      "kept": 0,
+      "name": "Merrymeeting Adult Education"
+    },
+    {
+      "dropped": 5,
+      "id": "way/1302368438",
+      "kept": 0,
+      "name": "Mount Ararat Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1305140979",
+      "kept": 0,
+      "name": "Westbrook Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1305140982",
+      "kept": 0,
+      "name": "Saccarappa School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1312248649",
+      "kept": 0,
+      "name": "Stevens Brook Elementrary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1312717423",
+      "kept": 0,
+      "name": "Oxford Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1312717747",
+      "kept": 0,
+      "name": "Agnes Gray Elementary School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1312718281",
+      "kept": 0,
+      "name": "Oxford Hills Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1312718282",
+      "kept": 0,
+      "name": "Paris Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1312718923",
+      "kept": 0,
+      "name": "Hebron Station School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1315225600",
+      "kept": 0,
+      "name": "Dirigo Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1315225601",
+      "kept": 0,
+      "name": "T.W. Kelly Dirigo Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1319002032",
+      "kept": 0,
+      "name": "Long Island School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1319005895",
+      "kept": 0,
+      "name": "Gray-New Gloucester Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1319005896",
+      "kept": 0,
+      "name": "Burchard A. Dunn School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1319014669",
+      "kept": 0,
+      "name": "Durham Community School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1319017074",
+      "kept": 0,
+      "name": "Mast Landing School"
+    },
+    {
+      "dropped": 6,
+      "id": "way/1319017075",
+      "kept": 0,
+      "name": "Freeport Middle School"
+    },
+    {
+      "dropped": 6,
+      "id": "way/1319017076",
+      "kept": 0,
+      "name": "RSU #5 Schools"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1319031117",
+      "kept": 0,
+      "name": "Stratton School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1324377939",
+      "kept": 0,
+      "name": "Day Mountain Regional Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1324377943",
+      "kept": 0,
+      "name": "Phillips Elementary School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1324377947",
+      "kept": 0,
+      "name": "Academy Hill School"
+    },
+    {
+      "dropped": 9,
+      "id": "way/1339961095",
+      "kept": 0,
+      "name": "Richmond Middle and High School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1339995829",
+      "kept": 0,
+      "name": "Marcia Buker Elementary School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1340154174",
+      "kept": 0,
+      "name": "Bristol Consolidated School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1340156816",
+      "kept": 0,
+      "name": "South Bristol School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1340831297",
+      "kept": 0,
+      "name": "Jefferson Village School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1349140254",
+      "kept": 0,
+      "name": "Woodside Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1349427904",
+      "kept": 0,
+      "name": "Sherwood Heights Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1349427905",
+      "kept": 0,
+      "name": "Walton School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1349460136",
+      "kept": 0,
+      "name": "Carrie Ricker School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1349460137",
+      "kept": 0,
+      "name": "Libby Tozier School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1349820707",
+      "kept": 0,
+      "name": "Farwell Elementary School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1349820708",
+      "kept": 0,
+      "name": "Montello Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1349820709",
+      "kept": 0,
+      "name": "Raymond A. Geiger Elementary School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1351269500",
+      "kept": 0,
+      "name": "South School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1352800096",
+      "kept": 0,
+      "name": "Chelsea Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1352839461",
+      "kept": 0,
+      "name": "Georgetown Central School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1354525175",
+      "kept": 0,
+      "name": "Mount Blue Regional Schools"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1354824442",
+      "kept": 0,
+      "name": "Warren Community School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1354825465",
+      "kept": 0,
+      "name": "Prescott Memorial School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1356011384",
+      "kept": 0,
+      "name": "Saint George School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1356022276",
+      "kept": 0,
+      "name": "Camden Rockport Elementary School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1356288831",
+      "kept": 0,
+      "name": "Sebasticook Valley Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1359638668",
+      "kept": 0,
+      "name": "Morse Memorial School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1360771676",
+      "kept": 0,
+      "name": "Pittston-Randolph Consolidated School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1361215586",
+      "kept": 0,
+      "name": "China Middle School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1361219637",
+      "kept": 0,
+      "name": "Belgrade Central School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1362325591",
+      "kept": 0,
+      "name": "George J. Mitchell School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1362458670",
+      "kept": 0,
+      "name": "Vassalboro Community School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1362745575",
+      "kept": 0,
+      "name": "Benton Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1362747003",
+      "kept": 0,
+      "name": "Clinton Elementary School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1362886402",
+      "kept": 0,
+      "name": "Manchester Elementary School"
+    },
+    {
+      "dropped": 11,
+      "id": "way/1363154856",
+      "kept": 0,
+      "name": "Winthrop Grade School"
+    },
+    {
+      "dropped": 8,
+      "id": "way/1363621897",
+      "kept": 0,
+      "name": "Ellsworth Elementary Middle School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1364059336",
+      "kept": 0,
+      "name": "Sedgwick Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1364375194",
+      "kept": 0,
+      "name": "Mount Desert Elementary School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1364375195",
+      "kept": 0,
+      "name": "Pemetic Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1364375196",
+      "kept": 0,
+      "name": "Tremont Consolidated School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1364375199",
+      "kept": 0,
+      "name": "Trenton Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1365396655",
+      "kept": 0,
+      "name": "Mountain View School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1365398095",
+      "kept": 0,
+      "name": "Peninsula School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1366033934",
+      "kept": 0,
+      "name": "Dedham School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1366114114",
+      "kept": 0,
+      "name": "Airline Community School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1367094546",
+      "kept": 0,
+      "name": "Harrington Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1368183600",
+      "kept": 0,
+      "name": "Beals Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1368192906",
+      "kept": 0,
+      "name": "Cherryfield Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1369414679",
+      "kept": 0,
+      "name": "Whiting Village School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1369415423",
+      "kept": 0,
+      "name": "Elm Street School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1369416277",
+      "kept": 0,
+      "name": "Fort O'Brien School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1370011761",
+      "kept": 0,
+      "name": "Calais Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1370378806",
+      "kept": 0,
+      "name": "Lee Winn Elementary School"
+    },
+    {
+      "dropped": 5,
+      "id": "way/1370774546",
+      "kept": 0,
+      "name": "Mill Pond School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1372764080",
+      "kept": 0,
+      "name": "Pine Street Elementary School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1373393125",
+      "kept": 0,
+      "name": "Washburn District Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1375310035",
+      "kept": 0,
+      "name": "Garret Schenck Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1375310036",
+      "kept": 0,
+      "name": "Carrabec Community School"
+    },
+    {
+      "dropped": 7,
+      "id": "way/1375343546",
+      "kept": 0,
+      "name": "Madison Junior Senior High School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1375343547",
+      "kept": 0,
+      "name": "Main Street Middle School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1375471079",
+      "kept": 0,
+      "name": "Harmony Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1375615354",
+      "kept": 0,
+      "name": "Canaan Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1375716593",
+      "kept": 0,
+      "name": "Ridge View Community School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1375865470",
+      "kept": 0,
+      "name": ""
+    },
+    {
+      "dropped": 3,
+      "id": "way/1375868298",
+      "kept": 0,
+      "name": "Maine Central Institute"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1375995281",
+      "kept": 0,
+      "name": "Somerset Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1377465014",
+      "kept": 0,
+      "name": "Holden Elementary School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1390281878",
+      "kept": 0,
+      "name": "Chop Point School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1393070498",
+      "kept": 0,
+      "name": "Messalonskee Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1393070499",
+      "kept": 0,
+      "name": "Williams Elementary School"
+    },
+    {
+      "dropped": 5,
+      "id": "way/1393070969",
+      "kept": 0,
+      "name": "Winslow Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1393075197",
+      "kept": 0,
+      "name": "Robert V. Connors Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1393075198",
+      "kept": 0,
+      "name": "Governor James B. Longley School"
+    },
+    {
+      "dropped": 5,
+      "id": "way/1393078966",
+      "kept": 0,
+      "name": "Oceanside Middle School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1393078967",
+      "kept": 0,
+      "name": "Thomaston Grammar School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1393079961",
+      "kept": 0,
+      "name": "Medomak Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1393931151",
+      "kept": 0,
+      "name": "Tripp Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1394893281",
+      "kept": 0,
+      "name": "Gardiner Regional Middle School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1409647963",
+      "kept": 0,
+      "name": "Mount View Elementary and Middle Schools"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1411060566",
+      "kept": 0,
+      "name": "Fourteenth Street School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1424486959",
+      "kept": 0,
+      "name": "Cape Elizabeth Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1496322237",
+      "kept": 0,
+      "name": "Kermit Nickerson Elementary School"
+    },
+    {
+      "dropped": 5,
+      "id": "way/1551105315",
+      "kept": 0,
+      "name": "Bonny Eagle Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1562962189",
+      "kept": 0,
+      "name": "Captain Albert W. Stevens Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1573464743",
+      "kept": 0,
+      "name": "Winthrop Middle School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1579949321",
+      "kept": 0,
+      "name": "Bruce M. Whittier Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/192343132",
+      "kept": 0,
+      "name": "James F. Doughty School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/192837074",
+      "kept": 0,
+      "name": "Mary Snow School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/192864098",
+      "kept": 0,
+      "name": "Crescent Park School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/279026430",
+      "kept": 0,
+      "name": "Brunswick Junior High School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/279026431",
+      "kept": 0,
+      "name": "Harriet Beecher Stowe Elementary School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/308160772",
+      "kept": 0,
+      "name": "Fort Kent Elementary School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/320048816",
+      "kept": 0,
+      "name": "Massabesic Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/329021678",
+      "kept": 0,
+      "name": "Fisher-Mitchell School"
+    },
+    {
+      "dropped": 9,
+      "id": "way/355196702",
+      "kept": 0,
+      "name": "East Millinocket Schools"
+    },
+    {
+      "dropped": 6,
+      "id": "way/420109166",
+      "kept": 0,
+      "name": "Fryeburg Academy"
+    },
+    {
+      "dropped": 3,
+      "id": "way/43321008",
+      "kept": 0,
+      "name": "Brewer Community School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/443044206",
+      "kept": 0,
+      "name": "William S. Cohen School"
+    },
+    {
+      "dropped": 7,
+      "id": "way/455408209",
+      "kept": 0,
+      "name": "Cheverus High School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/455496951",
+      "kept": 0,
+      "name": "East End Community School"
+    },
+    {
+      "dropped": 8,
+      "id": "way/456201875",
+      "kept": 0,
+      "name": "Gerald E. Talbot Community School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/456203243",
+      "kept": 0,
+      "name": "Ocean Avenue Elementary School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/456211499",
+      "kept": 0,
+      "name": "Dora L. Small School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/469780228",
+      "kept": 0,
+      "name": "Former Daniel F. Mahoney Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/469780229",
+      "kept": 0,
+      "name": "Frank I. Brown School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/474801313",
+      "kept": 0,
+      "name": "Waterville Junior High School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/498594009",
+      "kept": 0,
+      "name": "Camden-Rockport Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/508253281",
+      "kept": 0,
+      "name": "Lewiston Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/509619234",
+      "kept": 0,
+      "name": "H.B. Emery Junior Memorial Elementary School"
+    },
+    {
+      "dropped": 6,
+      "id": "way/526500056",
+      "kept": 1,
+      "name": "J.A. Leonard Middle School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/544929536",
+      "kept": 0,
+      "name": "Old Town Elementary School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/611315937",
+      "kept": 0,
+      "name": "Whitefield Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/612088319",
+      "kept": 0,
+      "name": "Sabattus Primary School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/612088327",
+      "kept": 0,
+      "name": "Oak Hill Middle School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/614069520",
+      "kept": 0,
+      "name": "Molly Ockett School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/616959237",
+      "kept": 0,
+      "name": "Helen A. Thompson School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/678184995",
+      "kept": 0,
+      "name": "Village Elementary School"
+    },
+    {
+      "dropped": 6,
+      "id": "way/704718572",
+      "kept": 0,
+      "name": "Limestone Community School"
+    },
+    {
+      "dropped": 14,
+      "id": "way/708238280",
+      "kept": 0,
+      "name": "Berwick Academy"
+    },
+    {
+      "dropped": 2,
+      "id": "way/723126717",
+      "kept": 0,
+      "name": "Carl J. Lamb Elemetary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/724027675",
+      "kept": 0,
+      "name": "Saint Thomas School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/740733175",
+      "kept": 0,
+      "name": "Vivian E. Hussey School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/740733199",
+      "kept": 0,
+      "name": "Eric L. Knowlton School"
+    },
+    {
+      "dropped": 6,
+      "id": "way/740733210",
+      "kept": 0,
+      "name": "Noble Middle School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/741233400",
+      "kept": 0,
+      "name": "Mary Hurd Academy"
+    },
+    {
+      "dropped": 2,
+      "id": "way/741233422",
+      "kept": 0,
+      "name": "North Berwick Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/743336881",
+      "kept": 0,
+      "name": "Marshwood Great Works School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/745248416",
+      "kept": 0,
+      "name": "Lebanon Schools"
+    },
+    {
+      "dropped": 1,
+      "id": "way/746356015",
+      "kept": 0,
+      "name": "Alfred Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/751769206",
+      "kept": 0,
+      "name": "York Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/752107303",
+      "kept": 0,
+      "name": "Coastal Ridge Elementary School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/753455792",
+      "kept": 0,
+      "name": "Bridgton Academy"
+    },
+    {
+      "dropped": 3,
+      "id": "way/761831549",
+      "kept": 0,
+      "name": "Acton Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/766752164",
+      "kept": 0,
+      "name": "New Suncook School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/796682309",
+      "kept": 0,
+      "name": "Bucksport Middle School"
+    },
+    {
+      "dropped": 5,
+      "id": "way/814438999",
+      "kept": 0,
+      "name": "MSAD #51 Schools"
+    },
+    {
+      "dropped": 3,
+      "id": "way/814754059",
+      "kept": 0,
+      "name": "Marshwood Middle School"
+    },
+    {
+      "dropped": 9,
+      "id": "way/814754072",
+      "kept": 0,
+      "name": "Shapleigh School"
+    },
+    {
+      "dropped": 9,
+      "id": "way/847802366",
+      "kept": 0,
+      "name": "Kents Hill School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/850654189",
+      "kept": 0,
+      "name": "South Portland Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/851896123",
+      "kept": 0,
+      "name": "Sylvio J. Gilbert School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/859714621",
+      "kept": 0,
+      "name": "Greater Portland Christian School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/941121284",
+      "kept": 0,
+      "name": "Farrington Elementary School"
+    },
+    {
+      "dropped": 13,
+      "id": "way/975261477",
+      "kept": 0,
+      "name": "Thornton Academy"
+    },
+    {
+      "dropped": 3,
+      "id": "way/975318108",
+      "kept": 0,
+      "name": "Indian Island School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/993437898",
+      "kept": 0,
+      "name": "Dayton Consolidated School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/997120862",
+      "kept": 0,
+      "name": "Hollis Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/998142260",
+      "kept": 0,
+      "name": "Eliot Elementary School"
+    }
+  ],
+  "venues_after": 301
+}

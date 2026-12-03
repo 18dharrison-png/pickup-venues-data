@@ -1,0 +1,31 @@
+padus: 560 invalid polygons repaired, 5 dropped
+  private ground: 110648 areas, 125 recreation grounds, 4618 public areas (472 verified by operator/owner, 0 unmeasured)
+  house pass: 438 untagged near-park courts, 299 buildings within reach, 199 house outlines
+filtered.osm.pbf: 35094 courts/fields read -> 3592 venues ({'known': 402, 'park': 2643, 'school': 547}), 19573 courts dropped
+  courts just outside a public park or school: 1441 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 9956 venues
+  parks: 2643, losing courts vs the old builder: 41 (1.55%)
+# 10 random KEPT (3592 candidates)
+South Bronx Campus	40.818104,-73.911756	school	way/1546603636
+Harrison Apar Field of Dreams	41.291841,-73.785067	park	way/1208859295
+Mill Pond Park	40.822831,-73.931676	park	way/230064839
+Plainview Community Playground P-8	40.774548,-73.476041	park	way/555001800
+Clark Reservation State Park	42.994528,-76.095325	park	relation/6462029
+Rosemont Park	42.675839,-73.801318	park	way/105549152
+Hyatt Field Park	40.982751,-73.801975	park	way/875807293
+Mullen Park	42.870742,-78.829588	park	way/446580383
+Field #2	43.095026,-77.446102	park	way/1083788656
+Cantiague Park	40.772021,-73.546707	park	way/190712817
+
+# 10 random DROPPED (19573 candidates)
+(unnamed)	40.780267,-73.478873	pickleball	inside a school site that is not a verified public high school
+(unnamed)	43.169585,-76.582806	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	42.726829,-73.675262	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	40.59187,-74.150852	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	42.81701,-78.806188	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	40.888409,-73.905367	baseball	inside a school site that is not a verified public high school
+(unnamed)	40.824165,-73.613082	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	40.849207,-73.440564	tennis	no public source places it in a park, public school or rec centre
+Abner Doubleday Baseball Field	43.007319,-73.837448	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	43.015299,-78.699682	golf	golf or a driving range, not a pickup court
+

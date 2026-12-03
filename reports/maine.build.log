@@ -1,0 +1,31 @@
+padus: 87 invalid polygons repaired, 0 dropped
+  private ground: 17569 areas, 8 recreation grounds, 447 public areas (58 verified by operator/owner, 0 unmeasured)
+  house pass: 13 untagged near-park courts, 7 buildings within reach, 6 house outlines
+filtered.osm.pbf: 3761 courts/fields read -> 301 venues ({'known': 60, 'park': 145, 'school': 96}), 2435 courts dropped
+  courts just outside a public park or school: 111 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 1006 venues
+  parks: 145, losing courts vs the old builder: 2 (1.38%)
+# 10 random KEPT (301 candidates)
+Guilford Recreation Park	45.168624,-69.37701	park	way/1376889470
+Rummel Field	44.533714,-69.659724	park	way/1284142563
+Paul Soucie Memorial Sports Complex	46.855837,-68.016681	park	way/326711111
+Old Orchard Beach High School	43.517372,-70.39559	school	way/1037355047
+KSB Soccer Field	44.54351,-69.604509	park	way/1100865070
+Massabesic High School	43.533511,-70.724527	school	way/766357632
+Searsport District Schools	44.463957,-68.926673	school	way/1143805629
+Baseball field	44.340082,-68.060082	park	way/174298562
+Edward's Field Basketball Court	43.914551,-69.953164	known	way/984950629
+Van Buren District School	47.160365,-67.943763	school	way/1079650672
+
+# 10 random DROPPED (2435 candidates)
+(unnamed)	44.187619,-69.49147	tennis	no public source places it in a park, public school or rec centre
+Belfast City Park	44.415342,-68.993145	pickleball	no public source places it in a park, public school or rec centre
+(unnamed)	44.93088,-69.928849	running	no public source places it in a park, public school or rec centre
+William A. Clark Field	44.039097,-69.538162	soccer	inside a school site that is not a verified public high school
+(unnamed)	45.429753,-68.318515	baseball	inside a school site that is not a verified public high school
+(unnamed)	47.248439,-68.581598	soccer	inside a school site that is not a verified public high school
+(unnamed)	44.019058,-70.957174	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	43.403136,-70.412902	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	45.633675,-68.569525	soccer	inside a school site that is not a verified public high school
+(unnamed)	44.530648,-67.616871	tennis	no public source places it in a park, public school or rec centre
+

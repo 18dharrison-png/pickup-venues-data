@@ -1,0 +1,31 @@
+padus: 417 invalid polygons repaired, 1 dropped
+  private ground: 84780 areas, 39 recreation grounds, 2241 public areas (396 verified by operator/owner, 0 unmeasured)
+  house pass: 181 untagged near-park courts, 47 buildings within reach, 35 house outlines
+filtered.osm.pbf: 18391 courts/fields read -> 1809 venues ({'known': 279, 'park': 1247, 'school': 283}), 10906 courts dropped
+  courts just outside a public park or school: 500 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 4920 venues
+  parks: 1247, losing courts vs the old builder: 16 (1.28%)
+# 10 random KEPT (1809 candidates)
+Tom White Baseball Fields	35.381105,-81.360225	park	way/322554653
+Berkeley Park	35.370586,-77.938155	park	way/1311662678
+Gaylord Perry Park	35.856356,-77.069158	park	way/33081817
+Mccray Park	35.711745,-79.829535	park	way/545284411
+Softball field	34.328358,-78.686235	park	way/1011944271
+Baseball field	35.79627,-78.898314	known	way/108649906
+Olde Providence Park	35.11282,-80.799358	park	way/824716657
+Baseball field	34.157658,-78.85835	park	way/427847082
+Cedar Fork District Park	35.824198,-78.820156	park	way/113759557
+Hornbeam Park	35.997141,-77.814156	park	way/33052274
+
+# 10 random DROPPED (10906 candidates)
+(unnamed)	36.14646,-79.87372	tennis	inside a school site that is not a verified public high school
+(unnamed)	36.096337,-79.501637	american_football	no public source places it in a park, public school or rec centre
+(unnamed)	35.945375,-78.950741	tennis	tagged access=private and not in a public park or school
+(unnamed)	35.700699,-78.067671	baseball	inside a school site that is not a verified public high school
+(unnamed)	35.946356,-77.845396	soccer	no public source places it in a park, public school or rec centre
+(unnamed)	36.04069,-80.393376	multi	no public source places it in a park, public school or rec centre
+(unnamed)	35.588646,-77.398276	tennis	tagged access=private and not in a public park or school
+(unnamed)	35.506446,-80.869867	tennis	no public source places it in a park, public school or rec centre
+Frazier Field	36.108648,-78.303863	soccer	no public source places it in a park, public school or rec centre
+(unnamed)	36.301064,-76.790542	basketball	no public source places it in a park, public school or rec centre
+

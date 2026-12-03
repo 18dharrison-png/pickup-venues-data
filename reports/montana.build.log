@@ -1,0 +1,31 @@
+padus: 94 invalid polygons repaired, 0 dropped
+  private ground: 8976 areas, 10 recreation grounds, 531 public areas (22 verified by operator/owner, 0 unmeasured)
+  house pass: 24 untagged near-park courts, 7 buildings within reach, 3 house outlines
+filtered.osm.pbf: 2305 courts/fields read -> 350 venues ({'known': 36, 'park': 218, 'school': 96}), 1122 courts dropped
+  courts just outside a public park or school: 150 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 801 venues
+  parks: 218, losing courts vs the old builder: 3 (1.38%)
+# 10 random KEPT (350 candidates)
+Optimist Park	48.547033,-109.701657	park	way/340312642
+Soccer field	47.514286,-111.218145	park	way/152138966
+Dale Clawson Complex at Playfair Park	46.840542,-114.014802	park	way/467098181
+Great Falls High School	47.501297,-111.274716	school	way/963471050
+Cinders Field	46.010568,-112.546835	park	way/1218122823
+Rocky Boy Public Schools	48.257468,-109.783415	school	way/1296138943
+Highwood Public Schools	47.584155,-110.797452	school	way/731786588
+Superior Public Schools	47.187461,-114.879139	school	way/1339917748
+West Bank Park	47.515303,-111.310335	known	way/405795207
+Beach Volleyball courts	45.794575,-108.52088	park	way/842497494
+
+# 10 random DROPPED (1122 candidates)
+Centennial Park	45.214365,-112.626096	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	48.014195,-111.069807	basketball	no public source places it in a park, public school or rec centre
+Eva Horning Park	47.190697,-114.885669	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	48.194087,-106.617076	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	46.660526,-113.148204	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	46.673913,-114.016152	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	47.010024,-114.227493	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	47.555799,-109.372908	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	46.592146,-111.906982	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	46.253653,-114.154377	baseball	no public source places it in a park, public school or rec centre
+

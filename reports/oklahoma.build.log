@@ -1,0 +1,31 @@
+padus: 84 invalid polygons repaired, 0 dropped
+  private ground: 18286 areas, 26 recreation grounds, 1210 public areas (183 verified by operator/owner, 0 unmeasured)
+  house pass: 83 untagged near-park courts, 7 buildings within reach, 3 house outlines
+filtered.osm.pbf: 6861 courts/fields read -> 844 venues ({'known': 99, 'park': 581, 'school': 164}), 3596 courts dropped
+  courts just outside a public park or school: 225 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 1964 venues
+  parks: 581, losing courts vs the old builder: 4 (0.69%)
+# 10 random KEPT (844 candidates)
+Edwards Park	35.482651,-97.461818	park	way/191497406
+Soccer field	36.112689,-95.860791	park	way/125820365
+Perkins-Tryon High School	35.98689,-97.021459	school	way/264036527
+Meadows Park	35.388732,-97.716488	park	way/585532428
+Memorial High School	36.080338,-95.914694	school	relation/21277941
+Tuttle High School	35.294289,-97.810382	school	way/1053099477
+Colbert City Park	33.85745,-96.508979	park	way/988162910
+Veterans Park	36.018793,-95.972454	park	way/474749306
+Beach Volleyball courts	36.113526,-97.889292	known	way/1090325580
+Sunset Park	36.113973,-97.069102	park	way/232683692
+
+# 10 random DROPPED (3596 candidates)
+(unnamed)	35.088714,-96.443078	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	35.457539,-97.373184	golf	golf or a driving range, not a pickup court
+(unnamed)	35.480746,-95.516413	softball	no public source places it in a park, public school or rec centre
+(unnamed)	35.873208,-97.481487	golf	golf or a driving range, not a pickup court
+Outdoor Basketball Court	35.491359,-95.319319	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	35.89425,-97.418459	running	no public source places it in a park, public school or rec centre
+(unnamed)	36.092731,-95.972451	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	34.497818,-97.120276	american_football	inside a school site that is not a verified public high school
+(unnamed)	35.525569,-97.527632	running	no public source places it in a park, public school or rec centre
+(unnamed)	35.616539,-97.616986	golf	golf or a driving range, not a pickup court
+

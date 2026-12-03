@@ -1,0 +1,31 @@
+padus: 96 invalid polygons repaired, 0 dropped
+  private ground: 7196 areas, 7 recreation grounds, 313 public areas (45 verified by operator/owner, 0 unmeasured)
+  house pass: 42 untagged near-park courts, 14 buildings within reach, 14 house outlines
+filtered.osm.pbf: 2727 courts/fields read -> 363 venues ({'known': 109, 'park': 189, 'school': 65}), 1617 courts dropped
+  courts just outside a public park or school: 143 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 1076 venues
+  parks: 189, losing courts vs the old builder: 4 (2.12%)
+# 10 random KEPT (363 candidates)
+Beach Volleyball courts	46.162274,-98.422328	known	way/506324425
+Tintes Park	46.870148,-96.898939	park	way/173834848
+Prime Steel Park	47.90815,-97.084677	park	way/556896711
+Beach Volleyball courts	47.287119,-101.026262	known	way/932512839
+Mickelson Park & Softball Fields	46.887098,-96.776474	park	way/122885755
+Fisher Park	46.902616,-102.772371	known	way/1295105664
+Beach Volleyball courts	48.011614,-101.526297	known	way/810075261
+Drayton School District 19	48.559524,-97.184686	school	way/1387398887
+Century High School	46.839704,-100.77859	school	way/528733531
+Arthur City Park	47.101898,-97.213136	known	way/868076149
+
+# 10 random DROPPED (1617 candidates)
+(unnamed)	48.427718,-101.317805	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	48.906232,-103.294087	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	46.620485,-97.597279	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	46.803973,-100.814133	volleyball	no public source places it in a park, public school or rec centre
+(unnamed)	46.854783,-96.830668	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	47.480885,-100.447663	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	47.937696,-97.044756	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	46.884035,-102.802898	tennis	no public source places it in a park, public school or rec centre
+Amenia City Park	47.005444,-97.219868	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	46.836233,-96.833463	basketball	no public source places it in a park, public school or rec centre
+

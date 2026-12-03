@@ -1,0 +1,31 @@
+padus: 758 invalid polygons repaired, 0 dropped
+  private ground: 50574 areas, 205 recreation grounds, 2070 public areas (11 verified by operator/owner, 0 unmeasured)
+  house pass: 226 untagged near-park courts, 111 buildings within reach, 80 house outlines
+filtered.osm.pbf: 17633 courts/fields read -> 3040 venues ({'known': 408, 'park': 2405, 'school': 227}), 7566 courts dropped
+  courts just outside a public park or school: 1462 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 5384 venues
+  parks: 2405, losing courts vs the old builder: 71 (2.95%)
+# 10 random KEPT (3040 candidates)
+Basketball courts	40.556993,-74.274273	park	way/305094670
+Tennis courts	39.985722,-74.82226	park	way/1348288432
+Donnelly Memorial Park	40.786623,-74.003898	park	way/39680302
+South Brunswick High School	40.374009,-74.5639	school	way/726533478
+American Football field	40.447103,-74.311661	park	way/1022154627
+Jakes Branch County Park	39.929159,-74.211056	park	way/1096104802
+Soccer field	39.844676,-74.988367	park	way/519408926
+Beach Volleyball courts	39.557961,-74.608634	park	way/1136770830
+Roller Hockey Rink	40.423175,-74.161164	park	way/360065099
+Tennis courts	40.731797,-74.568254	park	way/590820508
+
+# 10 random DROPPED (7566 candidates)
+Rock Ridge Basketball Court	40.911918,-74.46122	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	39.82025,-74.762995	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	40.778069,-74.258781	american_football	no public source places it in a park, public school or rec centre
+(unnamed)	39.796434,-75.13368	soccer	no public source places it in a park, public school or rec centre
+(unnamed)	39.486371,-74.553318	multi	no public source places it in a park, public school or rec centre
+(unnamed)	40.203027,-74.760726	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	40.098791,-74.230377	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	40.42896,-74.670239	baseball	inside a school site that is not a verified public high school
+(unnamed)	40.571085,-74.426353	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	40.779066,-74.357813	soccer	inside a school site that is not a verified public high school
+

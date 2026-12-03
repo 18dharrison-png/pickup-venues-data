@@ -1,0 +1,31 @@
+padus: 62 invalid polygons repaired, 1 dropped
+  private ground: 4717 areas, 9 recreation grounds, 181 public areas (43 verified by operator/owner, 0 unmeasured)
+  house pass: 9 untagged near-park courts, 5 buildings within reach, 1 house outlines
+filtered.osm.pbf: 2209 courts/fields read -> 147 venues ({'known': 27, 'park': 86, 'school': 34}), 1511 courts dropped
+  courts just outside a public park or school: 49 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 578 venues
+  parks: 86, losing courts vs the old builder: 0 (0.00%)
+# 10 random KEPT (147 candidates)
+Old Academy Park	39.455992,-75.658538	park	way/616985641
+Mount Pleasant High School	39.772993,-75.50486	school	way/317024830
+Beach Volleyball courts	39.72573,-75.688067	known	way/692346485
+Bellevue State Park	39.77631,-75.496057	park	way/108654289
+Beach Volleyball courts	38.585609,-75.121409	known	way/1361611275
+Leroy Hill Park	39.677472,-75.775733	park	way/99876491
+Tennis courts	39.297449,-75.60313	park	way/1512165211
+Baseball field	39.719075,-75.609018	park	way/682323395
+Wilmington University Sports Complex	39.626791,-75.676015	known	way/1188038508
+Kingswood Community Center	39.746204,-75.526903	park	way/899641130
+
+# 10 random DROPPED (1511 candidates)
+(unnamed)	39.670082,-75.773538	soccer	no public source places it in a park, public school or rec centre
+(unnamed)	39.765265,-75.712378	soccer	inside a school site that is not a verified public high school
+(unnamed)	39.110279,-75.560292	baseball	no public source places it in a park, public school or rec centre
+Big Oak Park	39.27807,-75.584855	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	39.659058,-75.623297	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	38.731079,-75.079416	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	39.741842,-75.654844	soccer	inside a school site that is not a verified public high school
+Sports at the Beach	38.70211,-75.354061	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	38.46104,-75.117461	pickleball	no public source places it in a park, public school or rec centre
+(unnamed)	39.467319,-75.710749	tennis	no public source places it in a park, public school or rec centre
+

@@ -1,0 +1,31 @@
+padus: 12 invalid polygons repaired, 0 dropped
+  private ground: 6887 areas, 9 recreation grounds, 446 public areas (1 verified by operator/owner, 0 unmeasured)
+  house pass: 33 untagged near-park courts, 15 buildings within reach, 6 house outlines
+filtered.osm.pbf: 926 courts/fields read -> 132 venues ({'known': 15, 'park': 97, 'school': 20}), 377 courts dropped
+  courts just outside a public park or school: 56 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 210 venues
+  parks: 97, losing courts vs the old builder: 3 (3.09%)
+# 10 random KEPT (132 candidates)
+Banneker Recreation Center	38.922329,-77.023233	park	way/48207364
+Francis L. Cardozo Education Campus	38.921552,-77.028414	school	way/239075610
+Fort Davis Recreation Center	38.869404,-76.945184	park	way/48207514
+Rock Creek Tennis Center	38.954042,-77.037982	park	way/1028703073
+Paul Public Charter School	38.961491,-77.025105	school	way/121511256
+Anacostia High School	38.869929,-76.983489	school	way/132781612
+Fort Stevens Recreation Center	38.970661,-77.031132	park	way/48207487
+Shepherd Field	38.984801,-77.035136	park	way/1037391046
+Baseball field	38.933801,-77.067421	known	way/783218632
+Turkey Thicket	38.937903,-76.992484	park	way/48207259
+
+# 10 random DROPPED (377 candidates)
+(unnamed)	38.827785,-77.021502	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	38.9181,-77.091245	lacrosse,soccer	tagged access=customers and not in a public park or school
+(unnamed)	38.963874,-77.055914	tennis	inside a school site that is not a verified public high school
+(unnamed)	38.946955,-77.081158	soccer	inside a school site that is not a verified public high school
+(unnamed)	38.843669,-77.019732	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	38.962063,-77.053683	soccer	inside a school site that is not a verified public high school
+(unnamed)	38.881085,-76.938176	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	38.951075,-77.062692	tennis	tagged access=private and not in a public park or school
+(unnamed)	38.872128,-76.974427	soccer	inside a school site that is not a verified public high school
+(unnamed)	38.831,-77.019826	basketball	no public source places it in a park, public school or rec centre
+

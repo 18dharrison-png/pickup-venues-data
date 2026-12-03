@@ -1,0 +1,31 @@
+padus: 105 invalid polygons repaired, 0 dropped
+  private ground: 8974 areas, 7 recreation grounds, 477 public areas (24 verified by operator/owner, 0 unmeasured)
+  house pass: 39 untagged near-park courts, 13 buildings within reach, 7 house outlines
+filtered.osm.pbf: 2844 courts/fields read -> 409 venues ({'known': 38, 'park': 295, 'school': 76}), 1426 courts dropped
+  courts just outside a public park or school: 117 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 918 venues
+  parks: 295, losing courts vs the old builder: 2 (0.68%)
+# 10 random KEPT (409 candidates)
+Beach Volleyball courts	39.23128,-78.465759	known	way/1498243931
+Ravenswood Middle/High Campus	38.951652,-81.759559	school	way/1161799364
+Skateboard field	40.048532,-80.669469	park	way/311212637
+Brooke High School	40.303578,-80.589564	school	way/684109316
+Pratt Field	38.220884,-80.548852	park	relation/19675739
+Riverside High School	38.207682,-81.513485	school	way/1021548898
+Ritter Park	38.406433,-82.434556	park	way/474405279
+Jack Roberts Park	39.617499,-79.965382	park	way/106846303
+Marilla Park	39.626805,-79.938641	park	way/278019535
+Freedom Park	37.785723,-81.169892	park	way/559322312
+
+# 10 random DROPPED (1426 candidates)
+(unnamed)	39.03876,-80.461501	baseball	inside a school site that is not a verified public high school
+(unnamed)	39.651812,-79.866138	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	37.562687,-81.514277	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	40.070579,-80.654144	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	37.428238,-81.071715	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	39.236978,-81.629703	running	inside a school site that is not a verified public high school
+(unnamed)	40.053441,-80.663288	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	40.323579,-80.595006	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	40.063588,-80.683115	baseball	no public source places it in a park, public school or rec centre
+Mylan Park	39.636831,-80.037054	baseball	no public source places it in a park, public school or rec centre
+

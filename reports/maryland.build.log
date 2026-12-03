@@ -1,0 +1,31 @@
+padus: 107 invalid polygons repaired, 1 dropped
+  private ground: 254411 areas, 80 recreation grounds, 1434 public areas (328 verified by operator/owner, 0 unmeasured)
+  house pass: 87 untagged near-park courts, 21 buildings within reach, 9 house outlines
+filtered.osm.pbf: 13307 courts/fields read -> 1149 venues ({'known': 208, 'park': 756, 'school': 185}), 8510 courts dropped
+  courts just outside a public park or school: 381 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 3149 venues
+  parks: 756, losing courts vs the old builder: 8 (1.06%)
+# 10 random KEPT (1149 candidates)
+Lakelands Park	39.115989,-77.235517	park	way/344396796
+Basketball courts	39.360007,-76.462331	known	way/1361299455
+Urbana High School	39.325144,-77.337584	school	way/459000734
+Dulaney High School	39.460921,-76.610912	school	relation/17850662
+Battery Village / Bradford Green	39.542142,-76.106562	park	relation/8345561
+Jesup Blair Park	38.984725,-77.024519	park	way/87489770
+Soccer field	39.379256,-77.164679	park	way/1060127094
+Upper Long Branch Neighborhood Park	39.009417,-77.003956	park	way/374791671
+Herring Run Park	39.334989,-76.576606	known	relation/4773028
+Basketball courts	39.303494,-76.668841	park	way/757324846
+
+# 10 random DROPPED (8510 candidates)
+(unnamed)	39.406702,-76.744336	golf	golf or a driving range, not a pickup court
+(unnamed)	39.020695,-77.007405	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	39.357774,-76.631565	baseball	inside a school site that is not a verified public high school
+Wildewood Community Park	38.297995,-76.544462	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	39.652942,-78.80717	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	39.220125,-76.069977	baseball	no public source places it in a park, public school or rec centre
+King Park	39.576292,-77.002891	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	39.394298,-77.421917	tennis	inside a school site that is not a verified public high school
+(unnamed)	39.333652,-76.497826	tennis	inside a school site that is not a verified public high school
+(unnamed)	39.394977,-76.613976	baseball	no public source places it in a park, public school or rec centre
+

@@ -1,0 +1,31 @@
+padus: 101 invalid polygons repaired, 4 dropped
+  private ground: 5113 areas, 0 recreation grounds, 361 public areas (6 verified by operator/owner, 0 unmeasured)
+  house pass: 25 untagged near-park courts, 10 buildings within reach, 6 house outlines
+filtered.osm.pbf: 1373 courts/fields read -> 278 venues ({'known': 20, 'park': 200, 'school': 58}), 570 courts dropped
+  courts just outside a public park or school: 65 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 451 venues
+  parks: 200, losing courts vs the old builder: 6 (3.00%)
+# 10 random KEPT (278 candidates)
+Northwest Park	44.304679,-105.518381	park	way/267344937
+Greybull High School	44.496203,-108.056552	school	way/1361014334
+Northside Park	42.766408,-104.449814	known	way/392993865
+Rawlins High School	41.802877,-107.231511	school	way/1117932086
+Basketball courts	41.2854,-110.951023	park	way/1222125978
+Ten Sleep School	44.036631,-107.447945	school	way/879812482
+Tongue River High School	44.869088,-107.27099	school	way/1269152793
+Baseball field	42.843672,-108.738863	park	way/335686978
+Basketball courts	41.871814,-106.546894	known	way/1163782563
+Mathew Campfield Park	42.862941,-106.319982	park	way/733565992
+
+# 10 random DROPPED (570 candidates)
+(unnamed)	41.153487,-104.845608	running	no public source places it in a park, public school or rec centre
+(unnamed)	41.587255,-109.235887	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	42.833354,-106.293984	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	42.852821,-106.391046	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	44.244843,-105.569647	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	41.154244,-104.841834	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	44.783712,-106.963882	soccer	inside a school site that is not a verified public high school
+Multipurpose Fields	41.316558,-105.558882	softball	no public source places it in a park, public school or rec centre
+(unnamed)	41.163238,-104.843713	pickleball	no public source places it in a park, public school or rec centre
+(unnamed)	44.537269,-109.126153	tennis	no public source places it in a park, public school or rec centre
+

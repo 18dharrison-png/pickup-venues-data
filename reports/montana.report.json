@@ -1,0 +1,2452 @@
+{
+  "baseline_venues": 801,
+  "by_verdict": {
+    "known": 36,
+    "park": 218,
+    "school": 96
+  },
+  "courts_before": 2305,
+  "dropped": 1122,
+  "dropped_by_reason": {
+    "inside a school site that is not a verified public high school": 206,
+    "no public source places it in a park, public school or rec centre": 908,
+    "tagged access=permit and not in a public park or school": 2,
+    "tagged access=private and not in a public park or school": 6
+  },
+  "house_rule": {
+    "buildings_near": 7,
+    "dropped": 0,
+    "house_max_m2": 400.0,
+    "house_outlines": 3,
+    "limit_m": 10.0,
+    "near_courts": 24
+  },
+  "nearby_public": {
+    "count": 150,
+    "courts": [
+      {
+        "attached_to": null,
+        "id": "node/7797928579",
+        "lat": 46.954754,
+        "lon": -112.673179,
+        "name": "Lincoln Skatepark",
+        "reason": "just outside Lincoln Public Schools (within 150 m)",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "node/7819550381",
+        "lat": 48.094917,
+        "lon": -105.633688,
+        "name": "Wolf Point Skatepark",
+        "reason": "tagged access=yes",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "node/7827884389",
+        "lat": 47.001795,
+        "lon": -114.474236,
+        "name": "Alberton Skatepark",
+        "reason": "tagged access=yes",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/79309096",
+        "lat": 45.940974,
+        "lon": -108.345086,
+        "name": "Shepherd High School Football Field and Track",
+        "reason": "tagged access=yes",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/144003349",
+        "lat": 45.735439,
+        "lon": -107.621617,
+        "name": null,
+        "reason": "just outside Hardin High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/144003353",
+        "lat": 45.735447,
+        "lon": -107.620669,
+        "name": null,
+        "reason": "just outside Hardin High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/151774552",
+        "lat": 46.846008,
+        "lon": -114.010289,
+        "name": null,
+        "reason": "just outside Sentinel High School (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/151774565",
+        "lat": 46.846085,
+        "lon": -114.011351,
+        "name": null,
+        "reason": "just outside Sentinel High School (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/153884471",
+        "lat": 48.173495,
+        "lon": -111.954003,
+        "name": null,
+        "reason": "just outside Conrad High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/153884491",
+        "lat": 48.173077,
+        "lon": -111.953107,
+        "name": null,
+        "reason": "just outside Conrad High School (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/232495846",
+        "lat": 45.227973,
+        "lon": -111.253523,
+        "name": null,
+        "reason": "just outside Lone Peak High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/232499524",
+        "lat": 45.230008,
+        "lon": -111.25306,
+        "name": null,
+        "reason": "just outside Lone Peak High School (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/258995453",
+        "lat": 46.954641,
+        "lon": -112.672223,
+        "name": null,
+        "reason": "just outside Lincoln Public Schools (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/258995462",
+        "lat": 46.954597,
+        "lon": -112.669528,
+        "name": null,
+        "reason": "just outside Lincoln Public Schools (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/405794353",
+        "id": "way/321274505",
+        "lat": 47.516959,
+        "lon": -111.259078,
+        "name": null,
+        "reason": "just outside Veterans Memorial Park (within 50 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/323255247",
+        "lat": 45.271108,
+        "lon": -111.288679,
+        "name": "Big Sky Community Skatepark",
+        "reason": "tagged access=yes",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/330740687",
+        "lat": 46.031628,
+        "lon": -114.182565,
+        "name": "Darby Skatepark",
+        "reason": "just outside Darby School District (within 150 m)",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/331012837",
+        "lat": 46.025431,
+        "lon": -114.179527,
+        "name": null,
+        "reason": "just outside Darby School District (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/331012838",
+        "lat": 46.024313,
+        "lon": -114.179449,
+        "name": null,
+        "reason": "just outside Darby School District (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/333461117",
+        "lat": 46.545996,
+        "lon": -110.905086,
+        "name": null,
+        "reason": "just outside White Sulphur Springs High School (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/333875798",
+        "lat": 47.000037,
+        "lon": -108.351029,
+        "name": null,
+        "reason": "just outside Winnett Public Schools (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/333933824",
+        "lat": 46.44744,
+        "lon": -108.551236,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/333933826",
+        "lat": 46.447477,
+        "lon": -108.551269,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "american_football",
+          "soccer"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/334023514",
+        "lat": 46.269911,
+        "lon": -106.68171,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/334023519",
+        "lat": 46.270119,
+        "lon": -106.68053,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/334023528",
+        "lat": 46.270447,
+        "lon": -106.682082,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/344888493",
+        "lat": 48.134658,
+        "lon": -106.351354,
+        "name": null,
+        "reason": "just outside Nashua School (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/345584583",
+        "lat": 46.437596,
+        "lon": -109.830288,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/96731293",
+        "id": "way/352526095",
+        "lat": 46.594289,
+        "lon": -112.039291,
+        "name": null,
+        "reason": "just outside Kay McKenna Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/402579920",
+        "lat": 45.641885,
+        "lon": -109.256915,
+        "name": null,
+        "reason": "just outside Columbus High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/402579921",
+        "lat": 45.64196,
+        "lon": -109.257051,
+        "name": null,
+        "reason": "just outside Columbus High School (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/406112967",
+        "lat": 47.519341,
+        "lon": -111.315526,
+        "name": null,
+        "reason": "just outside Charles Russell High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/406112968",
+        "lat": 47.519055,
+        "lon": -111.315051,
+        "name": null,
+        "reason": "just outside Charles Russell High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/406112969",
+        "lat": 47.519176,
+        "lon": -111.314965,
+        "name": null,
+        "reason": "just outside Charles Russell High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/406112970",
+        "lat": 47.51924,
+        "lon": -111.31588,
+        "name": null,
+        "reason": "just outside Charles Russell High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/406112971",
+        "lat": 47.519627,
+        "lon": -111.315626,
+        "name": null,
+        "reason": "just outside Charles Russell High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/406112972",
+        "lat": 47.519278,
+        "lon": -111.315773,
+        "name": null,
+        "reason": "just outside Charles Russell High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/406112973",
+        "lat": 47.519425,
+        "lon": -111.314958,
+        "name": null,
+        "reason": "just outside Charles Russell High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/406112974",
+        "lat": 47.519626,
+        "lon": -111.31582,
+        "name": null,
+        "reason": "just outside Charles Russell High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/443255015",
+        "lat": 47.318032,
+        "lon": -109.938167,
+        "name": null,
+        "reason": "just outside Denton Public School (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/443255018",
+        "lat": 47.318762,
+        "lon": -109.937249,
+        "name": null,
+        "reason": "just outside Denton Public School (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/499513610",
+        "lat": 46.844132,
+        "lon": -114.009734,
+        "name": null,
+        "reason": "just outside Sentinel High School (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/499513618",
+        "lat": 46.844065,
+        "lon": -114.009209,
+        "name": null,
+        "reason": "just outside Sentinel High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/499513623",
+        "lat": 46.843815,
+        "lon": -114.008001,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/499513625",
+        "lat": 46.843131,
+        "lon": -114.007942,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": "way/603932847",
+        "id": "way/499513670",
+        "lat": 46.844682,
+        "lon": -114.051185,
+        "name": null,
+        "reason": "just outside Fort Missoula Regional Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/603932847",
+        "id": "way/499513675",
+        "lat": 46.844628,
+        "lon": -114.051271,
+        "name": null,
+        "reason": "just outside Fort Missoula Regional Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/271358505",
+        "id": "way/499756187",
+        "lat": 45.214963,
+        "lon": -112.637423,
+        "name": null,
+        "reason": "just outside Jaycee Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/176023023",
+        "id": "way/499937481",
+        "lat": 47.115108,
+        "lon": -104.707557,
+        "name": null,
+        "reason": "just outside Lloyd Square Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/500295704",
+        "lat": 45.641783,
+        "lon": -109.256576,
+        "name": null,
+        "reason": "just outside Columbus High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/500472726",
+        "lat": 45.197074,
+        "lon": -109.243265,
+        "name": null,
+        "reason": "just outside Red Lodge High School (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/500795233",
+        "lat": 48.173149,
+        "lon": -111.954088,
+        "name": null,
+        "reason": "just outside Conrad High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/500795235",
+        "lat": 48.173529,
+        "lon": -111.954003,
+        "name": null,
+        "reason": "just outside Conrad High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/500795237",
+        "lat": 48.173195,
+        "lon": -111.954117,
+        "name": null,
+        "reason": "just outside Conrad High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/500951424",
+        "lat": 46.50533,
+        "lon": -114.081344,
+        "name": null,
+        "reason": "just outside Stevensville Public Schools (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/500951425",
+        "lat": 46.505289,
+        "lon": -114.081073,
+        "name": null,
+        "reason": "just outside Stevensville Public Schools (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/500980474",
+        "lat": 47.315881,
+        "lon": -114.102534,
+        "name": "St. Ignatius Skatepark",
+        "reason": "tagged access=yes",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/501029555",
+        "lat": 47.18976,
+        "lon": -114.880466,
+        "name": null,
+        "reason": "just outside Superior Public Schools (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/501029556",
+        "lat": 47.189587,
+        "lon": -114.880164,
+        "name": null,
+        "reason": "just outside Superior Public Schools (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/635048575",
+        "lat": 46.437719,
+        "lon": -109.829252,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/680210111",
+        "lat": 46.363584,
+        "lon": -104.268398,
+        "name": "Iron Horse Skate Park",
+        "reason": "tagged access=yes",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/686502029",
+        "lat": 45.653598,
+        "lon": -110.568356,
+        "name": "Winans Basketball Courts",
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/722794984",
+        "lat": 47.168408,
+        "lon": -114.087157,
+        "name": null,
+        "reason": "just outside Arlee Schools (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/730416116",
+        "lat": 48.203347,
+        "lon": -106.61142,
+        "name": "Scottie Field",
+        "reason": "just outside Glasgow High School (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/842497494",
+        "id": "way/791982024",
+        "lat": 45.794994,
+        "lon": -108.521269,
+        "name": null,
+        "reason": "just outside a public park (within 50 m)",
+        "sports": [
+          "beach_volleyball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/818612259",
+        "lat": 46.844948,
+        "lon": -114.009807,
+        "name": null,
+        "reason": "just outside Sentinel High School (within 150 m)",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/818612260",
+        "lat": 46.844938,
+        "lon": -114.008654,
+        "name": null,
+        "reason": "just outside Sentinel High School (within 150 m)",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/818612261",
+        "lat": 46.844827,
+        "lon": -114.010689,
+        "name": null,
+        "reason": "just outside Sentinel High School (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/818612262",
+        "lat": 46.844965,
+        "lon": -114.011586,
+        "name": null,
+        "reason": "just outside Sentinel High School (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/818612263",
+        "lat": 46.845912,
+        "lon": -114.009603,
+        "name": null,
+        "reason": "just outside Sentinel High School (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/818612264",
+        "lat": 46.845736,
+        "lon": -114.008652,
+        "name": null,
+        "reason": "just outside Sentinel High School (within 150 m)",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/837710789",
+        "lat": 46.544175,
+        "lon": -110.904855,
+        "name": null,
+        "reason": "just outside White Sulphur Springs High School (within 150 m)",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/837802813",
+        "lat": 48.173654,
+        "lon": -110.111716,
+        "name": "Big Sandy Skatepark",
+        "reason": "tagged access=yes",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "relation/11515183",
+        "lat": 46.594558,
+        "lon": -111.906036,
+        "name": null,
+        "reason": "inside recreation ground",
+        "sports": [
+          "running"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/838231120",
+        "lat": 48.572403,
+        "lon": -113.017096,
+        "name": "Thunder Park Skatepark",
+        "reason": "tagged access=yes",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "relation/11535220",
+        "lat": 45.656549,
+        "lon": -110.551474,
+        "name": null,
+        "reason": "just outside Park High School (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/839901599",
+        "lat": 45.656545,
+        "lon": -110.551446,
+        "name": null,
+        "reason": "just outside Park High School (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "relation/11646692",
+        "lat": 45.688517,
+        "lon": -111.102258,
+        "name": null,
+        "reason": "just outside Gallatin High School (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/849403736",
+        "lat": 45.6885,
+        "lon": -111.102259,
+        "name": null,
+        "reason": "just outside Gallatin High School (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/852540824",
+        "lat": 45.689094,
+        "lon": -111.099402,
+        "name": null,
+        "reason": "just outside Gallatin High School (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/852540825",
+        "lat": 45.689064,
+        "lon": -111.10023,
+        "name": null,
+        "reason": "just outside Gallatin High School (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/881765686",
+        "lat": 47.533321,
+        "lon": -114.0988,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/881765687",
+        "lat": 47.53179,
+        "lon": -114.103067,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/883679326",
+        "lat": 45.688239,
+        "lon": -111.099664,
+        "name": null,
+        "reason": "just outside Gallatin High School (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/883876047",
+        "lat": 45.513514,
+        "lon": -109.449959,
+        "name": null,
+        "reason": "just outside Absarokee School (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "relation/12022834",
+        "lat": 46.005687,
+        "lon": -112.550493,
+        "name": null,
+        "reason": "inside recreation ground",
+        "sports": [
+          "running"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/897485482",
+        "lat": 47.002653,
+        "lon": -114.483041,
+        "name": null,
+        "reason": "just outside Alberton Public Schools (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/930355929",
+        "lat": 46.291104,
+        "lon": -107.236092,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/935713495",
+        "lat": 46.671346,
+        "lon": -113.145566,
+        "name": null,
+        "reason": "just outside Drummond Public Schools (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/96731306",
+        "id": "way/958054138",
+        "lat": 46.58416,
+        "lon": -112.009933,
+        "name": null,
+        "reason": "just outside Lockey Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/965725451",
+        "lat": 47.534267,
+        "lon": -114.100225,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/965725452",
+        "lat": 47.534322,
+        "lon": -114.099294,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/996132974",
+        "lat": 47.528235,
+        "lon": -114.079505,
+        "name": "Pache Court",
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1011095510",
+        "lat": 45.628302,
+        "lon": -108.917893,
+        "name": "Park City HIgh School Football Field",
+        "reason": "just outside Park City Public Schools (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/1015654585",
+        "id": "way/1015654589",
+        "lat": 48.385068,
+        "lon": -115.545531,
+        "name": null,
+        "reason": "just outside a public park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/1015654585",
+        "id": "way/1015654590",
+        "lat": 48.384962,
+        "lon": -115.54548,
+        "name": null,
+        "reason": "just outside a public park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/1124324637",
+        "id": "way/1124324643",
+        "lat": 45.676191,
+        "lon": -108.767119,
+        "name": null,
+        "reason": "just outside Thompson Park (within 50 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/1124324637",
+        "id": "relation/15036808",
+        "lat": 45.676184,
+        "lon": -108.767079,
+        "name": null,
+        "reason": "just outside Thompson Park (within 50 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1160572414",
+        "lat": 44.666954,
+        "lon": -111.105134,
+        "name": null,
+        "reason": "just outside West Yellowstone School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/127966690",
+        "id": "way/1181041780",
+        "lat": 46.885149,
+        "lon": -113.99761,
+        "name": null,
+        "reason": "just outside a public park (within 50 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1193316883",
+        "lat": 47.318885,
+        "lon": -109.939109,
+        "name": null,
+        "reason": "just outside Denton Public School (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1226039614",
+        "lat": 47.824892,
+        "lon": -110.668962,
+        "name": null,
+        "reason": "just outside Fort Benton High School (within 150 m)",
+        "sports": [
+          "multi"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1230229541",
+        "lat": 45.842866,
+        "lon": -108.476569,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "beach_volleyball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1232655904",
+        "lat": 47.58318,
+        "lon": -110.799098,
+        "name": "Highwood Schools Football Field",
+        "reason": "just outside Highwood Public Schools (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "relation/16846828",
+        "lat": 47.583201,
+        "lon": -110.799116,
+        "name": null,
+        "reason": "just outside Highwood Public Schools (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1235498653",
+        "lat": 47.716504,
+        "lon": -111.690096,
+        "name": null,
+        "reason": "just outside Power Public Schools (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1245147908",
+        "lat": 47.585132,
+        "lon": -110.798569,
+        "name": null,
+        "reason": "just outside Highwood Public Schools (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1250612933",
+        "lat": 48.317652,
+        "lon": -110.007571,
+        "name": null,
+        "reason": "just outside Box Elder Public Schools (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1250612934",
+        "lat": 48.317606,
+        "lon": -110.009012,
+        "name": null,
+        "reason": "just outside Box Elder Public Schools (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1278030552",
+        "lat": 45.645159,
+        "lon": -109.251226,
+        "name": "Columbus Youth Soccer Field",
+        "reason": "tagged access=permissive",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1287111344",
+        "lat": 47.318696,
+        "lon": -109.940465,
+        "name": null,
+        "reason": "just outside Denton Public School (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1287111346",
+        "lat": 47.318914,
+        "lon": -109.939079,
+        "name": null,
+        "reason": "just outside Denton Public School (within 150 m)",
+        "sports": [
+          "american_football",
+          "soccer"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1292271027",
+        "lat": 46.906425,
+        "lon": -113.968062,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "beach_volleyball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1297204930",
+        "lat": 47.501226,
+        "lon": -111.27799,
+        "name": null,
+        "reason": "just outside Great Falls High School (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1308298622",
+        "lat": 46.506596,
+        "lon": -114.082038,
+        "name": null,
+        "reason": "just outside Stevensville Public Schools (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1318229785",
+        "lat": 45.228022,
+        "lon": -111.253356,
+        "name": null,
+        "reason": "just outside Lone Peak High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1348170312",
+        "lat": 46.63888,
+        "lon": -114.0785,
+        "name": null,
+        "reason": "just outside Florence-Carlton School (within 150 m)",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1361531378",
+        "lat": 46.595912,
+        "lon": -112.016795,
+        "name": null,
+        "reason": "just outside Helena High School (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1410991870",
+        "lat": 46.405928,
+        "lon": -105.835985,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1410993135",
+        "lat": 46.405382,
+        "lon": -105.835943,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": "way/296526492",
+        "id": "way/1419487510",
+        "lat": 46.125469,
+        "lon": -112.936339,
+        "name": null,
+        "reason": "just outside Goodman Park (within 50 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/88888514",
+        "id": "way/1428217387",
+        "lat": 47.482606,
+        "lon": -111.287806,
+        "name": null,
+        "reason": "just outside Highland South Park (within 50 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1432597660",
+        "lat": 45.735444,
+        "lon": -107.62048,
+        "name": null,
+        "reason": "just outside Hardin High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1432597661",
+        "lat": 45.735418,
+        "lon": -107.621384,
+        "name": null,
+        "reason": "just outside Hardin High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1432597662",
+        "lat": 45.735211,
+        "lon": -107.620713,
+        "name": null,
+        "reason": "just outside Hardin High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1437034022",
+        "lat": 45.690085,
+        "lon": -111.103599,
+        "name": null,
+        "reason": "just outside Gallatin High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1437034023",
+        "lat": 45.689583,
+        "lon": -111.102003,
+        "name": null,
+        "reason": "just outside Gallatin High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/553845591",
+        "id": "way/1437034067",
+        "lat": 45.789402,
+        "lon": -111.179868,
+        "name": null,
+        "reason": "just outside Kiwanis Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/553845591",
+        "id": "way/1437034087",
+        "lat": 45.789869,
+        "lon": -111.179813,
+        "name": null,
+        "reason": "just outside Kiwanis Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/334777648",
+        "id": "way/1448040409",
+        "lat": 47.108231,
+        "lon": -104.725604,
+        "name": null,
+        "reason": "just outside Jaycee West Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1448291773",
+        "lat": 48.179858,
+        "lon": -110.11577,
+        "name": null,
+        "reason": "inside recreation ground",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1448291774",
+        "lat": 48.179748,
+        "lon": -110.115337,
+        "name": null,
+        "reason": "just outside Big Sandy High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/97473947",
+        "id": "way/1450421241",
+        "lat": 47.486659,
+        "lon": -111.329315,
+        "name": null,
+        "reason": "just outside Montana Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/97473947",
+        "id": "way/1450421242",
+        "lat": 47.486432,
+        "lon": -111.328577,
+        "name": null,
+        "reason": "just outside Montana Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/616356618",
+        "id": "way/1455231227",
+        "lat": 48.410007,
+        "lon": -114.360533,
+        "name": null,
+        "reason": "just outside Grouse Mountain Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1455825234",
+        "lat": 46.028459,
+        "lon": -114.180541,
+        "name": null,
+        "reason": "just outside Darby School District (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1494842601",
+        "lat": 48.367642,
+        "lon": -114.192102,
+        "name": null,
+        "reason": "just outside Columbia Falls High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1494842602",
+        "lat": 48.367374,
+        "lon": -114.19127,
+        "name": null,
+        "reason": "just outside Columbia Falls High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1494842604",
+        "lat": 48.367374,
+        "lon": -114.190871,
+        "name": null,
+        "reason": "just outside Columbia Falls High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1528327331",
+        "lat": 47.602897,
+        "lon": -110.271629,
+        "name": null,
+        "reason": "just outside Geraldine Public Schools (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1528327332",
+        "lat": 47.602548,
+        "lon": -110.270635,
+        "name": null,
+        "reason": "just outside Geraldine Public Schools (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1528916357",
+        "lat": 46.615012,
+        "lon": -112.046452,
+        "name": null,
+        "reason": "just outside Capital High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1528916358",
+        "lat": 46.615296,
+        "lon": -112.046942,
+        "name": null,
+        "reason": "just outside Capital High School (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/797477760",
+        "id": "way/1543315164",
+        "lat": 46.850336,
+        "lon": -114.028083,
+        "name": null,
+        "reason": "just outside Montana Rail Link Park (within 50 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1556635648",
+        "lat": 47.054096,
+        "lon": -109.42473,
+        "name": null,
+        "reason": "just outside Fergus High School (within 150 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/479561591",
+        "id": "way/1556636209",
+        "lat": 47.106287,
+        "lon": -104.755609,
+        "name": null,
+        "reason": "just outside West Glendive Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/170402321",
+        "id": "way/1567488573",
+        "lat": 48.191323,
+        "lon": -106.634475,
+        "name": null,
+        "reason": "just outside Hoyt Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1574865560",
+        "lat": 48.063205,
+        "lon": -114.074603,
+        "name": null,
+        "reason": "just outside Bigfork Public Schools (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1575589396",
+        "lat": 47.507314,
+        "lon": -111.199705,
+        "name": null,
+        "reason": "tagged access=permissive",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1576195110",
+        "lat": 45.799712,
+        "lon": -108.436495,
+        "name": null,
+        "reason": "just outside Lockwood Schools (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "school"
+      }
+    ],
+    "limit_m": 150,
+    "untagged_limit_m": 50
+  },
+  "padus_polygons": 789,
+  "padus_repaired": 94,
+  "padus_unrepaired": 0,
+  "park_courts": {
+    "examples": [
+      {
+        "id": "way/112642999",
+        "lost": 13,
+        "name": "Spartan Park",
+        "new": 20,
+        "old": 33
+      },
+      {
+        "id": "way/1015654585",
+        "lost": 2,
+        "name": "Tennis courts",
+        "new": 4,
+        "old": 6
+      },
+      {
+        "id": "way/1437034066",
+        "lost": 2,
+        "name": "Tennis courts",
+        "new": 3,
+        "old": 5
+      }
+    ],
+    "parks": 218,
+    "rate": 0.0138,
+    "regressed": 3
+  },
+  "parks_unmeasured": 0,
+  "parks_verified_by_agency": 22,
+  "pickleball": {
+    "added": 0,
+    "added_names": [],
+    "left_to_osm": 0,
+    "merged": 0,
+    "source": null
+  },
+  "private_ground_areas": 8976,
+  "public_areas": 531,
+  "recreation_ground_areas": 10,
+  "school_campuses": 96,
+  "schools_9_12": 28644,
+  "state": "montana",
+  "unproven_school_areas": [
+    {
+      "dropped": 3,
+      "id": "relation/17841787",
+      "kept": 0,
+      "name": "Bonner School District #14"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1003733736",
+      "kept": 0,
+      "name": "Story Creek Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1003742638",
+      "kept": 0,
+      "name": "Anderson School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1083621785",
+      "kept": 0,
+      "name": "Havre Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1124324630",
+      "kept": 0,
+      "name": "Graff Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1124513390",
+      "kept": 0,
+      "name": "West Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1126392602",
+      "kept": 0,
+      "name": "South Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1200745542",
+      "kept": 0,
+      "name": "Lolo School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/129531565",
+      "kept": 0,
+      "name": "Clinton Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1297732114",
+      "kept": 0,
+      "name": "Lolo Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1315242392",
+      "kept": 0,
+      "name": "Hamilton Christian Academy"
+    },
+    {
+      "dropped": 2,
+      "id": "way/140438985",
+      "kept": 0,
+      "name": "Helena Middle School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/1415496373",
+      "kept": 0,
+      "name": "Seeley Lake Public Schools"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1420022120",
+      "kept": 0,
+      "name": "Deer Lodge Public Schools"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1456601116",
+      "kept": 0,
+      "name": ""
+    },
+    {
+      "dropped": 0,
+      "id": "way/1456602214",
+      "kept": 1,
+      "name": "Laurel Intermediate School"
+    },
+    {
+      "dropped": 0,
+      "id": "way/1456620218",
+      "kept": 1,
+      "name": "Laurel Intermiddent School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1475368141",
+      "kept": 0,
+      "name": "Ekalaka Public Schools"
+    },
+    {
+      "dropped": 0,
+      "id": "way/1504221947",
+      "kept": 1,
+      "name": "Laurel Intermediate School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1507640536",
+      "kept": 0,
+      "name": "Elysian School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1513126189",
+      "kept": 0,
+      "name": ""
+    },
+    {
+      "dropped": 1,
+      "id": "way/153074031",
+      "kept": 0,
+      "name": "Chief Joseph Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1568332102",
+      "kept": 0,
+      "name": "Valley Christian School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/199132157",
+      "kept": 0,
+      "name": "Columbia Falls Junior High School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/244301530",
+      "kept": 0,
+      "name": "West School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/244301533",
+      "kept": 0,
+      "name": "North Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/270776858",
+      "kept": 0,
+      "name": "Monarch School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/299685308",
+      "kept": 0,
+      "name": "Newman Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/318321235",
+      "kept": 0,
+      "name": "Franklin Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/322759258",
+      "kept": 0,
+      "name": "Boulder Elementary School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/322759290",
+      "kept": 0,
+      "name": "Rose Park Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/322759300",
+      "kept": 0,
+      "name": "Washington Elementary School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/322759302",
+      "kept": 0,
+      "name": "Will James Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/334026379",
+      "kept": 0,
+      "name": "Forsyth Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/334354726",
+      "kept": 0,
+      "name": "Lincoln Elementary School Grounds"
+    },
+    {
+      "dropped": 10,
+      "id": "way/335480837",
+      "kept": 0,
+      "name": ""
+    },
+    {
+      "dropped": 1,
+      "id": "way/336101038",
+      "kept": 0,
+      "name": ""
+    },
+    {
+      "dropped": 2,
+      "id": "way/340683206",
+      "kept": 0,
+      "name": "Malta Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/345398763",
+      "kept": 0,
+      "name": "Brady Public Schools"
+    },
+    {
+      "dropped": 3,
+      "id": "way/364547682",
+      "kept": 0,
+      "name": "Browning Middle School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/381260407",
+      "kept": 1,
+      "name": "West Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/405584023",
+      "kept": 0,
+      "name": "East Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/405585415",
+      "kept": 0,
+      "name": "Sunnyside School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/405781017",
+      "kept": 0,
+      "name": "Morningside School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/405791642",
+      "kept": 0,
+      "name": "Paris Gibson Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/405891944",
+      "kept": 0,
+      "name": "Meadowlark School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/405904670",
+      "kept": 0,
+      "name": "Sacajawea School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/438014537",
+      "kept": 0,
+      "name": "Orchard School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/438014587",
+      "kept": 0,
+      "name": "Riverside Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/468481528",
+      "kept": 0,
+      "name": "Alkali Creek Elementary"
+    },
+    {
+      "dropped": 15,
+      "id": "way/499513569",
+      "kept": 0,
+      "name": "Big Sky High School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/546972441",
+      "kept": 0,
+      "name": "Smith Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/548442575",
+      "kept": 0,
+      "name": "Meadowlark Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/548469760",
+      "kept": 0,
+      "name": "Central Heights Elementary"
+    },
+    {
+      "dropped": 5,
+      "id": "way/549593307",
+      "kept": 0,
+      "name": "Arrowhead School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/552242326",
+      "kept": 0,
+      "name": "Belgrade Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/598207092",
+      "kept": 0,
+      "name": "Kalispell Middle School"
+    },
+    {
+      "dropped": 7,
+      "id": "way/643882716",
+      "kept": 0,
+      "name": "Medicine Crow Middle School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/646981574",
+      "kept": 0,
+      "name": "Castle Rock Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/653330146",
+      "kept": 0,
+      "name": "St. Joseph Elementary & Grade School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/686452510",
+      "kept": 0,
+      "name": "Bryant Elementary School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/721215760",
+      "kept": 0,
+      "name": "Sacajawea Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/751442643",
+      "kept": 0,
+      "name": "Radley Elementary School"
+    },
+    {
+      "dropped": 6,
+      "id": "way/751442647",
+      "kept": 0,
+      "name": "Prickly Pear Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/751442649",
+      "kept": 1,
+      "name": "East Valley Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/760092875",
+      "kept": 0,
+      "name": "Chief Charlo Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/778162166",
+      "kept": 0,
+      "name": "Bozeman Summit School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/815959824",
+      "kept": 0,
+      "name": "Linderman School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/816353976",
+      "kept": 0,
+      "name": "C.S. Porter Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/818614509",
+      "kept": 0,
+      "name": "Lewis & Clark Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/833697437",
+      "kept": 0,
+      "name": "Rattlesnake Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/837446174",
+      "kept": 0,
+      "name": "Longfellow Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/839167392",
+      "kept": 0,
+      "name": "Target Range School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/842505952",
+      "kept": 0,
+      "name": "Lewis & Clark Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/844080462",
+      "kept": 0,
+      "name": "Saint Francis Catholic School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/849404182",
+      "kept": 0,
+      "name": "Petra Academy"
+    },
+    {
+      "dropped": 2,
+      "id": "way/860287420",
+      "kept": 0,
+      "name": "Linderman Education Center"
+    },
+    {
+      "dropped": 7,
+      "id": "way/869968045",
+      "kept": 0,
+      "name": "Ben Steele Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/874957018",
+      "kept": 0,
+      "name": "Rankin Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/874987820",
+      "kept": 0,
+      "name": "Heritage Christian School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/877710145",
+      "kept": 0,
+      "name": "North Star Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/879131458",
+      "kept": 0,
+      "name": "Stillwater Christian School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/880003133",
+      "kept": 0,
+      "name": "Evergreen Junior High School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/881796975",
+      "kept": 0,
+      "name": "Holy Spirit Catholic School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/908622501",
+      "kept": 0,
+      "name": "Chief Joseph Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/914528226",
+      "kept": 0,
+      "name": "Morning Star School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/924627935",
+      "kept": 0,
+      "name": ""
+    },
+    {
+      "dropped": 2,
+      "id": "way/935287718",
+      "kept": 0,
+      "name": "Elder Grove School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/961392941",
+      "kept": 0,
+      "name": "Libby Middle School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/962780583",
+      "kept": 0,
+      "name": ""
+    },
+    {
+      "dropped": 2,
+      "id": "way/965718669",
+      "kept": 0,
+      "name": "Polson Middle School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/976492920",
+      "kept": 0,
+      "name": "Crow Agency Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/976495585",
+      "kept": 0,
+      "name": "Hardin Intermediate School"
+    },
+    {
+      "dropped": 7,
+      "id": "way/983422507",
+      "kept": 0,
+      "name": ""
+    },
+    {
+      "dropped": 1,
+      "id": "way/988940881",
+      "kept": 0,
+      "name": "Lakeside Elementary School"
+    }
+  ],
+  "venues_after": 350
+}

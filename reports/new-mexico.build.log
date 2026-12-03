@@ -1,0 +1,31 @@
+padus: 196 invalid polygons repaired, 5 dropped
+  private ground: 18007 areas, 18 recreation grounds, 828 public areas (23 verified by operator/owner, 0 unmeasured)
+  house pass: 40 untagged near-park courts, 23 buildings within reach, 14 house outlines
+filtered.osm.pbf: 4581 courts/fields read -> 602 venues ({'known': 67, 'park': 415, 'school': 120}), 2512 courts dropped
+  courts just outside a public park or school: 116 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 1508 venues
+  parks: 415, losing courts vs the old builder: 7 (1.69%)
+# 10 random KEPT (602 candidates)
+Bernalillo High School	35.320509,-106.539878	school	way/316752023
+Basketball courts	36.70603,-107.980207	park	way/1411556535
+Bensing Park	32.706059,-103.151778	park	way/470700250
+Pickleball courts	35.696146,-105.935501	park	way/1059809052
+Basketball courts	35.676898,-108.147822	park	way/1148797680
+Bataan Memorial Park	32.786159,-108.156911	park	way/796851102
+Rio Grande High School	35.049493,-106.695906	school	way/120032254
+Melendez Park	33.380968,-104.512844	park	way/435663012
+La Puebla Park	35.987247,-105.99859	park	way/972756937
+CAPITAN HIGH	33.543904,-105.582883	school	way/1097147964
+
+# 10 random DROPPED (2512 candidates)
+(unnamed)	35.087029,-106.661006	tennis	inside a school site that is not a verified public high school
+(unnamed)	35.190416,-106.715202	basketball	inside a school site that is not a verified public high school
+(unnamed)	32.414929,-104.247342	basketball	inside a school site that is not a verified public high school
+(unnamed)	33.310229,-104.518208	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	35.581361,-106.323834	basketball	inside a school site that is not a verified public high school
+(unnamed)	32.857302,-105.997354	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	35.651226,-105.916131	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	35.142405,-106.688969	tennis	inside a school site that is not a verified public high school
+(unnamed)	33.426669,-104.492563	golf	golf or a driving range, not a pickup court
+(unnamed)	35.889437,-106.274658	basketball	no public source places it in a park, public school or rec centre
+

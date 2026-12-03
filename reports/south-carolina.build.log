@@ -1,0 +1,31 @@
+padus: 173 invalid polygons repaired, 0 dropped
+  private ground: 31638 areas, 34 recreation grounds, 960 public areas (56 verified by operator/owner, 0 unmeasured)
+  house pass: 50 untagged near-park courts, 2 buildings within reach, 2 house outlines
+filtered.osm.pbf: 9929 courts/fields read -> 1008 venues ({'known': 147, 'park': 706, 'school': 155}), 5691 courts dropped
+  courts just outside a public park or school: 277 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 2502 venues
+  parks: 706, losing courts vs the old builder: 15 (2.12%)
+# 10 random KEPT (1008 candidates)
+St. Julian Devine Park	32.799162,-79.935398	park	way/1501599056
+Ashley Dearing Park	34.67287,-82.798172	park	way/860267878
+Carroll Park	34.913199,-81.039688	park	way/1215489112
+Brookland Cayce High School	33.982153,-81.057144	school	way/168772372
+The Mill House Sports Center	32.259666,-80.969392	park	way/492705898
+Youngs Park	34.393647,-82.25238	park	relation/7080608
+Hyatt Park	34.037907,-81.042112	park	way/1067411377
+Beach Volleyball courts	34.17864,-80.884703	known	way/587514817
+Gignilliat Community Center	34.692747,-82.95548	park	way/419789514
+Tennis courts	34.594591,-80.675793	park	way/1087401499
+
+# 10 random DROPPED (5691 candidates)
+(unnamed)	35.050308,-80.917277	basketball	inside a school site that is not a verified public high school
+(unnamed)	33.448145,-81.126393	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	35.051346,-80.93462	running	inside a school site that is not a verified public high school
+(unnamed)	34.704426,-82.920215	pickleball	no public source places it in a park, public school or rec centre
+(unnamed)	34.032282,-81.016426	running	inside a school site that is not a verified public high school
+Field #4 Pepsi	34.814181,-82.194741	soccer	no public source places it in a park, public school or rec centre
+(unnamed)	33.947833,-81.019251	tennis	inside a school site that is not a verified public high school
+(unnamed)	34.677207,-82.849292	softball	no public source places it in a park, public school or rec centre
+(unnamed)	32.199698,-80.693185	pickleball	no public source places it in a park, public school or rec centre
+(unnamed)	34.916887,-82.302206	baseball	no public source places it in a park, public school or rec centre
+

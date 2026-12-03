@@ -1,0 +1,31 @@
+padus: 190 invalid polygons repaired, 3 dropped
+  private ground: 20029 areas, 6 recreation grounds, 596 public areas (30 verified by operator/owner, 0 unmeasured)
+  house pass: 68 untagged near-park courts, 6 buildings within reach, 5 house outlines
+filtered.osm.pbf: 3841 courts/fields read -> 475 venues ({'known': 58, 'park': 304, 'school': 113}), 2041 courts dropped
+  courts just outside a public park or school: 257 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 1266 venues
+  parks: 304, losing courts vs the old builder: 4 (1.32%)
+# 10 random KEPT (475 candidates)
+Sun Valley Sand Beach Volleyball Court	43.69427,-114.350289	known	way/240414731
+Beach Volleyball courts	47.674624,-116.791661	known	way/1283359019
+Russell A Freeman Park	43.515778,-112.050611	park	way/32116937
+Tennis courts	43.628671,-116.256242	known	way/546716985
+Soccer field	47.712244,-116.941691	park	way/1021478866
+Craner Recreational Complex	42.082789,-111.868318	park	way/1079022625
+Basketball courts	46.416102,-117.023316	known	way/740015907
+Parkcenter Park	43.597705,-116.181449	park	way/468614615
+Bliss Public School	42.922982,-114.942543	school	way/1121110766
+Castle Hills Park	43.668976,-116.261693	park	way/288924196
+
+# 10 random DROPPED (2041 candidates)
+(unnamed)	43.576838,-116.341619	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	48.369124,-116.623966	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	46.117358,-115.976672	tennis	no public source places it in a park, public school or rec centre
+Penrose Park	47.738176,-116.937619	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	43.588722,-116.225202	basketball	inside a school site that is not a verified public high school
+(unnamed)	46.387301,-117.014452	soccer	no public source places it in a park, public school or rec centre
+(unnamed)	42.8925,-112.471963	american_football	inside a school site that is not a verified public high school
+(unnamed)	43.645565,-116.684237	tennis	inside a school site that is not a verified public high school
+(unnamed)	43.610571,-116.666301	baseball	inside a school site that is not a verified public high school
+City Park	45.165835,-113.871038	baseball	no public source places it in a park, public school or rec centre
+

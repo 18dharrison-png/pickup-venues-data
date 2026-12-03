@@ -1,0 +1,31 @@
+padus: 651 invalid polygons repaired, 2 dropped
+  private ground: 308637 areas, 226 recreation grounds, 4654 public areas (191 verified by operator/owner, 0 unmeasured)
+  house pass: 383 untagged near-park courts, 202 buildings within reach, 169 house outlines
+filtered.osm.pbf: 27649 courts/fields read -> 4418 venues ({'known': 428, 'park': 3608, 'school': 382}), 12479 courts dropped
+  courts just outside a public park or school: 1230 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 8306 venues
+  parks: 3608, losing courts vs the old builder: 50 (1.39%)
+# 10 random KEPT (4418 candidates)
+Donald B. Stabler Memorial Park	40.324073,-76.894408	park	way/492670150
+Baseball field	40.659119,-75.488023	park	way/1554928618
+Wayne A. Grube Memorial Park	40.678363,-75.458914	park	way/605730845
+Soccer field	41.009907,-76.844466	known	way/1084902173
+Berlin Brothersvalley School District	39.922647,-78.946621	school	way/1193678264
+Minersville Area JSHS	40.695594,-76.269193	school	way/982843031
+Fox Run Park	40.712361,-75.271548	park	way/1298537409
+Spinner Field Park	40.364704,-80.088124	park	way/556780946
+Baseball field	41.651184,-80.124702	park	way/1118465995
+Atlantic Boulevard Park	42.090673,-80.122974	park	way/860365470
+
+# 10 random DROPPED (12479 candidates)
+(unnamed)	40.135803,-75.091379	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	41.757536,-77.306202	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	40.380997,-75.465737	golf	golf or a driving range, not a pickup court
+(unnamed)	40.630602,-75.376012	running	no public source places it in a park, public school or rec centre
+(unnamed)	40.302627,-79.151432	volleyball	no public source places it in a park, public school or rec centre
+(unnamed)	41.657036,-80.147359	softball	no public source places it in a park, public school or rec centre
+(unnamed)	40.78728,-77.758112	golf	golf or a driving range, not a pickup court
+(unnamed)	40.560797,-80.016598	baseball	no public source places it in a park, public school or rec centre
+Bovard Commuity Park	40.316663,-79.506254	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	40.187024,-75.529865	tennis	no public source places it in a park, public school or rec centre
+

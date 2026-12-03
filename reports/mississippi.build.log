@@ -1,0 +1,31 @@
+padus: 81 invalid polygons repaired, 1 dropped
+  private ground: 11532 areas, 30 recreation grounds, 334 public areas (31 verified by operator/owner, 0 unmeasured)
+  house pass: 35 untagged near-park courts, 4 buildings within reach, 2 house outlines
+filtered.osm.pbf: 4952 courts/fields read -> 495 venues ({'known': 69, 'park': 342, 'school': 84}), 2700 courts dropped
+  courts just outside a public park or school: 187 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 1285 venues
+  parks: 342, losing courts vs the old builder: 7 (2.05%)
+# 10 random KEPT (495 candidates)
+Aberdeen High School	33.829365,-88.565346	school	way/1418369167
+Tennis courts	31.677913,-88.637744	park	way/929452311
+Tennis courts	30.31965,-89.241256	known	way/1176672282
+Tennis courts	30.522016,-88.986042	park	way/1473927048
+Blaylock Park	30.858549,-89.134948	park	way/486140568
+Old Helena School Community Park	30.992691,-89.260838	park	way/1008229010
+Theron Nichols Park	34.219297,-88.73327	park	way/1073212196
+South Pike Senior High School	31.148059,-90.464357	school	way/621848172
+Meridian High School	32.389099,-88.703144	school	way/321394990
+Baseball field	33.775716,-89.814801	park	way/1080794470
+
+# 10 random DROPPED (2700 candidates)
+(unnamed)	31.305386,-89.296096	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	33.443329,-88.796645	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	30.554569,-89.022127	baseball	inside a school site that is not a verified public high school
+(unnamed)	32.971164,-89.917225	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	34.994271,-89.974195	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	30.432378,-88.94247	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	33.442143,-90.497357	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	33.537882,-88.44517	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	31.568591,-91.371707	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	34.290897,-88.817551	baseball	no public source places it in a park, public school or rec centre
+

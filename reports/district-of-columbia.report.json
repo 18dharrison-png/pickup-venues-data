@@ -1,0 +1,1109 @@
+{
+  "baseline_venues": 210,
+  "by_verdict": {
+    "known": 15,
+    "park": 97,
+    "school": 20
+  },
+  "courts_before": 926,
+  "dropped": 377,
+  "dropped_by_reason": {
+    "golf or a driving range, not a pickup court": 20,
+    "inside a school site that is not a verified public high school": 119,
+    "no public source places it in a park, public school or rec centre": 173,
+    "tagged access=customers and not in a public park or school": 13,
+    "tagged access=no and not in a public park or school": 3,
+    "tagged access=private and not in a public park or school": 44,
+    "untagged court beside a house (within 10 m), not the park's": 5
+  },
+  "house_rule": {
+    "buildings_near": 15,
+    "dropped": 5,
+    "house_max_m2": 400.0,
+    "house_outlines": 6,
+    "limit_m": 10.0,
+    "near_courts": 33
+  },
+  "nearby_public": {
+    "count": 56,
+    "courts": [
+      {
+        "attached_to": null,
+        "id": "node/11906934907",
+        "lat": 38.955914,
+        "lon": -77.070068,
+        "name": "Comet Ping Pong",
+        "reason": "tagged access=yes",
+        "sports": [
+          "table_tennis"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/28317460",
+        "lat": 38.91023,
+        "lon": -77.066428,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": "way/48268460",
+        "id": "way/48111167",
+        "lat": 38.879834,
+        "lon": -77.023637,
+        "name": null,
+        "reason": "just outside Jefferson Field (within 50 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/48207257",
+        "id": "way/59918245",
+        "lat": 38.83773,
+        "lon": -76.995688,
+        "name": null,
+        "reason": "just outside Oxon Run Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "relation/14154266",
+        "lat": 38.901046,
+        "lon": -76.969435,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/1028703076",
+        "id": "way/134179175",
+        "lat": 38.954758,
+        "lon": -77.037689,
+        "name": null,
+        "reason": "just outside Brightwood Recreation Center (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/1028703076",
+        "id": "way/134179184",
+        "lat": 38.954787,
+        "lon": -77.038829,
+        "name": null,
+        "reason": "just outside Brightwood Recreation Center (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/134180146",
+        "lat": 38.891477,
+        "lon": -76.9795,
+        "name": null,
+        "reason": "inside recreation ground",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/134180147",
+        "lat": 38.902758,
+        "lon": -76.969907,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/134180149",
+        "lat": 38.901032,
+        "lon": -76.969411,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "american_football"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/135360867",
+        "lat": 38.843277,
+        "lon": -76.986139,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/48207301",
+        "id": "way/154256245",
+        "lat": 38.929847,
+        "lon": -77.034302,
+        "name": null,
+        "reason": "just outside Powell Recreation Center (within 50 m)",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/219443200",
+        "lat": 38.924209,
+        "lon": -77.045745,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": "way/1028703076",
+        "id": "way/333483944",
+        "lat": 38.953843,
+        "lon": -77.03679,
+        "name": null,
+        "reason": "just outside Brightwood Recreation Center (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/48268460",
+        "id": "way/385750464",
+        "lat": 38.880792,
+        "lon": -77.023498,
+        "name": null,
+        "reason": "just outside Jefferson Field (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/48268460",
+        "id": "way/385750467",
+        "lat": 38.880848,
+        "lon": -77.023797,
+        "name": null,
+        "reason": "just outside Jefferson Field (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/41964973",
+        "id": "way/436083991",
+        "lat": 38.867583,
+        "lon": -76.949169,
+        "name": null,
+        "reason": "just outside Fort Davis Park (within 50 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "relation/16518270",
+        "id": "way/438807588",
+        "lat": 38.883117,
+        "lon": -76.955906,
+        "name": null,
+        "reason": "just outside Fort Dupont Park (within 50 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "relation/16518270",
+        "id": "way/438807589",
+        "lat": 38.882436,
+        "lon": -76.956705,
+        "name": null,
+        "reason": "just outside Fort Dupont Park (within 50 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "relation/3147200",
+        "lat": 38.891456,
+        "lon": -76.979489,
+        "name": null,
+        "reason": "inside recreation ground",
+        "sports": [
+          "running"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/518429350",
+        "lat": 38.903586,
+        "lon": -76.98742,
+        "name": null,
+        "reason": "tagged access=permissive",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/783218632",
+        "lat": 38.934004,
+        "lon": -77.067535,
+        "name": null,
+        "reason": "inside recreation ground",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/783218633",
+        "lat": 38.933598,
+        "lon": -77.067306,
+        "name": null,
+        "reason": "inside recreation ground",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": "way/67140838",
+        "id": "way/822074689",
+        "lat": 38.891359,
+        "lon": -76.969621,
+        "name": null,
+        "reason": "just outside Anacostia Commons North (within 150 m)",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/67140838",
+        "id": "way/822074690",
+        "lat": 38.894782,
+        "lon": -76.969224,
+        "name": null,
+        "reason": "just outside Anacostia Commons North (within 150 m)",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/67140838",
+        "id": "way/822074691",
+        "lat": 38.893031,
+        "lon": -76.969998,
+        "name": null,
+        "reason": "just outside Anacostia Commons North (within 150 m)",
+        "sports": [
+          "soccer"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/67140838",
+        "id": "way/822074692",
+        "lat": 38.89242,
+        "lon": -76.969992,
+        "name": null,
+        "reason": "just outside Anacostia Commons North (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/67140838",
+        "id": "way/822074693",
+        "lat": 38.893625,
+        "lon": -76.969966,
+        "name": null,
+        "reason": "just outside Anacostia Commons North (within 150 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/48207290",
+        "id": "way/965393644",
+        "lat": 38.87566,
+        "lon": -77.012907,
+        "name": null,
+        "reason": "just outside King-Greenleaf Recreation Center (within 50 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/1028703076",
+        "id": "way/991053495",
+        "lat": 38.954193,
+        "lon": -77.037527,
+        "name": null,
+        "reason": "just outside Brightwood Recreation Center (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/1028703076",
+        "id": "way/991053496",
+        "lat": 38.954202,
+        "lon": -77.037374,
+        "name": null,
+        "reason": "just outside Brightwood Recreation Center (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/1028703076",
+        "id": "way/991053497",
+        "lat": 38.954193,
+        "lon": -77.037185,
+        "name": null,
+        "reason": "just outside Brightwood Recreation Center (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/1028703076",
+        "id": "way/991053498",
+        "lat": 38.954214,
+        "lon": -77.037054,
+        "name": null,
+        "reason": "just outside Brightwood Recreation Center (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/1028703076",
+        "id": "way/991053499",
+        "lat": 38.954238,
+        "lon": -77.03693,
+        "name": null,
+        "reason": "just outside Brightwood Recreation Center (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/1028703076",
+        "id": "way/991053504",
+        "lat": 38.95386,
+        "lon": -77.037509,
+        "name": null,
+        "reason": "just outside Brightwood Recreation Center (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/1028703076",
+        "id": "way/991053505",
+        "lat": 38.953862,
+        "lon": -77.037341,
+        "name": null,
+        "reason": "just outside Brightwood Recreation Center (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/1028703076",
+        "id": "way/991053506",
+        "lat": 38.953862,
+        "lon": -77.03717,
+        "name": null,
+        "reason": "just outside Brightwood Recreation Center (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/1028703076",
+        "id": "way/991053507",
+        "lat": 38.953898,
+        "lon": -77.037069,
+        "name": null,
+        "reason": "just outside Brightwood Recreation Center (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/48207391",
+        "id": "way/1005059426",
+        "lat": 38.963653,
+        "lon": -77.080308,
+        "name": null,
+        "reason": "just outside Chevy Chase Recreation Center (within 50 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1038905721",
+        "lat": 38.920744,
+        "lon": -77.026954,
+        "name": null,
+        "reason": "just outside Francis L. Cardozo Education Campus (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": "way/1028703076",
+        "id": "way/1088333433",
+        "lat": 38.956553,
+        "lon": -77.038111,
+        "name": null,
+        "reason": "just outside Brightwood Recreation Center (within 50 m)",
+        "sports": [
+          "baseball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1100718810",
+        "lat": 38.909034,
+        "lon": -77.01733,
+        "name": null,
+        "reason": "just outside Dunbar High School (within 150 m)",
+        "sports": [
+          "running"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1214944982",
+        "lat": 38.950043,
+        "lon": -77.065992,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": "way/41965279",
+        "id": "way/1275454012",
+        "lat": 38.906126,
+        "lon": -77.059786,
+        "name": null,
+        "reason": "just outside Old Stone House Garden (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/48207482",
+        "id": "way/1412349237",
+        "lat": 38.96898,
+        "lon": -77.016304,
+        "name": null,
+        "reason": "just outside Takoma Community Center (within 50 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/48207482",
+        "id": "way/1412349238",
+        "lat": 38.969137,
+        "lon": -77.016303,
+        "name": null,
+        "reason": "just outside Takoma Community Center (within 50 m)",
+        "sports": [
+          "pickleball"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/48207257",
+        "id": "way/1492284677",
+        "lat": 38.838092,
+        "lon": -76.996148,
+        "name": null,
+        "reason": "just outside Oxon Run Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": "way/48207257",
+        "id": "way/1492284682",
+        "lat": 38.83827,
+        "lon": -76.994806,
+        "name": null,
+        "reason": "just outside Oxon Run Park (within 50 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "park"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1509521461",
+        "lat": 38.902964,
+        "lon": -76.969679,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1509521462",
+        "lat": 38.903183,
+        "lon": -76.970285,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1509521463",
+        "lat": 38.903013,
+        "lon": -76.969607,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "tennis"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1509521464",
+        "lat": 38.902622,
+        "lon": -76.969819,
+        "name": null,
+        "reason": "just outside a public high school (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1527838121",
+        "lat": 38.862096,
+        "lon": -76.994199,
+        "name": null,
+        "reason": "just outside Thurgood Marshall Academy (within 150 m)",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "school"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1553655446",
+        "lat": 38.910289,
+        "lon": -77.066355,
+        "name": null,
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1583318757",
+        "lat": 38.880937,
+        "lon": -77.003626,
+        "name": "Bridge Spot Multi-Use Court",
+        "reason": "tagged access=yes",
+        "sports": [
+          "basketball"
+        ],
+        "verdict": "known"
+      },
+      {
+        "attached_to": null,
+        "id": "way/1583318758",
+        "lat": 38.88101,
+        "lon": -77.004042,
+        "name": "Bridge Spot Skate Park",
+        "reason": "tagged access=yes",
+        "sports": [
+          "skateboard"
+        ],
+        "verdict": "known"
+      }
+    ],
+    "limit_m": 150,
+    "untagged_limit_m": 50
+  },
+  "padus_polygons": 182,
+  "padus_repaired": 12,
+  "padus_unrepaired": 0,
+  "park_courts": {
+    "examples": [
+      {
+        "id": "way/1028703073",
+        "lost": 15,
+        "name": "Rock Creek Tennis Center",
+        "new": 11,
+        "old": 26
+      },
+      {
+        "id": "way/132894616",
+        "lost": 3,
+        "name": "Southeast Tennis and Learning Center",
+        "new": 5,
+        "old": 8
+      },
+      {
+        "id": "way/503287185",
+        "lost": 1,
+        "name": "Baseball field",
+        "new": 2,
+        "old": 3
+      }
+    ],
+    "parks": 97,
+    "rate": 0.0309,
+    "regressed": 3
+  },
+  "parks_unmeasured": 0,
+  "parks_verified_by_agency": 1,
+  "pickleball": {
+    "added": 0,
+    "added_names": [],
+    "left_to_osm": 0,
+    "merged": 0,
+    "source": null
+  },
+  "private_ground_areas": 6887,
+  "public_areas": 446,
+  "recreation_ground_areas": 9,
+  "school_campuses": 20,
+  "schools_9_12": 28644,
+  "state": "district-of-columbia",
+  "unproven_school_areas": [
+    {
+      "dropped": 2,
+      "id": "relation/15583702",
+      "kept": 0,
+      "name": "John Lewis Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "relation/21424816",
+      "kept": 0,
+      "name": "Saint Patrick's Episcopal Day School"
+    },
+    {
+      "dropped": 6,
+      "id": "way/105819495",
+      "kept": 0,
+      "name": "Georgetown Visitation Preparatory School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/105825206",
+      "kept": 0,
+      "name": "Hyde-Addison Elementary School"
+    },
+    {
+      "dropped": 6,
+      "id": "way/105882789",
+      "kept": 0,
+      "name": "Rose L. Hardy Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1131236744",
+      "kept": 0,
+      "name": "Lafayette Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1131289516",
+      "kept": 0,
+      "name": "Ingenuity Prep Public Charter School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1138955471",
+      "kept": 0,
+      "name": "Maret School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1148916425",
+      "kept": 0,
+      "name": "Dupont Park Adventist School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1149416124",
+      "kept": 0,
+      "name": "Key Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1149443647",
+      "kept": 0,
+      "name": "Alice Deal Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1149492296",
+      "kept": 0,
+      "name": "Stuart-Hobson Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1176304483",
+      "kept": 0,
+      "name": "Beauvoir Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/121962472",
+      "kept": 0,
+      "name": "Brookland Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/121962591",
+      "kept": 0,
+      "name": "Takoma Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/128005878",
+      "kept": 0,
+      "name": "Stanton Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1314719491",
+      "kept": 0,
+      "name": "Ben Murch Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1314719493",
+      "kept": 0,
+      "name": "Janney Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1319280239",
+      "kept": 0,
+      "name": "Sheridan School"
+    },
+    {
+      "dropped": 11,
+      "id": "way/1321941472",
+      "kept": 0,
+      "name": "Sidwell Friends Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/132601741",
+      "kept": 0,
+      "name": "Archbishop Carroll High School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/132671327",
+      "kept": 0,
+      "name": "Maya Angelou See Forever Primary Charter School Evans Campus"
+    },
+    {
+      "dropped": 1,
+      "id": "way/132776199",
+      "kept": 0,
+      "name": "Beers Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/132777988",
+      "kept": 0,
+      "name": "Moten Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/132781452",
+      "kept": 0,
+      "name": "Excel Academy"
+    },
+    {
+      "dropped": 2,
+      "id": "way/132781681",
+      "kept": 0,
+      "name": "Lawrence E. Boone Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/133125493",
+      "kept": 0,
+      "name": "Garfield Elementary School"
+    },
+    {
+      "dropped": 3,
+      "id": "way/1333850321",
+      "kept": 0,
+      "name": "Horace Mann Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/133498534",
+      "kept": 0,
+      "name": "Turner Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1339080848",
+      "kept": 0,
+      "name": "Langdon Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/133914973",
+      "kept": 0,
+      "name": "Houston Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/133945986",
+      "kept": 0,
+      "name": "Lorraine H. Whitlock Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/134193269",
+      "kept": 0,
+      "name": "Sousa Middle School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/134604671",
+      "kept": 0,
+      "name": "CW Harris Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/135363999",
+      "kept": 0,
+      "name": "Martin Luther King Junior Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/135574762",
+      "kept": 0,
+      "name": "The Washington International School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/136556653",
+      "kept": 0,
+      "name": "Nalle Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1371648186",
+      "kept": 0,
+      "name": "Bancroft Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/1384808517",
+      "kept": 0,
+      "name": "The Field School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1391495076",
+      "kept": 0,
+      "name": "Lowell School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1422768041",
+      "kept": 0,
+      "name": "H D Cooke Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1501346358",
+      "kept": 0,
+      "name": "Burrville Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1504689987",
+      "kept": 0,
+      "name": "Noyes Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/1547365568",
+      "kept": 0,
+      "name": "Meyer Elementary School"
+    },
+    {
+      "dropped": 0,
+      "id": "way/1564799592",
+      "kept": 2,
+      "name": "Garrison Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/183795326",
+      "kept": 0,
+      "name": "Walker Jones Education Campus"
+    },
+    {
+      "dropped": 3,
+      "id": "way/219704596",
+      "kept": 0,
+      "name": "J O Wilson Elementary School"
+    },
+    {
+      "dropped": 1,
+      "id": "way/296907601",
+      "kept": 0,
+      "name": "Barnard Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/342133631",
+      "kept": 0,
+      "name": "Georgetown Day School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/343628676",
+      "kept": 0,
+      "name": "Seaton Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/373690691",
+      "kept": 0,
+      "name": "Gonzaga College High School"
+    },
+    {
+      "dropped": 5,
+      "id": "way/45850028",
+      "kept": 0,
+      "name": "Raymond Education Campus"
+    },
+    {
+      "dropped": 2,
+      "id": "way/4721372",
+      "kept": 0,
+      "name": "Shirley Chisholm Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/48082935",
+      "kept": 0,
+      "name": "Latin American Montessori Bilingual Public Charter School"
+    },
+    {
+      "dropped": 4,
+      "id": "way/508025624",
+      "kept": 0,
+      "name": "Eliot-Hine Middle School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/520458207",
+      "kept": 0,
+      "name": "Ludlow - Taylor Elementary School"
+    },
+    {
+      "dropped": 2,
+      "id": "way/740088563",
+      "kept": 0,
+      "name": "Washington International School - Tregaron Campus"
+    },
+    {
+      "dropped": 2,
+      "id": "way/840257706",
+      "kept": 0,
+      "name": "John Eaton Elementary School"
+    },
+    {
+      "dropped": 10,
+      "id": "way/915595169",
+      "kept": 0,
+      "name": "Saint John's College High School"
+    }
+  ],
+  "venues_after": 132
+}

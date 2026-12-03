@@ -1,0 +1,31 @@
+padus: 62 invalid polygons repaired, 0 dropped
+  private ground: 24360 areas, 21 recreation grounds, 823 public areas (55 verified by operator/owner, 0 unmeasured)
+  house pass: 36 untagged near-park courts, 14 buildings within reach, 13 house outlines
+filtered.osm.pbf: 8835 courts/fields read -> 908 venues ({'known': 103, 'park': 570, 'school': 235}), 4687 courts dropped
+  courts just outside a public park or school: 233 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 2252 venues
+  parks: 570, losing courts vs the old builder: 12 (2.11%)
+# 10 random KEPT (908 candidates)
+Hamilton High School	34.1388,-87.993068	school	way/1555134953
+Baseball field	33.488203,-86.975837	park	way/1173558536
+Hoover Sports Park Central	33.383566,-86.823775	park	way/331322765
+Dothan Preparatory Academy	31.208666,-85.39488	school	way/548420059
+Bob Jones High School	34.720024,-86.744238	school	relation/19205800
+Ida Bell Young Park	32.340097,-86.21355	park	relation/20458431
+Huffman High School	33.612275,-86.683081	school	way/888824702
+Evans-Roshell Park	33.237828,-87.483719	park	way/469863997
+Daleville High School	31.315932,-85.708895	school	relation/21018896
+Elkmont High School	34.930275,-86.966926	school	way/253039967
+
+# 10 random DROPPED (4687 candidates)
+(unnamed)	34.854693,-86.747148	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	31.144703,-87.069365	pickleball	no public source places it in a park, public school or rec centre
+(unnamed)	30.739337,-88.20864	golf	golf or a driving range, not a pickup court
+(unnamed)	34.849424,-87.659656	baseball	inside a school site that is not a verified public high school
+(unnamed)	31.886981,-85.169089	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	33.383014,-86.793727	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	30.998819,-88.026548	softball	no public source places it in a park, public school or rec centre
+(unnamed)	30.69271,-88.192441	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	32.370392,-86.178499	tennis	no public source places it in a park, public school or rec centre
+Red Level High School Softball Stadium	31.414711,-86.614135	softball	inside a school site that is not a verified public high school
+

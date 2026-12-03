@@ -1,0 +1,31 @@
+padus: 82 invalid polygons repaired, 0 dropped
+  private ground: 12453 areas, 3 recreation grounds, 948 public areas (106 verified by operator/owner, 0 unmeasured)
+  house pass: 72 untagged near-park courts, 20 buildings within reach, 13 house outlines
+filtered.osm.pbf: 5168 courts/fields read -> 728 venues ({'known': 85, 'park': 490, 'school': 153}), 2568 courts dropped
+  courts just outside a public park or school: 144 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 1560 venues
+  parks: 490, losing courts vs the old builder: 3 (0.61%)
+# 10 random KEPT (728 candidates)
+Benson High School	41.286403,-95.993368	school	way/187361652
+Conestoga High School	40.913018,-95.980714	school	way/1334832307
+Central Park South	42.102227,-102.86767	park	way/307089692
+Western Diamonds Sports complex	41.140194,-101.722587	park	way/723849494
+Antelope Park South	40.793983,-96.66999	park	relation/14498055
+Timber Valley Park	40.794469,-96.765666	park	relation/16349221
+Huntington Park	41.282529,-96.166357	known	way/479829391
+Bryan Park	41.20767,-96.144017	known	relation/8192307
+Steinhart Park	40.674938,-95.87544	park	way/207525412
+Papilion City Park	41.157164,-96.048616	park	way/546264238
+
+# 10 random DROPPED (2568 candidates)
+(unnamed)	41.215382,-96.159806	soccer	tagged access=permit and not in a public park or school
+(unnamed)	41.324169,-96.17841	baseball	inside a school site that is not a verified public high school
+Kroc Center Field	41.197728,-95.954267	american_football,soccer	tagged access=customers and not in a public park or school
+Petersen West	41.155778,-96.028662	baseball	tagged access=permit and not in a public park or school
+(unnamed)	41.289854,-96.136651	soccer	inside a school site that is not a verified public high school
+(unnamed)	41.320298,-95.970007	soccer	inside a school site that is not a verified public high school
+(unnamed)	40.521902,-99.625894	running	no public source places it in a park, public school or rec centre
+Soccer	41.261501,-96.129676	soccer	no public source places it in a park, public school or rec centre
+Welch Park	40.775875,-97.064625	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	41.195481,-96.135246	basketball	inside a school site that is not a verified public high school
+

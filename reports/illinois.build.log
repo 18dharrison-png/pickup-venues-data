@@ -1,0 +1,31 @@
+padus: 296 invalid polygons repaired, 0 dropped
+  private ground: 158827 areas, 87 recreation grounds, 6064 public areas (413 verified by operator/owner, 0 unmeasured)
+  house pass: 271 untagged near-park courts, 37 buildings within reach, 24 house outlines
+filtered.osm.pbf: 24716 courts/fields read -> 3838 venues ({'known': 403, 'park': 2996, 'school': 439}), 8701 courts dropped
+  courts just outside a public park or school: 990 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 6197 venues
+  parks: 2996, losing courts vs the old builder: 22 (0.73%)
+# 10 random KEPT (3838 candidates)
+Moecherville Park	41.74306,-88.285305	park	way/198246584
+Basketball courts	38.405076,-87.753755	park	way/1314391805
+Robichaux Park	41.726436,-87.634344	park	way/241111284
+Joe Glik Park	38.794095,-89.925546	park	way/53758896
+Pickleball courts	41.843027,-88.143536	known	way/1040685639
+Alpine Park	42.255684,-89.025501	park	way/111669860
+Saint Boniface Park	41.594694,-87.783784	park	way/690081478
+Basketball courts	37.733145,-89.255266	known	way/427342078
+Gately Park	41.708925,-87.603951	park	way/116852700
+Haley Park	41.818853,-87.793667	park	way/225051809
+
+# 10 random DROPPED (8701 candidates)
+(unnamed)	41.854711,-87.998401	american_football	inside a school site that is not a verified public high school
+(unnamed)	42.24627,-89.127245	basketball	inside a school site that is not a verified public high school
+(unnamed)	42.093771,-87.805486	paddle_tennis	tagged access=private and not in a public park or school
+(unnamed)	41.715456,-87.609504	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	41.513893,-87.741405	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	40.704107,-89.288298	basketball	tagged access=private and not in a public park or school
+(unnamed)	41.96908,-88.071984	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	38.562111,-89.196635	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	41.867387,-87.942188	basketball	inside a school site that is not a verified public high school
+(unnamed)	41.768116,-88.571944	baseball	no public source places it in a park, public school or rec centre
+

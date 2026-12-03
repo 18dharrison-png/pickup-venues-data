@@ -1,0 +1,31 @@
+padus: 279 invalid polygons repaired, 1 dropped
+  private ground: 272792 areas, 62 recreation grounds, 3796 public areas (266 verified by operator/owner, 0 unmeasured)
+  house pass: 179 untagged near-park courts, 56 buildings within reach, 40 house outlines
+filtered.osm.pbf: 28941 courts/fields read -> 3281 venues ({'known': 467, 'park': 2237, 'school': 577}), 13432 courts dropped
+  courts just outside a public park or school: 976 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 6670 venues
+  parks: 2237, losing courts vs the old builder: 23 (1.03%)
+# 10 random KEPT (3281 candidates)
+Union Community Park	39.903492,-84.315986	park	way/320659886
+Soccer field	41.565465,-81.440349	park	way/1359213863
+Sandusky High School	41.434684,-82.714352	school	way/396824732
+Leonard E. Stubbs Memorial Park	39.614951,-84.164968	park	way/61436854
+Baseball field	40.955186,-81.329789	park	way/1065737125
+Baseball field	40.989849,-81.886399	park	way/1154380777
+Summit Lake Park	41.059541,-81.541925	park	way/472101121
+Ron Kehl Park	39.644562,-84.101301	park	way/1193800391
+Field #3	40.862452,-81.85755	park	way/364402552
+Madison Mills Park	39.887173,-82.916295	park	way/517458256
+
+# 10 random DROPPED (13432 candidates)
+(unnamed)	39.184695,-84.586905	baseball	inside a school site that is not a verified public high school
+(unnamed)	39.134111,-82.996283	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	39.62069,-84.268783	american_football	no public source places it in a park, public school or rec centre
+(unnamed)	39.254833,-84.562986	soccer	no public source places it in a park, public school or rec centre
+(unnamed)	39.597244,-84.252504	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	39.871023,-84.348259	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	41.700024,-83.495891	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	39.784673,-84.15556	soccer	no public source places it in a park, public school or rec centre
+Beach City Community Park	40.651333,-81.579226	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	39.211163,-84.505249	baseball	inside a school site that is not a verified public high school
+

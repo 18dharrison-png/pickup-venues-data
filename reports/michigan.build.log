@@ -1,0 +1,31 @@
+padus: 228 invalid polygons repaired, 11 dropped
+  private ground: 75322 areas, 37 recreation grounds, 4870 public areas (1222 verified by operator/owner, 0 unmeasured)
+  house pass: 243 untagged near-park courts, 51 buildings within reach, 32 house outlines
+filtered.osm.pbf: 22559 courts/fields read -> 3076 venues ({'known': 416, 'park': 2142, 'school': 518}), 10005 courts dropped
+  courts just outside a public park or school: 756 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 5215 venues
+  parks: 2142, losing courts vs the old builder: 21 (0.98%)
+# 10 random KEPT (3076 candidates)
+Covenant Park	42.895055,-85.581358	park	way/283422982
+MecostaOsceola Education Center	43.694032,-85.459923	school	way/1252996348
+Riverwalk Trails Park	42.963775,-85.6748	park	way/352646114
+L'Anse Creuse High School - North	42.638999,-82.868739	school	way/697827418
+Bath High School	42.817067,-84.440733	school	way/1007720122
+Beach Volleyball courts	42.585986,-83.467826	known	way/1076853649
+Potter Playground	43.599101,-84.778563	park	way/504640494
+Candy Cane Park	42.250512,-83.638692	park	way/114668518
+Baseball field	43.22856,-86.105438	park	way/322243826
+Soccer field	42.67127,-83.392464	park	way/569365104
+
+# 10 random DROPPED (10005 candidates)
+(unnamed)	44.869514,-85.930246	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	43.983799,-83.950994	soccer	no public source places it in a park, public school or rec centre
+(unnamed)	42.429119,-83.0002	american_football	inside a school site that is not a verified public high school
+(unnamed)	45.839629,-87.033963	american_football	no public source places it in a park, public school or rec centre
+(unnamed)	42.929817,-83.042787	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	42.754038,-84.61223	basketball	tagged access=private and not in a public park or school
+(unnamed)	43.413346,-84.004594	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	42.214822,-83.783164	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	42.597085,-83.243568	soccer	inside a school site that is not a verified public high school
+(unnamed)	42.458281,-83.32678	basketball	no public source places it in a park, public school or rec centre
+

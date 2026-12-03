@@ -1,0 +1,31 @@
+padus: 568 invalid polygons repaired, 2 dropped
+  private ground: 38084 areas, 132 recreation grounds, 2873 public areas (358 verified by operator/owner, 0 unmeasured)
+  house pass: 152 untagged near-park courts, 87 buildings within reach, 69 house outlines
+filtered.osm.pbf: 14547 courts/fields read -> 2037 venues ({'known': 200, 'park': 1585, 'school': 252}), 7214 courts dropped
+  courts just outside a public park or school: 590 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 3866 venues
+  parks: 1585, losing courts vs the old builder: 20 (1.26%)
+# 10 random KEPT (2037 candidates)
+Atkinson Common	42.825334,-70.897224	park	way/29688302
+McCarthy Park	42.204346,-71.330973	park	way/810583579
+Tennis courts	42.109409,-72.440451	known	way/1317050867
+Clark Street Playground	42.480667,-70.92973	park	way/29694236
+Kinneens Park	42.467871,-71.231866	park	way/29859236
+Peirce Playground	41.893459,-70.904156	park	relation/4174212
+Tennis courts	41.294841,-70.105951	park	way/1061825820
+Baseball field	42.113532,-72.442273	known	way/445115585
+Cavanaugh Stadium	42.276798,-71.023321	park	way/29818947
+Tennis courts	42.198422,-71.844974	park	way/1098798894
+
+# 10 random DROPPED (7214 candidates)
+(unnamed)	42.368969,-71.034632	soccer	inside a school site that is not a verified public high school
+(unnamed)	41.620717,-70.418303	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	42.149646,-71.530418	basketball	inside a school site that is not a verified public high school
+(unnamed)	42.134303,-71.970586	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	41.536926,-70.658243	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	42.475532,-73.178899	baseball	inside a school site that is not a verified public high school
+(unnamed)	42.538071,-71.618607	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	42.295317,-71.17849	soccer	no public source places it in a park, public school or rec centre
+(unnamed)	42.140584,-71.175326	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	42.20651,-71.128297	baseball	no public source places it in a park, public school or rec centre
+

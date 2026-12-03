@@ -1,0 +1,31 @@
+padus: 43 invalid polygons repaired, 4 dropped
+  private ground: 18467 areas, 18 recreation grounds, 873 public areas (255 verified by operator/owner, 0 unmeasured)
+  house pass: 45 untagged near-park courts, 28 buildings within reach, 23 house outlines
+filtered.osm.pbf: 7837 courts/fields read -> 798 venues ({'known': 112, 'park': 540, 'school': 146}), 4399 courts dropped
+  courts just outside a public park or school: 243 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 1858 venues
+  parks: 540, losing courts vs the old builder: 5 (0.93%)
+# 10 random KEPT (798 candidates)
+Dover Park	41.228901,-73.249496	park	way/43399094
+Baseball field	41.947799,-72.793767	park	way/141415137
+East Shore Park	41.277029,-72.900881	park	way/43437046
+Lyman Memorial High School	41.623609,-72.238871	school	way/707960551
+Baseball field	41.339966,-73.149043	park	way/1012121049
+Howell Cheney Technical High School	41.782119,-72.561804	school	way/1086286061
+Litchfield Public Schools	41.740397,-73.205738	school	way/43441183
+Tennis courts	41.353716,-73.091297	park	way/1215670192
+Danbury High School	41.416995,-73.47009	school	way/43435915
+Soccer field	41.762322,-72.574008	park	way/468928555
+
+# 10 random DROPPED (4399 candidates)
+(unnamed)	41.403916,-73.292457	baseball	inside a school site that is not a verified public high school
+Byram Park	41.002953,-73.647921	pickleball	no public source places it in a park, public school or rec centre
+(unnamed)	41.678139,-72.553366	baseball	inside a school site that is not a verified public high school
+(unnamed)	41.251497,-73.293766	running	inside a school site that is not a verified public high school
+(unnamed)	41.010238,-73.627019	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	41.789783,-72.573744	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	41.93786,-73.467862	baseball	inside a school site that is not a verified public high school
+(unnamed)	41.438787,-72.819461	baseball	inside a school site that is not a verified public high school
+(unnamed)	41.127483,-73.375381	pickleball	no public source places it in a park, public school or rec centre
+Arcadio Rodriguez, Jr. Field	41.290095,-72.964609	multi	no public source places it in a park, public school or rec centre
+

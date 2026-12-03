@@ -1,0 +1,31 @@
+padus: 966 invalid polygons repaired, 0 dropped
+  private ground: 192487 areas, 103 recreation grounds, 6858 public areas (179 verified by operator/owner, 0 unmeasured)
+  house pass: 309 untagged near-park courts, 78 buildings within reach, 43 house outlines
+filtered.osm.pbf: 45407 courts/fields read -> 5025 venues ({'known': 767, 'park': 3107, 'school': 1151}), 22756 courts dropped
+  courts just outside a public park or school: 1697 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 10295 venues
+  parks: 3107, losing courts vs the old builder: 26 (0.84%)
+# 10 random KEPT (5025 candidates)
+F.J Red Kane Park	32.639222,-97.13719	park	way/444072458
+Panther Creek School	31.637697,-99.552724	school	way/1415180376
+Pilot Knoll Park	33.102456,-97.069388	park	way/480743085
+Field B	29.89829,-98.418165	park	way/1096156087
+Sam Houston High School	29.425942,-98.3992	school	way/119884122
+Martin Luther King-City Pool Park	28.397999,-97.754567	park	way/699148381
+Beach Volleyball courts	30.178943,-97.776031	known	way/1270645452
+Marcus Harrington Park	32.625043,-96.894939	park	way/468797383
+Field #3	29.566193,-98.29098	park	way/834373114
+West Brook Senior High School	30.080701,-94.196066	school	way/1125829034
+
+# 10 random DROPPED (22756 candidates)
+(unnamed)	29.500326,-98.506081	running	inside a school site that is not a verified public high school
+(unnamed)	32.369479,-99.755302	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	31.806029,-106.245577	baseball	inside a school site that is not a verified public high school
+(unnamed)	30.681518,-96.34145	american_football	inside a school site that is not a verified public high school
+(unnamed)	29.627192,-95.714993	tennis	inside a school site that is not a verified public high school
+(unnamed)	33.001849,-96.740808	pickleball	tagged access=private and not in a public park or school
+(unnamed)	29.457944,-98.451234	running	no public source places it in a park, public school or rec centre
+(unnamed)	33.002388,-97.204682	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	32.561402,-94.376484	american_football	no public source places it in a park, public school or rec centre
+(unnamed)	29.430961,-98.500771	pickleball	no public source places it in a park, public school or rec centre
+

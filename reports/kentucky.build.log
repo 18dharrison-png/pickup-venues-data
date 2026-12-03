@@ -1,0 +1,31 @@
+padus: 102 invalid polygons repaired, 3 dropped
+  private ground: 24561 areas, 17 recreation grounds, 818 public areas (69 verified by operator/owner, 0 unmeasured)
+  house pass: 73 untagged near-park courts, 25 buildings within reach, 20 house outlines
+filtered.osm.pbf: 6756 courts/fields read -> 820 venues ({'known': 77, 'park': 603, 'school': 140}), 3065 courts dropped
+  courts just outside a public park or school: 315 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 1867 venues
+  parks: 603, losing courts vs the old builder: 15 (2.49%)
+# 10 random KEPT (820 candidates)
+Carroll County High School;Cartmell Elementary School;CCATC	38.681912,-85.157124	school	way/233441298
+Calloway County Middle & High School	36.620638,-88.340335	school	way/1299082869
+Ballard High School	38.283838,-85.624389	school	way/308327988
+Charles Brooking Park	38.234304,-84.571558	park	way/610280375
+Baseball field	38.08941,-85.677649	park	way/1015090863
+Lohaus Field	36.511122,-88.87707	park	way/1057261522
+Logan Hubble Park	37.586151,-84.622797	park	way/475554035
+Dotson Park	37.116915,-87.880514	park	way/1115285915
+Tennis courts	36.65619,-87.463669	park	way/261857495
+Flemingsburg City Park	38.422681,-83.737413	park	way/505841368
+
+# 10 random DROPPED (3065 candidates)
+Markland Dam Park	38.780918,-84.965409	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	37.158454,-84.102425	volleyball	no public source places it in a park, public school or rec centre
+(unnamed)	39.025476,-84.459396	tennis	no public source places it in a park, public school or rec centre
+Trager Stadium	38.215106,-85.754009	field_hockey	no public source places it in a park, public school or rec centre
+(unnamed)	38.915471,-84.526095	soccer	inside a school site that is not a verified public high school
+(unnamed)	36.812695,-83.316236	softball	no public source places it in a park, public school or rec centre
+(unnamed)	37.7652,-84.837666	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	39.030007,-84.556265	baseball	inside a school site that is not a verified public high school
+(unnamed)	38.000134,-86.171186	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	38.970243,-84.512226	tennis	no public source places it in a park, public school or rec centre
+

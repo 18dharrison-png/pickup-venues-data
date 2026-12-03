@@ -1,0 +1,31 @@
+padus: 28 invalid polygons repaired, 4 dropped
+  private ground: 13006 areas, 23 recreation grounds, 485 public areas (253 verified by operator/owner, 0 unmeasured)
+  house pass: 13 untagged near-park courts, 5 buildings within reach, 3 house outlines
+filtered.osm.pbf: 3819 courts/fields read -> 367 venues ({'known': 88, 'park': 215, 'school': 64}), 2481 courts dropped
+  courts just outside a public park or school: 177 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 1172 venues
+  parks: 215, losing courts vs the old builder: 1 (0.47%)
+# 10 random KEPT (367 candidates)
+Kirkpatrick Park	42.723829,-71.478627	park	way/157192701
+Sweeney Park	42.982151,-71.473948	park	way/133589659
+Tennis courts	43.139958,-70.939989	park	way/27931452
+Sichol Soccer Field	43.381226,-72.178027	known	way/825192204
+Baseball field	43.090026,-71.463731	park	way/1099742536
+Newmarket Junior-Senior High School	43.074892,-70.945674	school	way/1176704135
+Hedgehog Park	42.76311,-71.244101	park	way/500714137
+Laconia High School	43.534888,-71.459966	school	way/1215427120
+Sullivan Park	42.755624,-71.456302	park	way/204610334
+Tenney Park	43.691836,-72.284487	park	way/686495044
+
+# 10 random DROPPED (2481 candidates)
+(unnamed)	43.087043,-70.805252	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	43.606774,-71.652105	soccer	inside a school site that is not a verified public high school
+(unnamed)	43.580676,-71.206359	basketball	inside a school site that is not a verified public high school
+(unnamed)	42.78914,-71.42723	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	43.011251,-71.162913	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	42.979386,-70.77238	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	43.670427,-71.218844	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	42.973779,-70.955669	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	43.253928,-71.3792	baseball	inside a school site that is not a verified public high school
+Sunset Heights Park	42.735086,-71.442498	basketball	no public source places it in a park, public school or rec centre
+

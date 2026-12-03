@@ -1,0 +1,31 @@
+padus: 95 invalid polygons repaired, 0 dropped
+  private ground: 5175 areas, 2 recreation grounds, 386 public areas (21 verified by operator/owner, 0 unmeasured)
+  house pass: 33 untagged near-park courts, 9 buildings within reach, 9 house outlines
+filtered.osm.pbf: 2509 courts/fields read -> 340 venues ({'known': 42, 'park': 225, 'school': 73}), 1174 courts dropped
+  courts just outside a public park or school: 92 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 821 venues
+  parks: 225, losing courts vs the old builder: 4 (1.78%)
+# 10 random KEPT (340 candidates)
+Spencer Park	43.513063,-96.716793	park	way/238524739
+Tennis courts	45.939208,-102.156518	known	way/1221449242
+Sand Volleyball	44.060355,-103.287838	park	way/256114711
+T.F. Riggs High School	44.368054,-100.339242	school	way/967992530
+Wylie Park	45.490438,-98.520758	park	relation/18318516
+Clark Junior-Senior High School	44.879565,-97.743377	school	relation/18851343
+Eastwoods Park	44.915958,-97.080179	park	way/485613244
+Miller Schools	44.520986,-98.978768	school	relation/20624484
+Mitchell Recreation Center & Indoor Aquatic Center	43.721913,-98.024832	known	way/246255961
+Baseball field	44.005516,-97.128744	park	way/564740902
+
+# 10 random DROPPED (1174 candidates)
+Kernel Park	43.718216,-98.019168	american_football	no public source places it in a park, public school or rec centre
+(unnamed)	45.45641,-98.098792	tennis	no public source places it in a park, public school or rec centre
+Scotland City Park (Ballfield)	43.152613,-97.711757	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	43.245234,-102.329472	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	43.826,-99.323003	basketball	inside a school site that is not a verified public high school
+Uscoe Ballfield	44.062679,-99.460244	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	43.976436,-103.326473	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	45.485883,-98.472014	american_football	inside a school site that is not a verified public high school
+(unnamed)	44.629829,-97.631225	baseball	no public source places it in a park, public school or rec centre
+Plankinton Baseball Field	43.713458,-98.466144	baseball	no public source places it in a park, public school or rec centre
+

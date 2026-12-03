@@ -1,0 +1,31 @@
+padus: 222 invalid polygons repaired, 0 dropped
+  private ground: 17565 areas, 7 recreation grounds, 359 public areas (45 verified by operator/owner, 0 unmeasured)
+  house pass: 14 untagged near-park courts, 10 buildings within reach, 9 house outlines
+filtered.osm.pbf: 1077 courts/fields read -> 186 venues ({'known': 32, 'park': 100, 'school': 54}), 549 courts dropped
+  courts just outside a public park or school: 78 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 399 venues
+  parks: 100, losing courts vs the old builder: 1 (1.00%)
+# 10 random KEPT (186 candidates)
+Toy Race Car Track	61.116688,-149.893664	park	way/311178080
+Beach Volleyball courts	61.805035,-147.960646	known	way/1319176235
+Bidarki Recreation Center	60.545866,-145.757233	known	way/408324161
+Bartlett High School	61.233066,-149.732278	school	way/816676460
+South Anchorage High School	61.099668,-149.809668	school	relation/21032631
+Seward High School	60.12962,-149.444098	school	way/1093003286
+Ray E Storck Homestead Park	61.087988,-149.749746	park	way/651186801
+St Paul Ballfield-originated in1868	57.121528,-170.278548	known	way/1106475877
+Lake Lucile Park	61.567403,-149.472988	park	way/389326027
+Chugiak High School	61.370243,-149.535346	school	way/759714044
+
+# 10 random DROPPED (549 candidates)
+(unnamed)	61.182166,-149.892046	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	61.156687,-149.869224	basketball	inside a school site that is not a verified public high school
+(unnamed)	61.233214,-149.817107	golf	golf or a driving range, not a pickup court
+Kevin Bell Arena	59.618362,-151.454959	hockey	no public source places it in a park, public school or rec centre
+(unnamed)	58.386285,-134.5669	american_football	inside a school site that is not a verified public high school
+(unnamed)	58.386291,-134.566858	running	inside a school site that is not a verified public high school
+(unnamed)	61.361812,-150.009283	baseball	no public source places it in a park, public school or rec centre
+Sand Point Base Ball Diamond	55.35055,-160.475458	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	61.232678,-149.685077	golf	golf or a driving range, not a pickup court
+(unnamed)	58.382144,-134.569313	baseball	inside a school site that is not a verified public high school
+

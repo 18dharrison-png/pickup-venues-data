@@ -1,0 +1,31 @@
+padus: 150 invalid polygons repaired, 1 dropped
+  private ground: 38250 areas, 31 recreation grounds, 1121 public areas (120 verified by operator/owner, 0 unmeasured)
+  house pass: 85 untagged near-park courts, 22 buildings within reach, 12 house outlines
+filtered.osm.pbf: 9431 courts/fields read -> 1013 venues ({'known': 175, 'park': 646, 'school': 192}), 5365 courts dropped
+  courts just outside a public park or school: 316 kept (within 150 m, 50 m untagged)
+  baseline (old rules, same extract): 2715 venues
+  parks: 646, losing courts vs the old builder: 10 (1.55%)
+# 10 random KEPT (1013 candidates)
+Baseball field	36.117025,-87.744235	park	way/1464926257
+Loudon Municipal Park	35.729912,-84.377211	park	way/955579092
+Basketball courts	35.688568,-83.712313	park	way/1112417629
+Beach Volleyball courts	36.147652,-86.625243	known	way/185554729
+Putnam County Sports Complex	36.194415,-85.485829	park	way/543789647
+Anchor Park	35.856585,-84.156362	park	relation/19291877
+Bel Air Park	36.569529,-87.388659	park	relation/5866943
+Basketball courts	35.969181,-83.892306	park	way/741769406
+Veterans Memorial Park	36.021848,-86.561832	park	way/468514058
+Oliver Springs School Complex	36.041939,-84.346174	school	way/1032620947
+
+# 10 random DROPPED (5365 candidates)
+(unnamed)	36.045928,-86.827228	tennis	no public source places it in a park, public school or rec centre
+(unnamed)	35.911356,-86.837565	pickleball	no public source places it in a park, public school or rec centre
+(unnamed)	35.100412,-89.928396	soccer	no public source places it in a park, public school or rec centre
+Park Place	35.944618,-86.806967	pickleball	no public source places it in a park, public school or rec centre
+(unnamed)	35.992755,-84.04278	golf	golf or a driving range, not a pickup court
+Camp Jordan Park	34.999098,-85.193287	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	36.575798,-87.41912	baseball	no public source places it in a park, public school or rec centre
+(unnamed)	35.114668,-89.855351	pickleball	no public source places it in a park, public school or rec centre
+(unnamed)	35.888885,-86.368073	basketball	no public source places it in a park, public school or rec centre
+(unnamed)	35.200202,-89.874439	soccer	no public source places it in a park, public school or rec centre
+

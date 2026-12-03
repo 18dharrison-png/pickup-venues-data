@@ -1,0 +1,23 @@
+  CT: 1000 polygons fetched
+  CT: 2000 polygons fetched
+  CT: 3000 polygons fetched
+  CT: 4000 polygons fetched
+  CT: 5000 polygons fetched
+  CT: 6000 polygons fetched
+  CT: 7000 polygons fetched
+  CT: 8000 polygons fetched
+  CT: 9000 polygons fetched
+  CT: 10000 polygons fetched
+  CT: 11000 polygons fetched
+  large-geometry quota hit (1/20); waiting 65s
+  CT: 12000 polygons fetched
+  CT: 13000 polygons fetched
+  CT: 14000 polygons fetched
+  CT: 15000 polygons fetched
+  CT: 16000 polygons fetched
+  CT: 17000 polygons fetched
+  CT: 18000 polygons fetched
+  CT: 19000 polygons fetched
+  CT: 19124 polygons fetched
+  CT: 1806 of 19124 polygons are public-access public land
+padus/connecticut.geojson: 1806 public polygons, 2.9 MB

@@ -34,9 +34,17 @@ import build_state
 import pickleball_overlay
 import public_filter
 
-# A court nobody has tagged that stands within 25 m of a house is somebody's
-# back-garden court, not the park's (see refuse_house_court).
-HOUSE_NEAR_M = 25
+# A court nobody has tagged that stands just outside a park fence, with the wall
+# of a house within 10 m of its own fence, is somebody's back-garden court, not
+# the park's (see refuse_house_court). Court edge to wall, not centre to centre.
+HOUSE_NEAR_M = 10.0
+# OSM leaves a house as `building=yes` more often than not (nine of the eleven
+# houses found beside a sampled near-park court were generic), so a footprint
+# this small counts as a house whatever its tag. A shop or a hall is bigger.
+HOUSE_MAX_M2 = 400.0
+HOUSE_CELL_DEG = 0.0005  # ~55 m grid over house outlines
+HOUSE_REASON = (f"untagged court beside a house (within {HOUSE_NEAR_M:g} m), "
+                "not the park's")
 
 
 def parse_args(argv):
@@ -133,65 +141,235 @@ def public_shortcut(point, facts, settled):
     return None
 
 
-def build_house_index(points, cell_deg=0.0003):
-    """A grid of house centres: {cell: [(lon, lat), ...]} for `house_within`.
+def court_box(pitch, limit_m=HOUSE_NEAR_M):
+    """The court's bounding box, grown by `limit_m`, in degrees."""
+    rings = pitch.get("rings")
+    if rings:
+        xs = [p[0] for ring in rings for p in ring]
+        ys = [p[1] for ring in rings for p in ring]
+        minx, maxx = min(xs), max(xs)
+        miny, maxy = min(ys), max(ys)
+    else:
+        minx = maxx = pitch["lon"]
+        miny = maxy = pitch["lat"]
+    cos_lat = max(math.cos(math.radians(pitch["lat"])), 1e-6)
+    grow_y = limit_m / 111_320.0
+    grow_x = limit_m / (111_320.0 * cos_lat)
+    return (minx - grow_x, miny - grow_y, maxx + grow_x, maxy + grow_y)
 
-    Houses are far too numerous to keep as shapely polygons — a state extract has
-    millions — so only the centre of each footprint is kept, in a grid of cells a
-    few tens of metres across. A house is never much wider than 25 m, so its
-    centre being outside the limit while its wall is inside is the rare case, and
-    that case keeps a court rather than dropping one.
+
+def _project(ring, cos_lat):
+    """Lon/lat ring -> local metres, one scale for the court and the house."""
+    scale = 111_320.0
+    return [(lon * cos_lat * scale, lat * scale) for lon, lat in ring]
+
+
+def _in_ring(x, y, ring):
+    inside = False
+    j = len(ring) - 1
+    for i in range(len(ring)):
+        xi, yi = ring[i]
+        xj, yj = ring[j]
+        if (yi > y) != (yj > y):
+            if x < (xj - xi) * (y - yi) / ((yj - yi) or 1e-15) + xi:
+                inside = not inside
+        j = i
+    return inside
+
+
+def _point_segment_m(px, py, ax, ay, bx, by):
+    dx, dy = bx - ax, by - ay
+    if dx == 0.0 and dy == 0.0:
+        return math.hypot(px - ax, py - ay)
+    t = ((px - ax) * dx + (py - ay) * dy) / (dx * dx + dy * dy)
+    t = max(0.0, min(1.0, t))
+    return math.hypot(px - (ax + t * dx), py - (ay + t * dy))
+
+
+def _crosses(a, b, c, d):
+    def side(p, q, r):
+        return (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
+    return side(a, b, c) * side(a, b, d) < 0 and side(c, d, a) * side(c, d, b) < 0
+
+
+def _ring_distance_m(a, b):
+    """Shortest distance between two projected rings; 0 when they touch."""
+    for x, y in a:
+        if _in_ring(x, y, b):
+            return 0.0
+    for x, y in b:
+        if _in_ring(x, y, a):
+            return 0.0
+    n, m = len(a), len(b)
+    for i in range(n):
+        ax, ay = a[i]
+        bx, by = a[(i + 1) % n]
+        for j in range(m):
+            if _crosses((ax, ay), (bx, by), b[j], b[(j + 1) % m]):
+                return 0.0
+    best = float("inf")
+    for px, py in a:
+        for j in range(m):
+            bx, by = b[j]
+            cx, cy = b[(j + 1) % m]
+            best = min(best, _point_segment_m(px, py, bx, by, cx, cy))
+    for px, py in b:
+        for i in range(n):
+            ax, ay = a[i]
+            bx, by = a[(i + 1) % n]
+            best = min(best, _point_segment_m(px, py, ax, ay, bx, by))
+    return best
+
+
+def outline_distance_m(point, court_rings, building_rings):
+    """Shortest distance from a court footprint to a building's outline, in m.
+
+    The court is its OSM outline when the mapper drew one, and its point when
+    it is a node; the building is always its outline. Zero means they touch.
+    Both are projected onto the court's own latitude, so 10 m is 10 m.
+    """
+    cos_lat = max(math.cos(math.radians(point[1])), 1e-6)
+    best = float("inf")
+    if court_rings:
+        courts = [_project(ring, cos_lat) for ring in court_rings if len(ring) >= 3]
+        for ring in building_rings:
+            if len(ring) < 3:
+                continue
+            house = _project(ring, cos_lat)
+            for outline in courts:
+                best = min(best, _ring_distance_m(outline, house))
+                if best == 0.0:
+                    return 0.0
+    else:
+        px, py = _project([point], cos_lat)[0]
+        for ring in building_rings:
+            if len(ring) < 3:
+                continue
+            house = _project(ring, cos_lat)
+            if _in_ring(px, py, house):
+                return 0.0
+            for i in range(len(house)):
+                ax, ay = house[i]
+                bx, by = house[(i + 1) % len(house)]
+                best = min(best, _point_segment_m(px, py, ax, ay, bx, by))
+    return best
+
+
+def is_house_outline(item):
+    """True when a building outline is a house the garden rule measures against.
+
+    The tag is the first proof (`building=house/detached/residential/apartments`).
+    A footprint of house size is the second: a mapper leaves a house as
+    `building=yes` more often than not, and Admiralty Park's courts stand 0.2 m
+    and 1 m from two 16 m2 `building=yes` cabanas, not from a tagged house. A
+    shop, a hall or a grandstand is bigger and stays out, so a court beside a
+    park building is not mistaken for a garden court.
+    """
+    rings = item.get("rings") or []
+    if not rings:
+        return False
+    if (item.get("building") or "") in build_state.HOUSE_BUILDINGS:
+        return True
+    return build_state.ring_area_m2(rings) <= HOUSE_MAX_M2
+
+
+def build_house_index(buildings, cell_deg=HOUSE_CELL_DEG):
+    """A grid of house outlines: {cell: [building, ...]} for `house_within`.
+
+    A building is filed in every cell its bbox touches, so a court's grown box
+    finds every wall it could reach.
     """
     grid = {}
-    for lon, lat in points:
-        cell = (int(math.floor(lon / cell_deg)), int(math.floor(lat / cell_deg)))
-        grid.setdefault(cell, []).append((lon, lat))
+    for item in buildings:
+        if not is_house_outline(item):
+            continue
+        minx, miny, maxx, maxy = item["bbox"]
+        for cx in range(int(math.floor(minx / cell_deg)),
+                        int(math.floor(maxx / cell_deg)) + 1):
+            for cy in range(int(math.floor(miny / cell_deg)),
+                            int(math.floor(maxy / cell_deg)) + 1):
+                grid.setdefault((cx, cy), []).append(item)
     return grid or None
 
 
-def house_within(grid, point, limit_m=HOUSE_NEAR_M, cell_deg=0.0003):
-    """The first house centre within `limit_m` of `point`, or None."""
+def house_within(grid, point, rings=None, limit_m=HOUSE_NEAR_M,
+                 cell_deg=HOUSE_CELL_DEG):
+    """The first house outline within `limit_m` of the court footprint, or None."""
     if not grid:
         return None
-    lon, lat = point
-    try:
-        cx, cy = int(math.floor(lon / cell_deg)), int(math.floor(lat / cell_deg))
-    except (TypeError, ValueError):
-        return None
-    cos_lat = math.cos(math.radians(lat))
-    for dx in (-1, 0, 1):
-        for dy in (-1, 0, 1):
-            for hlon, hlat in grid.get((cx + dx, cy + dy), ()):
-                if math.hypot((hlon - lon) * cos_lat, hlat - lat) * 111_320.0 <= limit_m:
-                    return (hlon, hlat)
+    cos_lat = max(math.cos(math.radians(point[1])), 1e-6)
+    grow_y = limit_m / 111_320.0
+    grow_x = limit_m / (111_320.0 * cos_lat)
+    if rings:
+        xs = [p[0] for ring in rings for p in ring]
+        ys = [p[1] for ring in rings for p in ring]
+        minx, maxx = min(xs) - grow_x, max(xs) + grow_x
+        miny, maxy = min(ys) - grow_y, max(ys) + grow_y
+    else:
+        minx, maxx = point[0] - grow_x, point[0] + grow_x
+        miny, maxy = point[1] - grow_y, point[1] + grow_y
+    for cx in range(int(math.floor(minx / cell_deg)),
+                    int(math.floor(maxx / cell_deg)) + 1):
+        for cy in range(int(math.floor(miny / cell_deg)),
+                        int(math.floor(maxy / cell_deg)) + 1):
+            for item in grid.get((cx, cy), ()):
+                box = item["bbox"]
+                if box[2] < minx or box[0] > maxx or box[3] < miny or box[1] > maxy:
+                    continue
+                if outline_distance_m(point, rings, item["rings"]) <= limit_m:
+                    return item
     return None
 
 
-def refuse_house_court(decided, access, point, houses):
-    """Drop a near-park rescue when the untagged court stands beside a house.
+def building_centre(item):
+    """A building's bbox centre, as a shapely point (lon/lat)."""
+    box = item["bbox"]
+    return public_filter.Point((box[0] + box[2]) / 2.0, (box[1] + box[3]) / 2.0)
 
-    Coldwater Canyon Park and Admiralty Park each kept untagged tennis courts
-    this way: the pitches sit among `building=house` and `building=residential`
-    footprints that OSM never wraps in a residential landuse polygon, so the
-    excluded-ground test cannot see them. A court the park really owns stands
-    inside the park or on the complex's own ground, so it never reaches here.
+
+def needs_garden_test(decided, access):
+    """True for the one kind of decision the garden rule can take away.
+
+    A court kept only by the near-park rescue, with no access tag of its own, no
+    campus proof and no public ground of its own: exactly the courts a condo or
+    a back garden puts beside a park fence.
+    """
+    if not decided or not decided.get("verdict") or not decided.get("near"):
+        return False
+    if decided.get("campus") is not None:
+        return False
+    if not str(decided.get("reason") or "").startswith("just outside "):
+        return False
+    return str(access or "").strip().lower() not in public_filter.OPEN_ACCESS
+
+
+def refuse_house_court(decided, pitch, houses, parks=None):
+    """Drop a near-park rescue when the court's own edge is against a house wall.
+
+    Coldwater Canyon Park and Admiralty Park each kept untagged courts this way:
+    the tennis courts belong to the house next door or to the hotel's pool deck,
+    and OSM never wraps that ground in a residential landuse polygon, so the
+    excluded-ground test cannot see it. Measuring the court's outline against
+    the building's outline — not centre to centre — is what makes a court 8 m
+    from a wall, or two 16 m2 cabanas beside a baseline, count.
+
+    A wall that belongs to the park itself does not count: Reed Park's lit tennis
+    court stands 9 m from the park's own restroom and is still the park's. Only a
+    building outside the park the court was attached to makes it private ground.
 
     Only the park rescue is affected: a campus rescue keeps its own proof, a
     recreation ground or a public operator keeps its own too, and a court tagged
     access=yes/public is not an untagged court at all.
     """
-    if not decided or not decided.get("verdict") or not decided.get("near"):
+    if not needs_garden_test(decided, pitch["access"]):
         return decided
-    if decided.get("campus") is not None:
+    hit = house_within(houses, (pitch["lon"], pitch["lat"]), pitch.get("rings"))
+    if hit is None:
         return decided
-    if not str(decided.get("reason") or "").startswith("just outside "):
+    park = (parks or {}).get(decided.get("attach"))
+    if park is not None and building_centre(hit).within(park):
         return decided
-    if str(access or "").strip().lower() in public_filter.OPEN_ACCESS:
-        return decided
-    if house_within(houses, point) is None:
-        return decided
-    return public_filter.decision(
-        None, f"untagged court beside a house (within {HOUSE_NEAR_M} m), not the park's")
+    return public_filter.decision(None, HOUSE_REASON)
 
 
 def main(argv=None):
@@ -265,6 +443,7 @@ def main(argv=None):
         if public_filter.is_public_rec_name(item["name"]):
             public_areas.append({**item, "verdict": "known"})
     public_area_index = public_filter.build_index(public_areas)
+    public_area_geoms = {item["id"]: item["geom"] for item in public_areas}
     park_index = public_filter.build_index(park_items)
 
     # A court drawn just outside a park or campus is kept when it is within
@@ -285,15 +464,11 @@ def main(argv=None):
     # is a public place of its own, so it is kept even beyond the near rule's
     # 50 m cap.
     recreation = items_of(collector.recreation)
-    # Houses, flats and apartment blocks, as centre points: an untagged court
-    # standing within HOUSE_NEAR_M of one is a garden court, not the park's.
-    houses = build_house_index(collector.houses)
     excluded_index = public_filter.build_index(
         items_of(collector.restricted) + private_named + private_ground)
     campus_index = public_filter.build_index(campuses)
     print(f"  private ground: {len(private_ground)} areas, "
           f"{len(recreation)} recreation grounds, "
-          f"{len(collector.houses)} houses, "
           f"{len(public_areas)} public areas "
           f"({agency_parks} verified by operator/owner, {unmeasured_parks} unmeasured)")
 
@@ -314,7 +489,6 @@ def main(argv=None):
         "osm_parks": park_index,
         "public_areas": public_area_index,
         "recreation": public_filter.build_index(recreation),
-        "houses": houses,
         "excluded": excluded_index,
     }
     before = len(collector.pitches)
@@ -323,6 +497,11 @@ def main(argv=None):
     school_details = {}
     nearby_kept = []
 
+    # Every court is decided first, and the garden rule is applied afterwards:
+    # it needs the outlines of the houses beside the few courts it can touch, and
+    # those are read in a pass of their own once the near-park courts are known.
+    decisions = []
+    garden = []
     for pitch in collector.pitches:
         point = (pitch["lon"], pitch["lat"])
         park = public_filter.inside(park_index, point)
@@ -344,11 +523,35 @@ def main(argv=None):
         }
         # Public ground on its own proof first (recreation ground, a city or
         # county operator); everything else goes through the full rule.
-        decided = public_shortcut(point, facts, settled) or public_filter.classify(point, facts)
+        decisions.append(public_shortcut(point, facts, settled)
+                         or public_filter.classify(point, facts))
+        if needs_garden_test(decisions[-1], pitch["access"]):
+            garden.append(pitch)
+
+    # The house pass. A state has millions of buildings, so the extract is read
+    # a second time and only the outlines a near-park court could touch are
+    # kept; the rule then measures the court's own edge against the wall.
+    buildings, houses = [], None
+    house_outlines = 0
+    if garden:
+        buildings = build_state.read_buildings(args.source,
+                                               [court_box(pitch) for pitch in garden])
+        houses = build_house_index(buildings)
+        house_outlines = sum(1 for item in buildings if is_house_outline(item))
+        print(f"  house pass: {len(garden)} untagged near-park courts, "
+              f"{len(buildings)} buildings within reach, {house_outlines} house outlines")
+
+    house_drops = 0
+    for pitch, decided in zip(collector.pitches, decisions):
+        point = (pitch["lon"], pitch["lat"])
+        park = public_filter.inside(park_index, point)
         # The garden-court test: an untagged court kept only because it stands
-        # near a park fence, with a house within 25 m of it, is the neighbour's.
-        decided = refuse_house_court(decided, pitch["access"], point, houses)
+        # near a park fence, with a house wall within 10 m of its own edge, is
+        # the neighbour's.
+        decided = refuse_house_court(decided, pitch, houses, public_area_geoms)
         verdict, reason, campus = decided["verdict"], decided["reason"], decided["campus"]
+        if reason == HOUSE_REASON:
+            house_drops += 1
 
         # Count against every unproven school site the court sits in, so a
         # campus nested inside a district parcel is still reported.
@@ -522,6 +725,14 @@ def main(argv=None):
                 "public_areas": len(public_areas),
                 "private_ground_areas": len(private_ground),
                 "recreation_ground_areas": len(recreation),
+                "house_rule": {
+                    "limit_m": HOUSE_NEAR_M,
+                    "house_max_m2": HOUSE_MAX_M2,
+                    "near_courts": len(garden),
+                    "buildings_near": len(buildings),
+                    "house_outlines": house_outlines,
+                    "dropped": house_drops,
+                },
                 "park_courts": park_courts,
                 "schools_9_12": len(schools),
                 "nearby_public": {

@@ -164,8 +164,10 @@ PRIVATE_LANDUSE = {"residential", "cemetery"}
 PRIVATE_BUILDINGS = {"apartments", "residential", "hotel", "dormitory", "terrace"}
 
 # Buildings whose footprint says a court beside them is somebody's own court. A
-# detached house is not an area a court may stand *in*, so these are kept as a
-# centre point for the near rule's house test rather than as private ground.
+# detached house is not an area a court may stand *in*, so it is not private
+# ground either. Its outline is read by the garden-court pass in build_public
+# (read_buildings): a state has millions of houses, and a centre point cannot
+# tell a court beside a wall from one across a garden.
 HOUSE_BUILDINGS = {"house", "detached", "residential", "apartments"}
 PRIVATE_TOURISM = {"hotel", "motel", "resort", "guest_house", "apartment"}
 PRIVATE_HISTORIC = {"estate", "manor"}
@@ -277,11 +279,6 @@ class Collector:
         # estates: private ground a court may be drawn on but may not inherit a
         # park's name from.
         self.private_land = []
-        # Centres of houses, flats and apartment blocks: a court nobody has
-        # tagged that stands beside one of these is a garden court, and the condo
-        # courts are exactly that. Points only — a state has millions of houses
-        # and they are never needed as polygons.
-        self.houses = []
         # landuse=recreation_ground: a city's own sports complex. A field on it is
         # a public place even when it stands far inside a park polygon whose
         # courts the near rule never reaches.
@@ -293,9 +290,10 @@ class Collector:
         leisure = tags.get("leisure")
         access = access_of(tags)
         if rings and tags.get("building") in HOUSE_BUILDINGS:
-            self.houses.append(ring_centroid(max(rings, key=len)))
-            # Apartments and flats are still private ground a court may not
-            # stand on or borrow a park's name from.
+            # A house is not a place to play, and its outline is read by the
+            # garden-court pass (read_buildings), not kept here. Apartments and
+            # flats are still private ground a court may not stand on or borrow
+            # a park's name from.
             if is_private_land(tags):
                 self.private_land.append(polygon(kind, osm_id, tags, rings))
             return
@@ -329,8 +327,12 @@ class Collector:
         # Indoor gyms (sport=fitness at a sports centre) aren't pickup spots.
         if leisure == "sports_centre" and set(sports) <= {"fitness"}:
             return
+        outline = None
         if point is None:
             point = ring_centroid(max(rings, key=len))
+            # The court's own outline, when OSM draws it as an area. The garden
+            # rule measures from this fence line, not from the centre point.
+            outline = rings
         self.pitches.append({
             "id": f"{kind}/{osm_id}",
             "name": tags.get("name"),
@@ -347,7 +349,83 @@ class Collector:
             # district, so these travel with the pitch.
             "operator": tags.get("operator"),
             "owner": tags.get("owner"),
+            "rings": outline,
         })
+
+
+# A building wider than this is a hall, a shop or a block of flats, not a house;
+# it is only used to size the lookup grid in read_buildings.
+BUILDING_REACH_M = 200.0
+
+
+def read_buildings(path, boxes, cell_deg=0.002):
+    """Building outlines whose footprint reaches one of `boxes`.
+
+    The garden-court test in build_public needs the wall a court stands beside,
+    and a state has millions of buildings: keeping them all as polygons is what
+    made the first, centre-point version of the rule miss courts. This is a
+    second pass over the same extract, and it keeps only the outlines near the
+    few courts that can reach the rule.
+
+    `boxes` are (minx, miny, maxx, maxy) in degrees, already grown by the rule's
+    limit, so a building outside them cannot be within the limit of a query.
+    A building is found through its centre cell, so the grid is built from boxes
+    grown again by BUILDING_REACH_M: a building whose footprint reaches a box
+    has its centre within that reach of it. The returned bboxes are tested
+    against `boxes` as given, which is a superset of the true wall distance
+    because a bounding box contains the footprint.
+    """
+    if not boxes:
+        return []
+    grid = {}
+    for index, (minx, miny, maxx, maxy) in enumerate(boxes):
+        lat = (miny + maxy) / 2.0
+        cos_lat = max(math.cos(math.radians(lat)), 1e-6)
+        grow_y = BUILDING_REACH_M / 111_320.0
+        grow_x = BUILDING_REACH_M / (111_320.0 * cos_lat)
+        for cx in range(int(math.floor((minx - grow_x) / cell_deg)),
+                        int(math.floor((maxx + grow_x) / cell_deg)) + 1):
+            for cy in range(int(math.floor((miny - grow_y) / cell_deg)),
+                            int(math.floor((maxy + grow_y) / cell_deg)) + 1):
+                grid.setdefault((cx, cy), []).append(index)
+
+    found = []
+    fp = osmium.FileProcessor(path).with_locations().with_areas()
+    for obj in fp:
+        if not isinstance(obj, osmium.osm.Area):
+            continue
+        building = None
+        for tag in obj.tags:
+            if tag.k == "building":
+                building = tag.v
+                break
+        if not building:
+            continue
+        rings = []
+        for outer in obj.outer_rings():
+            ring = [(n.lon, n.lat) for n in outer if n.location.valid()]
+            if len(ring) >= 3:
+                rings.append(ring)
+        if not rings:
+            continue
+        xs = [p[0] for ring in rings for p in ring]
+        ys = [p[1] for ring in rings for p in ring]
+        bbox = (min(xs), min(ys), max(xs), max(ys))
+        cx = int(math.floor(((bbox[0] + bbox[2]) / 2.0) / cell_deg))
+        cy = int(math.floor(((bbox[1] + bbox[3]) / 2.0) / cell_deg))
+        candidates = grid.get((cx, cy))
+        if not candidates:
+            continue
+        for index in candidates:
+            qminx, qminy, qmaxx, qmaxy = boxes[index]
+            if (bbox[2] < qminx or bbox[0] > qmaxx
+                    or bbox[3] < qminy or bbox[1] > qmaxy):
+                continue
+            kind = "way" if obj.from_way() else "relation"
+            found.append({"id": f"{kind}/{obj.orig_id()}", "rings": rings,
+                          "bbox": bbox, "building": building})
+            break
+    return found
 
 
 def read(path, keep_private=False):
@@ -364,8 +442,10 @@ def read(path, keep_private=False):
         tags = {t.k: t.v for t in obj.tags}
         if ("leisure" not in tags and tags.get("amenity") not in RESTRICTED_AMENITY
                 and tags.get("landuse") != "recreation_ground"
-                and tags.get("building") not in HOUSE_BUILDINGS
                 and not is_private_land(tags)):
+            # A plain house reaches this gate with no tag the builder needs. Its
+            # outline is read by read_buildings() in a pass of its own, so the
+            # rings are not built here: a state has millions of them.
             continue
         if isinstance(obj, osmium.osm.Node):
             if obj.location.valid():

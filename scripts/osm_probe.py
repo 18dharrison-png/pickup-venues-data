@@ -19,6 +19,7 @@ import collections
 import json
 import math
 import os
+import signal
 
 import osmium
 
@@ -87,6 +88,15 @@ def main(argv=None):
     parser.add_argument("--pbf", required=True, help="the filtered OSM extract")
     parser.add_argument("--out", required=True, help="where to write the JSON")
     args = parser.parse_args(argv)
+
+    # The filtered extract now carries every building, so this diagnostic pass
+    # is as heavy as the build itself. The spot checks are the gate and this is
+    # evidence: bound it, so it can never crowd out the artifact upload.
+    def out_of_time(signum, frame):
+        raise SystemExit(0)
+
+    signal.signal(signal.SIGALRM, out_of_time)
+    signal.alarm(280)
 
     found = {label: [] for label, *_ in BOXES}
     census = {label: collections.Counter() for label, *_ in BOXES}

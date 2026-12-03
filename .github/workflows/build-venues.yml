@@ -109,15 +109,17 @@ jobs:
       - name: Keep only parks, courts, fields and schools
         run: |
           # The second group is the ground a court may be drawn on but may not
-          # borrow a park's name from: residential land, apartment and hotel
-          # buildings, hotels, gardens and historic estates. The filter keeps
-          # their polygons so the builder can refuse a court standing on them.
+          # borrow a park's name from: residential land, buildings, hotels,
+          # gardens and historic estates. Every building comes along, not just
+          # the tagged houses: the garden rule measures to the nearest wall, and
+          # Admiralty Park's courts stand beside 18 m2 `building=yes` cabanas and
+          # a 143 m2 retail block, which a house-only filter never carries.
           osmium tags-filter in.osm.pbf \
             nwr/leisure=pitch,sports_centre,track,fitness_station,park,golf_course,garden \
                nwr/amenity=school,college,university,kindergarten,prison,place_of_worship \
                   nwr/club \
                      nwr/landuse=residential \
-                        nwr/building=apartments,residential,hotel,dormitory,terrace,house,detached \
+                        nwr/building \
                            nwr/tourism=hotel,motel,resort,guest_house,apartment \
                               nwr/historic=estate,manor \
             -o filtered.osm.pbf
